@@ -29,12 +29,13 @@ GitHub Pages `https://cczz23.github.io/english-coach-h5/` 仍能打开页面，�
 | **词库第四批：判断、立场、因果**（`w363`–`w412`） | **2026-11-11 本批** |
 | **词库第五批：演示和问答的口语衔接**（`w413`–`w426`） | **2026-11-14 本批** |
 | **词库第六批：力度和节奏、判断立场因果、会上口语**（`w427`–`w476`） | **2026-11-22 本批** |
+| **词库第七批：节奏变化、判断证据、会上衔接与生词本**（`w477`–`w576`） | **2026-12-24 本批** |
 
 ---
 
 ## 词库
 
-- 数据：`words.json`。当前 340 词（2026-11-06 加了 `w263`–`w312`；2026-11-08 加了 `w313`–`w362`；2026-11-11 加了 `w363`–`w412`；2026-11-14 加了 `w413`–`w426`；2026-11-22 加了 `w427`–`w476`）。
+- 数据：`words.json`。当前 440 词（2026-11-06 加了 `w263`–`w312`；2026-11-08 加了 `w313`–`w362`；2026-11-11 加了 `w363`–`w412`；2026-11-14 加了 `w413`–`w426`；2026-11-22 加了 `w427`–`w476`；2026-12-24 加了 `w477`–`w576`）。
 - `track`：`business` / `advanced` / `life`。`domain` 可为 `business` / `life` / `both`。商务轨 `domain` 用 `business`；高级轨用 `both`。
 - 每词：`id`, `term`, `pos`, `ipa`, `gloss_zh`, `examples_stage_a`, `examples_stage_b`，`usage`（`speak` | `rw`），以及可选 `important_suggest`, `contrast`, `sayInstead`。
 - 不删旧词，不改旧 id。用法标签只排练习优先级。同步那次改动本身不加词条；扩词是单独决定，见下。易混对比是可选字段，新旧词都可以有。
@@ -144,6 +145,28 @@ Chris 2026-11-22 批准这 50 条，原话是「按这批上线」。这一批�
 全库 340：business 117、advanced 211、life 12；speak 291、rw 49。
 
 没有因为和旧词撞面而跳过。旧的 290 条不动。这一批不部署。
+
+### 2026-12-24 扩批（节奏变化、判断证据、会上衔接与生词本）
+
+Chris 2026-12-24 批准这 100 条，原话是「按这批上线」。这一批接在 `w476` 后面。仓库里 2026-11-22 那 50 条已经叫过第六批，所以这里记成第七批。不回加旧词。先对过已有 340 条的词面，包括只差连字符或空格的写法，没有撞上的，所以 100 条都加上，id `w477`–`w576`，顺序不改。清单不改。`degrossing` 是投资里降低总敞口的说法，这批故意不加。
+
+不加俚语，不加 life。没有 SRS，没有改 `EX_MAX`，不改滑条、状态机、同步或旧词的 id、例句和用法。商务轨 `domain` 用 `business`，高级轨用 `both`。例句是会上能说的英文：评审、时间、建议、顶回去。不在例句里写中文，也不堆他已经会秒过的财务和 SaaS 套话。每条 Stage A 一句，Stage B 五句，目标词放在 `[[highlight]]` 里。容易混的都写了 `contrast`。
+
+生词本里听到的形式，词头改成原形或常用形式，释义或对比里点出当时听到的说法：dissipate（dissipated）、emanate（emanates）、boil down to（boiling down to）、plugged in（very plugged in）、still around（is still around）、snap back（snap back violently；例句里可以带 violently）、on reflection（so on reflection of that；reflecting on that 也自然；对照 in hindsight）、surface area（breadth of the surface area；比喻接触面、覆盖范围，不是几何面积；对照动词 surface）。
+
+意思收窄：`hold up` 只取说法、计划站得住，不取耽搁，并对照 `hold off`。`dig in` 只取坚持不让步，不取开吃，也不和 `dig into` 混。`hedge` 只取说话留余地，不取金融对冲。`stack up` 取放在一起比、说法站不站得住。`dictate` 取形势或规则迫使必须怎么做。`plateau` 取增长或进展之后走平。`rhetoric` 常暗示说辞和实际有差距，但不要求每条例句都写这层。
+
+| 轨 / 用法 | 条数 | 选词口径 |
+| --- | --- | --- |
+| business / speak | 32 | 会上转场、结果和势头、归根结底、站得住、立场动作、推进动作，以及 plugged in、be slated to |
+| advanced / speak | 61 | 变化过程、临界点、因果连带、证据判断、差距对立、表态方式、应对动作，以及生词本里的局势词 |
+| advanced / rw | 7 | 听得懂、开口会换说法：emanate（come from）、concatenation（a chain of / a series of）、predicated on（based on / hinges on）、be suggestive of（points to / suggests）、disjunction（disconnect / mismatch）、stalwart（loyal supporter）、comprehend（understand / grasp） |
+
+`important_suggest` 只给生词本里的 33 条：for everyone's benefit、on reflection、as we've been saying all along、dissipate、pan out、kick in、pile up、on the brink of、snap back、retrenchment、still around、emanate、boil down to、dictate、confounding factor、concatenation、be suggestive of、stark、gulf、disjunction、antithetical、backdrop、fired up、stalwart、politicize、plugged in、comprehend、surface area、quest、be slated to、rhetoric、societal cohesion、manufacturing powerhouse。其余 67 条是 false。
+
+全库 440：business 149、advanced 279、life 12；speak 384、rw 56。
+
+没有因为和旧词撞面而跳过。旧的 340 条不动。这一批不部署。
 
 ## 学习流 Stage A → B
 

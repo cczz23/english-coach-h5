@@ -9629,5 +9629,3131 @@
    }
   ],
   "usage": "speak"
+ },
+ {
+  "id": "w477",
+  "term": "for everyone's benefit",
+  "pos": "phr.",
+  "ipa": "/fər ˈevriwʌnz ˈbenəfɪt/",
+  "gloss_zh": "为了让在座各位都跟上（补背景、复述时用）",
+  "important_suggest": true,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "[[For everyone's benefit]], let me recap where the date stands."
+  ],
+  "examples_stage_b": [
+   "[[For everyone's benefit]], the pilot is still waiting on legal.",
+   "I'll repeat the owner, [[for everyone's benefit]], because two people joined late.",
+   "[[For everyone's benefit]], we are not announcing June in this room.",
+   "Let me restate the exception [[for everyone's benefit]] before we vote.",
+   "[[For everyone's benefit]], support has not signed off on the night shift."
+  ],
+  "contrast": [
+   {
+    "vs": "just to recap",
+    "note_zh": "just to recap 是复述一遍；for everyone's benefit 是照顾没跟上的人，把全场需要的背景补上"
+   },
+   {
+    "vs": "to put it simply",
+    "note_zh": "to put it simply 是把复杂的说直白；这句是让在座各位都听到同一句背景"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w478",
+  "term": "on reflection",
+  "pos": "phr.",
+  "ipa": "/ɑn rɪˈflekʃən/",
+  "gloss_zh": "回头想想；事后再考虑。当时听到的是 so on reflection of that；更顺的是 on reflection，reflecting on that 也自然",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "[[On reflection]], we should have waited for the second site."
+  ],
+  "examples_stage_b": [
+   "[[On reflection]], the polite yes was not a commitment.",
+   "[[Reflecting on that]], I think the issue is timing, not the tool.",
+   "The date looked safe on Monday. [[On reflection]], we ignored the training load.",
+   "[[On reflection]], splitting the offices would have saved Thursday.",
+   "I was ready to send the note. [[On reflection]], legal still needs to read it."
+  ],
+  "contrast": [
+   {
+    "vs": "in hindsight",
+    "note_zh": "in hindsight 常带「当时没看清，现在才明白」；on reflection 是停下来再想一遍，不一定在认错。reflecting on that 也自然"
+   },
+   {
+    "vs": "looking back",
+    "note_zh": "looking back 是回头看一段经历；on reflection 是就刚才这一点再考虑"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w479",
+  "term": "as we've been saying all along",
+  "pos": "phr.",
+  "ipa": "/æz wiv bɪn ˈseɪɪŋ ɔl əˈlɔŋ/",
+  "gloss_zh": "我们一直就是这么说的、一直是这个判断",
+  "important_suggest": true,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "[[As we've been saying all along]], the bottleneck is not demand."
+  ],
+  "examples_stage_b": [
+   "[[As we've been saying all along]], support cannot cover two launches in one week.",
+   "The delay is a handoff problem. [[As we've been saying all along]], the tool was never the issue.",
+   "[[As we've been saying all along]], we need a named owner before Friday.",
+   "They asked for a new plan. [[As we've been saying all along]], the old one still holds if staffing is real.",
+   "[[As we've been saying all along]], June only works if the night shift finishes training."
+  ],
+  "contrast": [
+   {
+    "vs": "I told you so",
+    "note_zh": "I told you so 带责备；这句是把结论接回一贯立场，不一定在翻旧账"
+   },
+   {
+    "vs": "the upshot is",
+    "note_zh": "the upshot is 是这段最后意味着什么；这句是强调这不是新观点"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w480",
+  "term": "to your point",
+  "pos": "phr.",
+  "ipa": "/tə jʊr pɔɪnt/",
+  "gloss_zh": "接着你刚才那一点说",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "[[To your point]], the second office has not started training."
+  ],
+  "examples_stage_b": [
+   "[[To your point]], legal still has not read the exception.",
+   "[[To your point]], I would not promise June in this room.",
+   "The date is the worry. [[To your point]], the night shift is the actual gap.",
+   "[[To your point]] about staffing, we still have no named owner.",
+   "[[To your point]], a quieter launch would keep support from drowning."
+  ],
+  "contrast": [
+   {
+    "vs": "that's a fair point",
+    "note_zh": "that's a fair point 是认可对方说得有理；to your point 是接着那一点往下说"
+   },
+   {
+    "vs": "building on that",
+    "note_zh": "building on that 是在刚才那点上往前推；to your point 是先接住对方刚说的那一点"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w481",
+  "term": "building on that",
+  "pos": "phr.",
+  "ipa": "/ˈbɪldɪŋ ɑn ðæt/",
+  "gloss_zh": "在这一点的基础上接着说",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "[[Building on that]], we should name an owner before Friday."
+  ],
+  "examples_stage_b": [
+   "[[Building on that]], the second site needs the same checklist.",
+   "The handoff is the gap. [[Building on that]], I would pause the announcement.",
+   "[[Building on that]] concern, let's ask support what Thursday actually looks like.",
+   "[[Building on that]], training has to finish before we add another office.",
+   "She flagged the night shift. [[Building on that]], I want a coverage plan, not a slogan."
+  ],
+  "contrast": [
+   {
+    "vs": "this brings us to",
+    "note_zh": "this brings us to 是接到下一点；building on that 是顺着刚才那一点往下推"
+   },
+   {
+    "vs": "to your point",
+    "note_zh": "to your point 是接住对方刚说的；building on that 可以接自己或别人刚立住的那一点"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w482",
+  "term": "stepping back",
+  "pos": "phr.",
+  "ipa": "/ˈstepɪŋ bæk/",
+  "gloss_zh": "退一步看全局",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "[[Stepping back]], the real issue is who owns the handoff."
+  ],
+  "examples_stage_b": [
+   "[[Stepping back]], we are arguing about a screen while the date is slipping.",
+   "[[Stepping back]], two launches in one week is more than support can cover.",
+   "The comments are useful. [[Stepping back]], we still have not decided the owner.",
+   "[[Stepping back]] from the demo, the client still cannot finish the old task.",
+   "[[Stepping back]], this review is about readiness, not about polishing slides."
+  ],
+  "contrast": [
+   {
+    "vs": "reframe",
+    "note_zh": "reframe 是换一个框来看同一件事；stepping back 是从细节里退出来，看全局"
+   },
+   {
+    "vs": "to put it simply",
+    "note_zh": "to put it simply 是把复杂说直白；stepping back 是先把镜头拉远"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w483",
+  "term": "just to level-set",
+  "pos": "phr.",
+  "ipa": "/dʒʌst tə ˈlevəl set/",
+  "gloss_zh": "先把背景和口径对齐",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "[[Just to level-set]], the second site is not live yet."
+  ],
+  "examples_stage_b": [
+   "[[Just to level-set]], we are reviewing readiness, not rewriting the product.",
+   "[[Just to level-set]], legal has not signed the exception.",
+   "Before the numbers, [[just to level-set]], two people in this room missed Monday's review.",
+   "[[Just to level-set]], June is a hope, not a date support has accepted.",
+   "[[Just to level-set]], the pilot covers one office, not the whole company."
+  ],
+  "contrast": [
+   {
+    "vs": "get up to speed",
+    "note_zh": "get up to speed 是让某人补上进度；just to level-set 是主持开场，先把全场口径对齐"
+   },
+   {
+    "vs": "for everyone's benefit",
+    "note_zh": "for everyone's benefit 是照顾没跟上的人补一句；just to level-set 是开会先把前提说清楚"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w484",
+  "term": "where we landed",
+  "pos": "phr.",
+  "ipa": "/wer wi ˈlændɪd/",
+  "gloss_zh": "最后得出的结论、落在哪里",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "Let me recap [[where we landed]] on the June date."
+  ],
+  "examples_stage_b": [
+   "[[Where we landed]] is a pause, not a cancellation.",
+   "I want [[where we landed]] in the minutes before anyone leaves.",
+   "The debate was long. [[Where we landed]] is that support owns the night shift.",
+   "Send the client [[where we landed]], not the whole argument.",
+   "If [[where we landed]] is still fuzzy, we should not announce anything."
+  ],
+  "contrast": [
+   {
+    "vs": "the upshot is",
+    "note_zh": "the upshot is 是这段意味着什么；where we landed 是讨论最后落在哪一个结论"
+   },
+   {
+    "vs": "decision",
+    "note_zh": "decision 是拍板本身；where we landed 是把刚才讨论收成一句落点"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w485",
+  "term": "point taken",
+  "pos": "phr.",
+  "ipa": "/pɔɪnt ˈteɪkən/",
+  "gloss_zh": "你说的这点我接受了",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "[[Point taken]]. I will not promise June in this room."
+  ],
+  "examples_stage_b": [
+   "[[Point taken]] on the night shift. I had undercounted the load.",
+   "[[Point taken]]. We should wait for legal before sending the note.",
+   "You are right about training. [[Point taken]].",
+   "[[Point taken]] on the second office. I will stop treating it as live.",
+   "[[Point taken]], and I still want a named owner before Friday."
+  ],
+  "contrast": [
+   {
+    "vs": "that's a fair point",
+    "note_zh": "that's a fair point 是承认对方有理；point taken 是你已经把这点收下，准备改口或改做法"
+   },
+   {
+    "vs": "I agree",
+    "note_zh": "I agree 是同意整件事；point taken 常常只收下对方指出的那一点"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w486",
+  "term": "walk me through",
+  "pos": "phr.",
+  "ipa": "/wɔk mi θru/",
+  "gloss_zh": "带我一步步过一遍",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "[[Walk me through]] how the handoff actually happens on Thursday."
+  ],
+  "examples_stage_b": [
+   "[[Walk me through]] the night shift, hour by hour.",
+   "Before we vote, [[walk me through]] who signs off at each step.",
+   "[[Walk me through]] what the operator sees after the screen changes.",
+   "I do not need the deck. [[Walk me through]] the exception in plain order.",
+   "[[Walk me through]] why June is still realistic after the training slip."
+  ],
+  "contrast": [
+   {
+    "vs": "explain",
+    "note_zh": "explain 是解释原因；walk me through 是请对方按步骤带着过一遍"
+   },
+   {
+    "vs": "dig into",
+    "note_zh": "dig into 是自己往下挖细节；walk me through 是请对方带你过流程"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w487",
+  "term": "dissipate",
+  "pos": "v.",
+  "ipa": "/ˈdɪsəpeɪt/",
+  "gloss_zh": "（势头、疑虑、优势）慢慢消散。当时听到的是 dissipated",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The early momentum has [[dissipated]]."
+  ],
+  "examples_stage_b": [
+   "Once the uncertainty [[dissipated]], they moved quickly.",
+   "The advantage [[dissipated]] after the second office missed training.",
+   "Do not assume the worry will [[dissipate]] if we stay quiet.",
+   "Client interest [[dissipated]] when the date moved a third time.",
+   "The heat in the room [[dissipated]] once someone named an owner."
+  ],
+  "contrast": [
+   {
+    "vs": "fade",
+    "note_zh": "fade 是慢慢变淡；dissipate 是势头、疑虑、优势散掉，不再聚在一起"
+   },
+   {
+    "vs": "subside",
+    "note_zh": "subside 是强度降下来、平息；dissipate 是散掉、不再成势"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w488",
+  "term": "pan out",
+  "pos": "phr. v.",
+  "ipa": "/pæn aʊt/",
+  "gloss_zh": "最终结果如何、最后成没成",
+  "important_suggest": true,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "We'll see how this [[pans out]]."
+  ],
+  "examples_stage_b": [
+   "It didn't [[pan out]] the way we hoped.",
+   "The second office may [[pan out]] if training actually finishes.",
+   "I would not staff the next hire until this pilot [[pans out]].",
+   "If the handoff does not [[pan out]], we should say so before June.",
+   "Let's wait a week and see whether the quieter launch [[pans out]]."
+  ],
+  "contrast": [
+   {
+    "vs": "work out",
+    "note_zh": "work out 是做成了、行得通；pan out 是看最后结果如何，常用于还不确定的计划"
+   },
+   {
+    "vs": "play out",
+    "note_zh": "play out 是事情如何展开；pan out 是最后成没成"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w489",
+  "term": "kick in",
+  "pos": "phr. v.",
+  "ipa": "/kɪk ɪn/",
+  "gloss_zh": "开始生效、开始起作用",
+  "important_suggest": true,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "The extra coverage should [[kick in]] next week."
+  ],
+  "examples_stage_b": [
+   "That's when the real pressure [[kicks in]].",
+   "The new checklist will not [[kick in]] until the night shift is trained.",
+   "Support load [[kicked in]] the day after the announcement.",
+   "I want the pause to [[kick in]] before anyone sends a client note.",
+   "The second reviewer [[kicks in]] only after legal has read the exception."
+  ],
+  "contrast": [
+   {
+    "vs": "start",
+    "note_zh": "start 是开始；kick in 是到某个时点才生效、才起作用"
+   },
+   {
+    "vs": "take effect",
+    "note_zh": "take effect 更正式；kick in 是会上会说的「开始起作用」"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w490",
+  "term": "pile up",
+  "pos": "phr. v.",
+  "ipa": "/paɪl ʌp/",
+  "gloss_zh": "（问题、证据、工作）越积越多",
+  "important_suggest": true,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "The delays are starting to [[pile up]]."
+  ],
+  "examples_stage_b": [
+   "Evidence has [[piled up]] against that story.",
+   "Unanswered tickets [[pile up]] whenever the night shift is uncovered.",
+   "Do not let small exceptions [[pile up]] until Friday's review.",
+   "The questions [[piled up]] after we skipped the handoff slide.",
+   "If we wait, the training gaps will [[pile up]] across both offices."
+  ],
+  "contrast": [
+   {
+    "vs": "mounting",
+    "note_zh": "mounting 是形容词，越积越重；pile up 是动词，问题、证据、工作在往上堆"
+   },
+   {
+    "vs": "accumulate",
+    "note_zh": "accumulate 更书面；pile up 是会上会说的「越积越多」"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w491",
+  "term": "on the brink of",
+  "pos": "phr.",
+  "ipa": "/ɑn ðə brɪŋk əv/",
+  "gloss_zh": "处于……的边缘，马上就要发生",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The lab is [[on the brink of]] a breakthrough."
+  ],
+  "examples_stage_b": [
+   "The company was [[on the brink of]] collapse after two missed dates.",
+   "Support is [[on the brink of]] missing Thursday if the night shift stays uncovered.",
+   "We are [[on the brink of]] announcing a date nobody can keep.",
+   "The pilot is [[on the brink of]] losing the operators' trust.",
+   "Do not wait until the client is [[on the brink of]] walking away."
+  ],
+  "contrast": [
+   {
+    "vs": "about to",
+    "note_zh": "about to 是马上要；on the brink of 是站在边缘，事态通常比较重大"
+   },
+   {
+    "vs": "close to",
+    "note_zh": "close to 是接近；on the brink of 是再一步就会跨过去"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w492",
+  "term": "snap back",
+  "pos": "phr. v.",
+  "ipa": "/snæp bæk/",
+  "gloss_zh": "猛地反弹回去。当时听到的是 snap back violently",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Demand can [[snap back]] once the delay is cleared."
+  ],
+  "examples_stage_b": [
+   "Interest [[snapped back]] as soon as the second site went live.",
+   "Do not assume usage will [[snap back violently]] if we restore the old screen.",
+   "After the outage, tickets [[snapped back]] the next morning.",
+   "If we cut training, the errors will [[snap back]] within a week.",
+   "Once inventory cleared, orders [[snapped back violently]] and support was underwater."
+  ],
+  "contrast": [
+   {
+    "vs": "backlash",
+    "note_zh": "backlash 是人或市场反过来顶；snap back 是偏离之后猛地弹回去，不是人的反弹"
+   },
+   {
+    "vs": "backfire",
+    "note_zh": "backfire 是你那一步适得其反；snap back 是局面自己弹回来"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w493",
+  "term": "retrenchment",
+  "pos": "n.",
+  "ipa": "/rɪˈtrentʃmənt/",
+  "gloss_zh": "收缩（开支、业务、战略往后收）",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "This is a period of [[retrenchment]], not a quiet week."
+  ],
+  "examples_stage_b": [
+   "[[Retrenchment]] in spending does not have to mean dropping the pilot.",
+   "The board asked for [[retrenchment]] after two missed dates.",
+   "A round of [[retrenchment]] hit hiring before it hit the night shift.",
+   "Call it [[retrenchment]] if we are pulling the rollout back, not a delay.",
+   "During [[retrenchment]], keep the one office that is actually live."
+  ],
+  "contrast": [
+   {
+    "vs": "cost-cutting",
+    "note_zh": "cost-cutting 是砍开支；retrenchment 是一整段收缩期，业务和战略也可以往后收"
+   },
+   {
+    "vs": "pause",
+    "note_zh": "pause 是先停一下；retrenchment 是主动收缩，范围比停一天大"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w494",
+  "term": "still around",
+  "pos": "phr.",
+  "ipa": "/stɪl əˈraʊnd/",
+  "gloss_zh": "还在、还没消失。当时听到的是 is still around",
+  "important_suggest": true,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "That concern is [[still around]]."
+  ],
+  "examples_stage_b": [
+   "Is the old checklist [[still around]], or did we replace it?",
+   "The staffing gap is [[still around]] after three reviews.",
+   "If the exception is [[still around]] on Friday, do not announce June.",
+   "The rumor is [[still around]] because nobody named an owner.",
+   "Ask whether the night-shift problem is [[still around]] before we expand."
+  ],
+  "contrast": [
+   {
+    "vs": "still exists",
+    "note_zh": "still exists 更书面；still around 是口语，这事或这人还在、还管用"
+   },
+   {
+    "vs": "unresolved",
+    "note_zh": "unresolved 是还没解决；still around 是它还在场，不一定已经定性为问题"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w495",
+  "term": "play out",
+  "pos": "phr. v.",
+  "ipa": "/pleɪ aʊt/",
+  "gloss_zh": "事情如何展开、如何发展下去",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "Let's see how the pilot [[plays out]] this week."
+  ],
+  "examples_stage_b": [
+   "I want to watch how the handoff [[plays out]] before we add a site.",
+   "The review will [[play out]] differently if support is in the room.",
+   "Nobody knows how the client conversation will [[play out]] after Thursday.",
+   "Give the new checklist a week to [[play out]] before rewriting it.",
+   "How this [[plays out]] depends on whether training actually finishes."
+  ],
+  "contrast": [
+   {
+    "vs": "pan out",
+    "note_zh": "pan out 是最后成没成；play out 是过程如何展开"
+   },
+   {
+    "vs": "unfold",
+    "note_zh": "unfold 是事态逐步展开，语气更书面；play out 是会上会说的「看它怎么走」"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w496",
+  "term": "unfold",
+  "pos": "v.",
+  "ipa": "/ʌnˈfoʊld/",
+  "gloss_zh": "（事态）逐步展开",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Let's watch how the review [[unfolds]] before we decide."
+  ],
+  "examples_stage_b": [
+   "The outage [[unfolded]] over two days, not in one meeting.",
+   "I do not want the client story to [[unfold]] without an owner.",
+   "As the week [[unfolded]], the night shift became the real constraint.",
+   "Let the second office [[unfold]] on its own timeline.",
+   "We should narrate how the exception [[unfolded]], not only the ending."
+  ],
+  "contrast": [
+   {
+    "vs": "happen",
+    "note_zh": "happen 是发生了；unfold 是一步一步展开，过程还在走"
+   },
+   {
+    "vs": "play out",
+    "note_zh": "play out 更口语；unfold 是事态逐步展开，适合讲经过"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w497",
+  "term": "peter out",
+  "pos": "phr. v.",
+  "ipa": "/ˈpitər aʊt/",
+  "gloss_zh": "慢慢减弱直到消失",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The follow-up questions [[petered out]] after lunch."
+  ],
+  "examples_stage_b": [
+   "Interest [[petered out]] once the date moved a third time.",
+   "Do not assume the complaints will [[peter out]] if we stay quiet.",
+   "The pilot traffic [[petered out]] when the old screen disappeared.",
+   "If the reminders [[peter out]], the night shift will skip the checklist.",
+   "The debate [[petered out]] without anyone naming an owner."
+  ],
+  "contrast": [
+   {
+    "vs": "taper off",
+    "note_zh": "taper off 是逐渐减弱；peter out 是弱到最后没了"
+   },
+   {
+    "vs": "let up",
+    "note_zh": "let up 是压力松一点；peter out 是势头自己耗尽"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w498",
+  "term": "run its course",
+  "pos": "phr.",
+  "ipa": "/rʌn ɪts kɔrs/",
+  "gloss_zh": "走完它的过程、自然过去",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Let the review [[run its course]] before we rewrite the plan."
+  ],
+  "examples_stage_b": [
+   "The outage has not [[run its course]]. Tickets are still arriving.",
+   "I would not announce June until this pause [[runs its course]].",
+   "Some client worry will [[run its course]] if we keep showing up.",
+   "Do not cut the training short. Let it [[run its course]].",
+   "The argument [[ran its course]] once the logs were on the table."
+  ],
+  "contrast": [
+   {
+    "vs": "peter out",
+    "note_zh": "peter out 是慢慢没了；run its course 是让它把该走的过程走完"
+   },
+   {
+    "vs": "wait",
+    "note_zh": "wait 只是等；run its course 是不提前打断，让事情自然走完"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w499",
+  "term": "plateau",
+  "pos": "v./n.",
+  "ipa": "/plæˈtoʊ/",
+  "gloss_zh": "进入平台期、不再增长",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Usage has [[plateaued]] since the second office slipped."
+  ],
+  "examples_stage_b": [
+   "The pilot [[plateaued]] after the first enthusiastic week.",
+   "If hiring [[plateaus]], we cannot cover two launches.",
+   "Do not call a quiet Tuesday a [[plateau]]. Look at the month.",
+   "Training scores [[plateaued]] until someone sat with the night shift.",
+   "We hit a [[plateau]] because the handoff, not demand, is stuck."
+  ],
+  "contrast": [
+   {
+    "vs": "stall",
+    "note_zh": "stall 是推进不了；plateau 是涨过一段之后走平，不一定是故障"
+   },
+   {
+    "vs": "slow down",
+    "note_zh": "slow down 是变慢；plateau 是几乎不再增长"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w500",
+  "term": "lose steam",
+  "pos": "phr.",
+  "ipa": "/luz stim/",
+  "gloss_zh": "后劲不足、势头泄了",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "The rollout is starting to [[lose steam]]."
+  ],
+  "examples_stage_b": [
+   "The review [[lost steam]] once the owner left the room.",
+   "If we skip Thursday, the pilot will [[lose steam]] with the operators.",
+   "Client interest [[lost steam]] after the third date change.",
+   "Do not let the training push [[lose steam]] in week two.",
+   "The argument [[lost steam]] when the logs contradicted the deck."
+  ],
+  "contrast": [
+   {
+    "vs": "peter out",
+    "note_zh": "peter out 是弱到消失；lose steam 是后劲不够，事情还在但推不动"
+   },
+   {
+    "vs": "stall",
+    "note_zh": "stall 是停住；lose steam 是势头泄了，还可能慢慢往前挪"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w501",
+  "term": "pick up steam",
+  "pos": "phr.",
+  "ipa": "/pɪk ʌp stim/",
+  "gloss_zh": "势头起来了",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "The second office is starting to [[pick up steam]]."
+  ],
+  "examples_stage_b": [
+   "Training [[picked up steam]] once a named owner sat in.",
+   "The review [[picked up steam]] after the logs appeared.",
+   "If support joins, the launch plan can [[pick up steam]] this week.",
+   "Interest [[picked up steam]] when we stopped promising June.",
+   "Do not assume the pilot will [[pick up steam]] without night-shift coverage."
+  ],
+  "contrast": [
+   {
+    "vs": "lose steam",
+    "note_zh": "lose steam 是后劲泄了；pick up steam 是势头起来了"
+   },
+   {
+    "vs": "gain traction",
+    "note_zh": "traction 是开始被接住、有进展；pick up steam 是速度和力度上来了"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w502",
+  "term": "gain ground",
+  "pos": "phr.",
+  "ipa": "/ɡeɪn ɡraʊnd/",
+  "gloss_zh": "逐渐占上风、取得进展",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The quieter launch plan is starting to [[gain ground]]."
+  ],
+  "examples_stage_b": [
+   "Support's view [[gained ground]] after Thursday's miss.",
+   "The second office has not [[gained ground]] with operators yet.",
+   "If we keep showing the logs, the handoff story will [[gain ground]].",
+   "A pause is [[gaining ground]] over a public June promise.",
+   "The new checklist [[gained ground]] once the night shift tried it."
+  ],
+  "contrast": [
+   {
+    "vs": "lose ground",
+    "note_zh": "lose ground 是逐渐失势；gain ground 是逐渐占上风、取得进展"
+   },
+   {
+    "vs": "pick up steam",
+    "note_zh": "pick up steam 是势头加快；gain ground 是相对对手或旧做法在往前占"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w503",
+  "term": "lose ground",
+  "pos": "phr.",
+  "ipa": "/luz ɡraʊnd/",
+  "gloss_zh": "逐渐失势、落后",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The June date is starting to [[lose ground]] in this room."
+  ],
+  "examples_stage_b": [
+   "The old process [[lost ground]] after operators tried the new one.",
+   "If we skip another review, the pilot will [[lose ground]] with the client.",
+   "A public promise [[loses ground]] every time the date moves.",
+   "The first office [[lost ground]] when training stalled.",
+   "Do not let the exception [[lose ground]] just because the deck looks clean."
+  ],
+  "contrast": [
+   {
+    "vs": "gain ground",
+    "note_zh": "gain ground 是逐渐占上风；lose ground 是逐渐失势、落后"
+   },
+   {
+    "vs": "lose steam",
+    "note_zh": "lose steam 是自己后劲不足；lose ground 是相对别人或旧局面在往后掉"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w504",
+  "term": "in flux",
+  "pos": "phr.",
+  "ipa": "/ɪn flʌks/",
+  "gloss_zh": "还在变、没有定下来",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The launch date is still [[in flux]]."
+  ],
+  "examples_stage_b": [
+   "Staffing is [[in flux]], so I would not announce June.",
+   "The checklist is [[in flux]] while the night shift is still testing it.",
+   "Ownership is [[in flux]] after the team lead resigned.",
+   "Keep the client note short while the plan is [[in flux]].",
+   "The second office is [[in flux]]. Treat it as unready."
+  ],
+  "contrast": [
+   {
+    "vs": "tentative",
+    "note_zh": "tentative 是暂定、还没拍板；in flux 是局面本身还在变，没有定下来"
+   },
+   {
+    "vs": "unclear",
+    "note_zh": "unclear 是看不清；in flux 是还在流动，今天的说法明天可能变"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w505",
+  "term": "looming",
+  "pos": "adj.",
+  "ipa": "/ˈlumɪŋ/",
+  "gloss_zh": "逼近的、隐隐压过来的（问题、期限）",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "There is a [[looming]] deadline on the second site."
+  ],
+  "examples_stage_b": [
+   "The [[looming]] review is why nobody wants a new exception this week.",
+   "A [[looming]] staffing gap will hit as soon as the first office expands.",
+   "Do not ignore the [[looming]] client visit just because today's demo went fine.",
+   "The [[looming]] night-shift hole is already shaping Thursday.",
+   "I can feel a [[looming]] argument if we announce June without support."
+  ],
+  "contrast": [
+   {
+    "vs": "mounting",
+    "note_zh": "mounting 是越积越重；looming 是问题或期限正在逼近，隐隐压过来"
+   },
+   {
+    "vs": "upcoming",
+    "note_zh": "upcoming 只是即将到来；looming 带着压迫感，像要压到眼前"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w506",
+  "term": "brewing",
+  "pos": "adj.",
+  "ipa": "/ˈbruɪŋ/",
+  "gloss_zh": "正在酝酿的（麻烦、变化）",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "There is trouble [[brewing]] over the night shift."
+  ],
+  "examples_stage_b": [
+   "A [[brewing]] dispute between the two offices needs an owner now.",
+   "I can hear a [[brewing]] complaint in how operators talk about the new screen.",
+   "The [[brewing]] delay will be obvious once training slips again.",
+   "Do not wait for the [[brewing]] client issue to become a public miss.",
+   "Something is [[brewing]] in support. Ask before Friday's review."
+  ],
+  "contrast": [
+   {
+    "vs": "looming",
+    "note_zh": "looming 是已经逼近眼前；brewing 是还在底下酝酿，麻烦正在形成"
+   },
+   {
+    "vs": "coming",
+    "note_zh": "coming 只是要来；brewing 是变化或麻烦正在慢慢攒起来"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w507",
+  "term": "simmering",
+  "pos": "adj.",
+  "ipa": "/ˈsɪmərɪŋ/",
+  "gloss_zh": "压着没爆、一直在底下发酵的",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "There is [[simmering]] tension between the two offices."
+  ],
+  "examples_stage_b": [
+   "The [[simmering]] complaint about the night shift finally reached the review.",
+   "A [[simmering]] disagreement over ownership is slowing every handoff.",
+   "Do not treat [[simmering]] frustration as silence.",
+   "The [[simmering]] issue with the old screen came up again on Thursday.",
+   "I would rather name the [[simmering]] split now than wait for it to blow up."
+  ],
+  "contrast": [
+   {
+    "vs": "brewing",
+    "note_zh": "brewing 是正在酝酿、还在形成；simmering 是已经在底下烧着，压着没爆"
+   },
+   {
+    "vs": "quiet",
+    "note_zh": "quiet 是没声音；simmering 是表面静，底下一直在发酵"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w508",
+  "term": "creeping",
+  "pos": "adj.",
+  "ipa": "/ˈkripɪŋ/",
+  "gloss_zh": "不知不觉慢慢渗进来的",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "There is [[creeping]] delay in every handoff."
+  ],
+  "examples_stage_b": [
+   "[[Creeping]] scope is why the June date keeps moving.",
+   "Watch for [[creeping]] exceptions. Each one looks small.",
+   "The [[creeping]] load on support did not show up in the first demo.",
+   "A [[creeping]] habit of skipping the checklist will undo the training.",
+   "[[Creeping]] doubt is worse than one loud objection."
+  ],
+  "contrast": [
+   {
+    "vs": "sudden",
+    "note_zh": "sudden 是突然出现；creeping 是不知不觉慢慢渗进来"
+   },
+   {
+    "vs": "mounting",
+    "note_zh": "mounting 是分量越积越重；creeping 是悄悄扩进来，一开始不容易看见"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w509",
+  "term": "come to a head",
+  "pos": "phr.",
+  "ipa": "/kʌm tə ə hed/",
+  "gloss_zh": "到了必须处理的关口、矛盾爆发",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The staffing fight will [[come to a head]] on Thursday."
+  ],
+  "examples_stage_b": [
+   "The night-shift issue [[came to a head]] when two tickets sat overnight.",
+   "If we keep postponing, the client complaint will [[come to a head]] in the review.",
+   "Ownership has to [[come to a head]] before anyone announces June.",
+   "The split between the offices [[came to a head]] after the second miss.",
+   "I would rather the argument [[come to a head]] now than in front of the client."
+  ],
+  "contrast": [
+   {
+    "vs": "simmering",
+    "note_zh": "simmering 是压着没爆；come to a head 是到了必须处理的关口"
+   },
+   {
+    "vs": "escalate",
+    "note_zh": "escalate 是升级加剧；come to a head 是矛盾顶到不得不摊开"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w510",
+  "term": "tipping point",
+  "pos": "n.",
+  "ipa": "/ˈtɪpɪŋ pɔɪnt/",
+  "gloss_zh": "临界点，过了就转向",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "We are close to a [[tipping point]] on operator trust."
+  ],
+  "examples_stage_b": [
+   "A third missed date could be the [[tipping point]] for the client.",
+   "The [[tipping point]] is when the night shift stops using the checklist.",
+   "Do not wait for the [[tipping point]]. Name an owner this week.",
+   "Support hit a [[tipping point]] after the second launch landed on the same day.",
+   "If training slips again, that is the [[tipping point]] for pausing June."
+  ],
+  "contrast": [
+   {
+    "vs": "inflection point",
+    "note_zh": "inflection point 是趋势方向改变的拐点；tipping point 是过了就转向、很难再拉回来"
+   },
+   {
+    "vs": "deadline",
+    "note_zh": "deadline 是截止日期；tipping point 是局面过了就变的那一点"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w511",
+  "term": "inflection point",
+  "pos": "n.",
+  "ipa": "/ɪnˈflekʃən pɔɪnt/",
+  "gloss_zh": "拐点，趋势方向改变的点",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The second office going live was an [[inflection point]]."
+  ],
+  "examples_stage_b": [
+   "I think we are at an [[inflection point]] in how support covers nights.",
+   "The review marked an [[inflection point]]: after that, June was no longer assumed.",
+   "Do not call every noisy week an [[inflection point]].",
+   "Hiring the night lead was the [[inflection point]] for the pilot.",
+   "If the client renews, that is an [[inflection point]], not just a good Thursday."
+  ],
+  "contrast": [
+   {
+    "vs": "tipping point",
+    "note_zh": "tipping point 是过了就翻过去；inflection point 是趋势拐弯，方向变了"
+   },
+   {
+    "vs": "turning point",
+    "note_zh": "turning point 更日常；inflection point 是分析讨论里说趋势改向的那一点"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w512",
+  "term": "escalate",
+  "pos": "v.",
+  "ipa": "/ˈeskəleɪt/",
+  "gloss_zh": "升级、加剧",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Do not [[escalate]] a scheduling miss into a public fight."
+  ],
+  "examples_stage_b": [
+   "The ticket [[escalated]] after nobody owned the night shift.",
+   "If the client note [[escalates]], we should get legal in the room.",
+   "A small exception [[escalated]] into a week of confused operators.",
+   "I would rather [[escalate]] the staffing gap now than hide it until June.",
+   "The argument [[escalated]] once the date moved without a reason."
+  ],
+  "contrast": [
+   {
+    "vs": "exacerbate",
+    "note_zh": "exacerbate 是把已经不好的变得更糟，偏读写；escalate 是升级、加剧，会上可以说"
+   },
+   {
+    "vs": "raise",
+    "note_zh": "raise 是提出来；escalate 是把事情升到更高一层，或让冲突加剧"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w513",
+  "term": "subside",
+  "pos": "v.",
+  "ipa": "/səbˈsaɪd/",
+  "gloss_zh": "（紧张、压力、风波）平息下去",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The tension should [[subside]] once an owner is named."
+  ],
+  "examples_stage_b": [
+   "Client worry did not [[subside]] after the polite apology.",
+   "Wait until the noise [[subsides]] before rewriting the whole plan.",
+   "The ticket volume [[subsided]] when the old screen came back.",
+   "I will not announce June while the argument is still refusing to [[subside]].",
+   "Pressure on the night shift [[subsided]] only after a second person joined."
+  ],
+  "contrast": [
+   {
+    "vs": "dissipate",
+    "note_zh": "dissipate 是散掉、不再成势；subside 是强度降下来、平息"
+   },
+   {
+    "vs": "calm down",
+    "note_zh": "calm down 常说人冷静；subside 常说紧张、压力、风波平息"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w514",
+  "term": "emanate",
+  "pos": "v.",
+  "ipa": "/ˈeməneɪt/",
+  "gloss_zh": "从某处散发、传出（压力、信号、影响）。当时听到的是 emanates",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The pressure [[emanates]] from headquarters."
+  ],
+  "examples_stage_b": [
+   "A sense of urgency [[emanates]] from the night shift.",
+   "Most of the delay [[emanates]] from the handoff, not from the tool.",
+   "The mixed signals [[emanate]] from two owners saying different dates.",
+   "If the worry [[emanates]] from one office, start the interviews there.",
+   "The confidence in the deck does not [[emanate]] from the logs."
+  ],
+  "contrast": [
+   {
+    "vs": "come from",
+    "note_zh": "come from 是来自；emanate 更书面，压力、信号、影响从某个源头传出来"
+   },
+   {
+    "vs": "stem from",
+    "note_zh": "stem from 是起因在那里；emanate 是从源头往外散、往外传"
+   }
+  ],
+  "usage": "rw",
+  "sayInstead": [
+   "come from"
+  ]
+ },
+ {
+  "id": "w515",
+  "term": "boil down to",
+  "pos": "phr. v.",
+  "ipa": "/bɔɪl daʊn tə/",
+  "gloss_zh": "归根结底是。当时听到的是 boiling down to",
+  "important_suggest": true,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "It all [[boils down to]] trust."
+  ],
+  "examples_stage_b": [
+   "It's [[boiling down to]] a staffing problem.",
+   "The June debate [[boils down to]] whether the night shift is real.",
+   "After an hour, the argument [[boiled down to]] who owns the handoff.",
+   "The client worry [[boils down to]] one missed Thursday.",
+   "Strip the noise away and the miss [[boils down to]] an unnamed owner."
+  ],
+  "contrast": [
+   {
+    "vs": "distill",
+    "note_zh": "distill 是把长的收成几句要点；boil down to 是说到最后其实就是那一点"
+   },
+   {
+    "vs": "crux",
+    "note_zh": "crux 是症结本身；boil down to 是把复杂问题收成那个核心"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w516",
+  "term": "dictate",
+  "pos": "v.",
+  "ipa": "/ˈdɪkteɪt/",
+  "gloss_zh": "（形势、规则）决定、迫使必须怎么做",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The night-shift load will [[dictate]] the timing."
+  ],
+  "examples_stage_b": [
+   "We shouldn't let short-term noise [[dictate]] the plan.",
+   "The client's calendar, not our deck, should [[dictate]] the visit.",
+   "Training capacity will [[dictate]] whether a second office can open.",
+   "Do not let one loud complaint [[dictate]] the whole rollout.",
+   "The logs should [[dictate]] the recommendation, not the hope for June."
+  ],
+  "contrast": [
+   {
+    "vs": "decide",
+    "note_zh": "decide 是人做决定；dictate 是形势或规则迫使你必须怎么做"
+   },
+   {
+    "vs": "influence",
+    "note_zh": "influence 是有影响；dictate 是几乎没有别的选择"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w517",
+  "term": "confounding factor",
+  "pos": "n.",
+  "ipa": "/kənˈfaʊndɪŋ ˈfæktər/",
+  "gloss_zh": "混杂因素，干扰因果判断的变量",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Seasonality is a [[confounding factor]] in that growth number."
+  ],
+  "examples_stage_b": [
+   "The new checklist is a [[confounding factor]] if we also changed staffing.",
+   "Do not credit the tool until we remove the [[confounding factor]] of extra training.",
+   "A holiday week is a [[confounding factor]] in the ticket drop.",
+   "The second office is a [[confounding factor]]. Keep the comparison to the first site.",
+   "If we ignore that [[confounding factor]], we will misread the pilot."
+  ],
+  "contrast": [
+   {
+    "vs": "cause",
+    "note_zh": "cause 是原因本身；confounding factor 是搅在一起、让你看不清因果的那个变量"
+   },
+   {
+    "vs": "noise",
+    "note_zh": "noise 是干扰信号；confounding factor 是会让你把结果错记到另一件事上的因素"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w518",
+  "term": "concatenation",
+  "pos": "n.",
+  "ipa": "/kənˌkætəˈneɪʃən/",
+  "gloss_zh": "一连串事情串在一起",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The miss was a [[concatenation]] of small handoff errors."
+  ],
+  "examples_stage_b": [
+   "The outcome was the [[concatenation]] of several quiet decisions.",
+   "Do not look for one villain. This was a [[concatenation]] of skipped checks.",
+   "A [[concatenation]] of date slips is what the client actually felt.",
+   "The outage was a [[concatenation]]: a late patch, then an uncovered night shift.",
+   "Treat the week as a [[concatenation]] of delays, not as one broken tool."
+  ],
+  "contrast": [
+   {
+    "vs": "series",
+    "note_zh": "series 是一系列；concatenation 更书面，强调一件接一件串在一起"
+   },
+   {
+    "vs": "knock-on effect",
+    "note_zh": "knock-on effect 是一件事带出下一件；concatenation 是好几件已经串成一串"
+   }
+  ],
+  "usage": "rw",
+  "sayInstead": [
+   "a chain of",
+   "a series of"
+  ]
+ },
+ {
+  "id": "w519",
+  "term": "feed into",
+  "pos": "phr. v.",
+  "ipa": "/fid ˈɪntu/",
+  "gloss_zh": "汇入、助长（某个结果）",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Skipped training will [[feed into]] Thursday's miss."
+  ],
+  "examples_stage_b": [
+   "The night-shift gap [[feeds into]] every client complaint.",
+   "Do not let side comments [[feed into]] a story the logs do not support.",
+   "Late reviews [[fed into]] the date slip more than the tool did.",
+   "Each small exception [[feeds into]] operator distrust.",
+   "I want the interviews to [[feed into]] the recommendation, not sit in an appendix."
+  ],
+  "contrast": [
+   {
+    "vs": "cause",
+    "note_zh": "cause 是直接导致；feed into 是汇进去、助长那个结果，不一定是唯一原因"
+   },
+   {
+    "vs": "stem from",
+    "note_zh": "stem from 是从哪里来；feed into 是往哪个结果里汇"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w520",
+  "term": "hinge on",
+  "pos": "phr. v.",
+  "ipa": "/hɪndʒ ɑn/",
+  "gloss_zh": "关键取决于",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "June [[hinges on]] whether the night shift finishes training."
+  ],
+  "examples_stage_b": [
+   "The recommendation [[hinges on]] a second office with the same result.",
+   "Client trust [[hinges on]] us keeping Thursday, not on a nicer deck.",
+   "The pause [[hinges on]] legal reading the exception this week.",
+   "Whether we expand [[hinges on]] support, not on the demo.",
+   "If the plan [[hinges on]] one person, it is not ready."
+  ],
+  "contrast": [
+   {
+    "vs": "depend on",
+    "note_zh": "depend on 是依赖；hinge on 是关键就卡在这一点上"
+   },
+   {
+    "vs": "contingent on",
+    "note_zh": "contingent on 更正式；hinge on 是会上会说的「关键取决于」"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w521",
+  "term": "predicated on",
+  "pos": "phr.",
+  "ipa": "/ˈpredɪkeɪtɪd ɑn/",
+  "gloss_zh": "以……为前提建立的",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The June plan is [[predicated on]] a trained night shift."
+  ],
+  "examples_stage_b": [
+   "The recommendation is [[predicated on]] logs we have not seen.",
+   "A second office is [[predicated on]] support actually covering nights.",
+   "Do not treat a plan [[predicated on]] hope as a date.",
+   "The client promise was [[predicated on]] legal signing this week.",
+   "If the premise moves, everything [[predicated on]] it has to move too."
+  ],
+  "contrast": [
+   {
+    "vs": "based on",
+    "note_zh": "based on 是根据；predicated on 更书面，整套计划是以这个前提立住的"
+   },
+   {
+    "vs": "hinge on",
+    "note_zh": "hinge on 是关键取决于；predicated on 是这件事是建立在那个前提上的"
+   }
+  ],
+  "usage": "rw",
+  "sayInstead": [
+   "based on",
+   "hinges on"
+  ]
+ },
+ {
+  "id": "w522",
+  "term": "knock-on effect",
+  "pos": "n.",
+  "ipa": "/ˈnɑk ɑn ɪˈfekt/",
+  "gloss_zh": "连锁反应、连带影响",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The date slip had a [[knock-on effect]] on training."
+  ],
+  "examples_stage_b": [
+   "Watch the [[knock-on effect]] if we pull the night-shift lead onto the demo.",
+   "A late legal read has a [[knock-on effect]] on the client note.",
+   "The [[knock-on effect]] of skipping Thursday is a messier Friday review.",
+   "Do not count only the direct delay. Count the [[knock-on effect]] on support.",
+   "Hiring freeze had a [[knock-on effect]] on who could cover nights."
+  ],
+  "contrast": [
+   {
+    "vs": "second-order",
+    "note_zh": "second-order 是后果的后果，偏分析；knock-on effect 是更口语的连锁、连带影响"
+   },
+   {
+    "vs": "fallout",
+    "note_zh": "fallout 是事发后的残局；knock-on effect 是一件事带出下一件"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w523",
+  "term": "spill over",
+  "pos": "phr. v.",
+  "ipa": "/spɪl ˈoʊvər/",
+  "gloss_zh": "溢出、波及到别处",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The night-shift fight will [[spill over]] into the client review."
+  ],
+  "examples_stage_b": [
+   "Do not let an internal argument [[spill over]] into the operator channel.",
+   "The delay [[spilled over]] from the first office into the second.",
+   "If training slips, the load will [[spill over]] onto support.",
+   "Keep the exception local. Do not let it [[spill over]] into a company note.",
+   "Frustration [[spilled over]] once Thursday was missed a second time."
+  ],
+  "contrast": [
+   {
+    "vs": "spread",
+    "note_zh": "spread 是扩散；spill over 是从原来的范围溢出去，波及别处"
+   },
+   {
+    "vs": "knock-on effect",
+    "note_zh": "knock-on effect 是连带下一环；spill over 是从这边溢到那边"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w524",
+  "term": "byproduct",
+  "pos": "n.",
+  "ipa": "/ˈbaɪˌprɑdəkt/",
+  "gloss_zh": "副产物、附带产生的结果",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The extra review was a [[byproduct]] of the date slip."
+  ],
+  "examples_stage_b": [
+   "Operator distrust is a [[byproduct]] of promises we could not keep.",
+   "Do not treat the cleaner checklist as a [[byproduct]]. It was the point.",
+   "A quieter launch is a useful [[byproduct]] of waiting for legal.",
+   "The night-shift load is a [[byproduct]] of opening two sites at once.",
+   "Confusion was a [[byproduct]] of two owners naming different dates."
+  ],
+  "contrast": [
+   {
+    "vs": "result",
+    "note_zh": "result 是结果；byproduct 是附带产生的，不一定是你本来要的"
+   },
+   {
+    "vs": "side effect",
+    "note_zh": "side effect 常带负面；byproduct 可以是附带的好结果或坏结果"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w525",
+  "term": "give rise to",
+  "pos": "phr. v.",
+  "ipa": "/ɡɪv raɪz tə/",
+  "gloss_zh": "引发、导致",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "A vague owner will [[give rise to]] another missed Thursday."
+  ],
+  "examples_stage_b": [
+   "The skipped checklist [[gave rise to]] a week of tickets.",
+   "Two dates in one note will [[give rise to]] client confusion.",
+   "The training gap [[gave rise to]] the night-shift errors.",
+   "Do not let a side comment [[give rise to]] a new workstream.",
+   "An unsigned exception can [[give rise to]] a public correction later."
+  ],
+  "contrast": [
+   {
+    "vs": "cause",
+    "note_zh": "cause 更直接；give rise to 是引发、带出后面那件事"
+   },
+   {
+    "vs": "lead to",
+    "note_zh": "lead to 更口语；give rise to 稍正式，意思接近「引发」"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w526",
+  "term": "be suggestive of",
+  "pos": "phr.",
+  "ipa": "/bi səˈdʒestɪv əv/",
+  "gloss_zh": "表明、暗示指向某个方向（还不是定论）",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The data [[is suggestive of]] a slowdown."
+  ],
+  "examples_stage_b": [
+   "That pattern [[is suggestive of]] a process issue.",
+   "Ask whether the night-shift errors [[are suggestive of]] training, not of the tool.",
+   "Nobody should call a quiet Tuesday [[suggestive of]] a solved handoff.",
+   "If the interviews [[are suggestive of]] two owners, stop writing as if there is one.",
+   "Say it plainly when the logs [[are suggestive of]] a skipped checklist."
+  ],
+  "contrast": [
+   {
+    "vs": "prove",
+    "note_zh": "prove 是证明成立；be suggestive of 是迹象指向这边，还不是定论"
+   },
+   {
+    "vs": "suggest",
+    "note_zh": "suggest 更口语；be suggestive of 偏书面，语气比随口猜强、比证明弱"
+   }
+  ],
+  "usage": "rw",
+  "sayInstead": [
+   "points to",
+   "suggests"
+  ]
+ },
+ {
+  "id": "w527",
+  "term": "bear scrutiny",
+  "pos": "phr.",
+  "ipa": "/ber ˈskrutəni/",
+  "gloss_zh": "经得起仔细审查",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The June date does not [[bear scrutiny]]."
+  ],
+  "examples_stage_b": [
+   "The recommendation will not [[bear scrutiny]] without the logs.",
+   "Ask whether the staffing plan can [[bear scrutiny]] from support.",
+   "A clean deck does not mean the story will [[bear scrutiny]].",
+   "The exception can [[bear scrutiny]] if legal has actually read it.",
+   "If the claim cannot [[bear scrutiny]], keep it out of the client note."
+  ],
+  "contrast": [
+   {
+    "vs": "hold up",
+    "note_zh": "hold up 是说法或计划站得住；bear scrutiny 是经得起仔细审查，更强调被盯着看"
+   },
+   {
+    "vs": "look good",
+    "note_zh": "look good 是表面好看；bear scrutiny 是细看也站得住"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w528",
+  "term": "hold up",
+  "pos": "phr. v.",
+  "ipa": "/hoʊld ʌp/",
+  "gloss_zh": "（说法、计划）站得住、经得起检验",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "That explanation does not [[hold up]]."
+  ],
+  "examples_stage_b": [
+   "The June plan will not [[hold up]] if the night shift is uncovered.",
+   "Ask whether the handoff story still [[holds up]] after Thursday.",
+   "A polite yes does not [[hold up]] as a commitment.",
+   "The recommendation [[held up]] once the second office showed the same gap.",
+   "If the claim cannot [[hold up]] in this room, do not put it in the client note."
+  ],
+  "contrast": [
+   {
+    "vs": "hold off",
+    "note_zh": "hold off 是先按住不做；hold up 在这里是说法、计划站得住，不是耽搁"
+   },
+   {
+    "vs": "bear scrutiny",
+    "note_zh": "bear scrutiny 是经得起仔细审查；hold up 是经检验后还站得住，更口语"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w529",
+  "term": "come across as",
+  "pos": "phr. v.",
+  "ipa": "/kʌm əˈkrɔs æz/",
+  "gloss_zh": "给人……的印象、显得",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "That note will [[come across as]] a dodge."
+  ],
+  "examples_stage_b": [
+   "A sudden June promise will [[come across as]] careless.",
+   "She did not [[come across as]] defensive. She named the gap.",
+   "If we skip the exception, the deck will [[come across as]] too clean.",
+   "The apology [[came across as]] late, even though the facts were right.",
+   "Do not [[come across as]] certain while the date is still in flux."
+  ],
+  "contrast": [
+   {
+    "vs": "seem",
+    "note_zh": "seem 是看起来；come across as 是给人留下的印象，常用于别人怎么听你"
+   },
+   {
+    "vs": "sound",
+    "note_zh": "sound 偏听起来；come across as 是整体给人的感觉"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w530",
+  "term": "ring true",
+  "pos": "phr.",
+  "ipa": "/rɪŋ tru/",
+  "gloss_zh": "听起来是真的、说得通",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The handoff story does not [[ring true]]."
+  ],
+  "examples_stage_b": [
+   "Her account of Thursday [[rang true]] once the logs appeared.",
+   "A perfect week does not [[ring true]] after two missed dates.",
+   "Ask which explanation [[rings true]] to the operators.",
+   "The apology [[rang true]] because it named the night shift.",
+   "If the June date does not [[ring true]] to support, do not announce it."
+  ],
+  "contrast": [
+   {
+    "vs": "plausible",
+    "note_zh": "plausible 是说得通、有可能；ring true 是听起来像真的，带着语感上的可信"
+   },
+   {
+    "vs": "true",
+    "note_zh": "true 是事实为真；ring true 是听着像真的，还不一定已经核实"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w531",
+  "term": "stack up",
+  "pos": "phr. v.",
+  "ipa": "/stæk ʌp/",
+  "gloss_zh": "放在一起比怎么样；（说法）站不站得住",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "How does the second office [[stack up]] against the first?"
+  ],
+  "examples_stage_b": [
+   "The June plan does not [[stack up]] once support is in the room.",
+   "Let's see how the new checklist [[stacks up]] after a real night shift.",
+   "Her account [[stacked up]] better than the deck.",
+   "If the numbers do not [[stack up]], we should not expand.",
+   "Ask how this pause [[stacks up]] against announcing a date we cannot keep."
+  ],
+  "contrast": [
+   {
+    "vs": "compare",
+    "note_zh": "compare 是比较；stack up 是放在一起看谁站得住、比下来怎么样"
+   },
+   {
+    "vs": "hold up",
+    "note_zh": "hold up 是说法站得住；stack up 还可以问两边放在一起比如何"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w532",
+  "term": "corroborate",
+  "pos": "v.",
+  "ipa": "/kəˈrɑbəreɪt/",
+  "gloss_zh": "（从另一个来源）印证",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The logs [[corroborate]] what the operators described."
+  ],
+  "examples_stage_b": [
+   "A second office would [[corroborate]] the handoff gap.",
+   "We need someone outside the demo team to [[corroborate]] Thursday.",
+   "The client email [[corroborated]] the missed night shift.",
+   "Do not treat one interview as enough to [[corroborate]] the story.",
+   "If support cannot [[corroborate]] the date, keep June off the note."
+  ],
+  "contrast": [
+   {
+    "vs": "bear out",
+    "note_zh": "bear out 是后来的事实站在你这边；corroborate 是另一个来源来印证"
+   },
+   {
+    "vs": "confirm",
+    "note_zh": "confirm 是确认；corroborate 是另有来源把同一件事撑住"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w533",
+  "term": "far-reaching",
+  "pos": "adj.",
+  "ipa": "/ˌfɑr ˈritʃɪŋ/",
+  "gloss_zh": "影响深远的；波及面广的",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "A public June promise would be [[far-reaching]]."
+  ],
+  "examples_stage_b": [
+   "The night-shift change is more [[far-reaching]] than a screen tweak.",
+   "Do not treat this as a local fix. The effects are [[far-reaching]].",
+   "A [[far-reaching]] pause needs a named owner, not a quiet delay.",
+   "The exception looks small and is still [[far-reaching]] for support.",
+   "If we skip training, the miss will be [[far-reaching]] across both offices."
+  ],
+  "contrast": [
+   {
+    "vs": "consequential",
+    "note_zh": "consequential 是后果重大；far-reaching 是波及面广、影响走得远"
+   },
+   {
+    "vs": "important",
+    "note_zh": "important 是重要；far-reaching 是影响伸得远，不只是眼前这一下"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w534",
+  "term": "sweeping",
+  "pos": "adj.",
+  "ipa": "/ˈswipɪŋ/",
+  "gloss_zh": "一概而论的、覆盖面过大的",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "That is a [[sweeping]] claim about both offices."
+  ],
+  "examples_stage_b": [
+   "A [[sweeping]] rewrite will hide the one handoff that failed.",
+   "Do not make a [[sweeping]] promise about June from one good demo.",
+   "The note was too [[sweeping]]. It blamed the whole team.",
+   "I would rather fix the night shift than announce a [[sweeping]] process change.",
+   "[[Sweeping]] language made a local exception sound like a company rule."
+  ],
+  "contrast": [
+   {
+    "vs": "broad",
+    "note_zh": "broad 是范围宽；sweeping 常带一概而论、覆盖过头"
+   },
+   {
+    "vs": "reductive",
+    "note_zh": "reductive 是把复杂压扁；sweeping 是一竿子打一片，例外被盖掉"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w535",
+  "term": "broad-brush",
+  "pos": "adj.",
+  "ipa": "/ˈbrɔd brʌʃ/",
+  "gloss_zh": "粗线条的、不抠细节的",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "This is a [[broad-brush]] plan, not a Thursday checklist."
+  ],
+  "examples_stage_b": [
+   "A [[broad-brush]] update is fine for the opening, not for the vote.",
+   "The review stayed [[broad-brush]] and never named the night shift.",
+   "Do not give the client a [[broad-brush]] date with no owner.",
+   "I want a [[broad-brush]] picture first, then the exception.",
+   "[[Broad-brush]] staffing numbers hid the uncovered nights."
+  ],
+  "contrast": [
+   {
+    "vs": "granular",
+    "note_zh": "granular 是抠到细节；broad-brush 是粗线条，先看大面"
+   },
+   {
+    "vs": "sweeping",
+    "note_zh": "sweeping 是一概而论、盖过例外；broad-brush 是粗，不一定已经说满"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w536",
+  "term": "rule of thumb",
+  "pos": "n.",
+  "ipa": "/rul əv θʌm/",
+  "gloss_zh": "经验法则",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "A useful [[rule of thumb]] is no launch without a named owner."
+  ],
+  "examples_stage_b": [
+   "My [[rule of thumb]] is to wait for the second office before announcing.",
+   "As a [[rule of thumb]], do not promise a date support has not accepted.",
+   "The [[rule of thumb]] broke when two launches landed on the same Thursday.",
+   "Use that [[rule of thumb]] for staffing, then check the exception.",
+   "A [[rule of thumb]] is not a law. Night shift still needs a real look."
+  ],
+  "contrast": [
+   {
+    "vs": "rule",
+    "note_zh": "rule 是规定；rule of thumb 是经验上大致管用的办法，不是铁律"
+   },
+   {
+    "vs": "guideline",
+    "note_zh": "guideline 是指导原则；rule of thumb 是口头上好记的经验法则"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w537",
+  "term": "on balance",
+  "pos": "phr.",
+  "ipa": "/ɑn ˈbæləns/",
+  "gloss_zh": "权衡下来、总的来看",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "[[On balance]], I would pause the announcement."
+  ],
+  "examples_stage_b": [
+   "[[On balance]], the quieter launch is safer than a public June date.",
+   "The demo went well. [[On balance]], support still cannot cover nights.",
+   "[[On balance]], naming an owner matters more than polishing the deck.",
+   "There are real costs to waiting. [[On balance]], I still would not expand.",
+   "[[On balance]], the second office is not ready, even with a good first week."
+  ],
+  "contrast": [
+   {
+    "vs": "net-net",
+    "note_zh": "net-net 是把账算完后的净结果；on balance 是权衡利弊后总的来看"
+   },
+   {
+    "vs": "overall",
+    "note_zh": "overall 是总体上；on balance 带着两边都看过再下判断"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w538",
+  "term": "that's a stretch",
+  "pos": "phr.",
+  "ipa": "/ðæts ə stretʃ/",
+  "gloss_zh": "这说法扯远了、有点牵强",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "[[That's a stretch]]. One good demo does not make June real."
+  ],
+  "examples_stage_b": [
+   "One quiet night does not prove the handoff is fixed. [[That's a stretch]].",
+   "If we call this a launch while legal has not signed, [[that's a stretch]].",
+   "Jumping from one office to the whole company? [[That's a stretch]].",
+   "I would not call support ready after the uncovered shift. [[That's a stretch]].",
+   "Unless the second site has finished training, [[that's a stretch]]."
+  ],
+  "contrast": [
+   {
+    "vs": "far-fetched",
+    "note_zh": "far-fetched 是牵强、不太可信；that's a stretch 是会上直接说「这扯远了」"
+   },
+   {
+    "vs": "I wouldn't go that far",
+    "note_zh": "I wouldn't go that far 是不同意说到那么满；that's a stretch 是这推论本身扯远了"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w539",
+  "term": "stark",
+  "pos": "adj.",
+  "ipa": "/stɑrk/",
+  "gloss_zh": "鲜明的、反差极大的；严峻的",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The contrast between the two offices is [[stark]]."
+  ],
+  "examples_stage_b": [
+   "The differences are [[stark]] once you sit with the night shift.",
+   "We face a [[stark]] choice: pause, or announce a date we cannot keep.",
+   "The [[stark]] reality is that support has no coverage on Thursday.",
+   "A [[stark]] gap showed up between the deck and the logs.",
+   "The review made the staffing hole look [[stark]], not theoretical."
+  ],
+  "contrast": [
+   {
+    "vs": "clear",
+    "note_zh": "clear 是清楚；stark 是反差极大、严峻得一目了然"
+   },
+   {
+    "vs": "sharp",
+    "note_zh": "sharp 可以是尖锐；stark 常接 contrast、choice、reality，反差或严峻很刺眼"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w540",
+  "term": "gulf",
+  "pos": "n.",
+  "ipa": "/ɡʌlf/",
+  "gloss_zh": "鸿沟、巨大差距",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "There's a [[gulf]] between the two sides."
+  ],
+  "examples_stage_b": [
+   "A [[gulf]] in expectations showed up after the demo.",
+   "The [[gulf]] between the deck and the night shift is the real issue.",
+   "Do not paper over the [[gulf]] with a shared slogan.",
+   "There is a [[gulf]] between what we promised and what Thursday looked like.",
+   "The [[gulf]] will not close until support is in the planning room."
+  ],
+  "contrast": [
+   {
+    "vs": "gap",
+    "note_zh": "gap 是差距；gulf 是鸿沟，宽、深、不容易跨过去"
+   },
+   {
+    "vs": "difference",
+    "note_zh": "difference 是不同；gulf 是两边隔得很开"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w541",
+  "term": "disjunction",
+  "pos": "n.",
+  "ipa": "/dɪsˈdʒʌŋkʃən/",
+  "gloss_zh": "脱节、两边对不上",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "There's a [[disjunction]] between what we promised and what we delivered."
+  ],
+  "examples_stage_b": [
+   "The [[disjunction]] between the deck and the night shift is obvious.",
+   "A [[disjunction]] in ownership is why Thursday had no name on it.",
+   "Do not ignore the [[disjunction]] between legal's note and the client email.",
+   "The review exposed a [[disjunction]] between training plans and actual coverage.",
+   "If that [[disjunction]] stays, June is only a slide."
+  ],
+  "contrast": [
+   {
+    "vs": "mismatch",
+    "note_zh": "mismatch 是对不上，已在词库；disjunction 更书面，强调两边脱节、对不齐"
+   },
+   {
+    "vs": "discrepancy",
+    "note_zh": "discrepancy 是本该一致却有出入；disjunction 是两边断开、接不上"
+   }
+  ],
+  "usage": "rw",
+  "sayInstead": [
+   "disconnect",
+   "mismatch"
+  ]
+ },
+ {
+  "id": "w542",
+  "term": "antithetical",
+  "pos": "adj.",
+  "ipa": "/ˌæntəˈθetɪkəl/",
+  "gloss_zh": "与……根本对立的",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "That approach is [[antithetical]] to how we build products."
+  ],
+  "examples_stage_b": [
+   "This is [[antithetical]] to long-term thinking.",
+   "A surprise date change is [[antithetical]] to the trust we asked operators for.",
+   "Hiding the exception is [[antithetical]] to an honest review.",
+   "The public promise is [[antithetical]] to the pause we agreed on Monday.",
+   "Skipping the night shift is [[antithetical]] to calling this ready."
+  ],
+  "contrast": [
+   {
+    "vs": "opposite",
+    "note_zh": "opposite 是相反；antithetical 是理念或原则上根本合不来"
+   },
+   {
+    "vs": "at odds with",
+    "note_zh": "at odds with 是不一致、有冲突；antithetical 是根本上对着来"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w543",
+  "term": "backdrop",
+  "pos": "n.",
+  "ipa": "/ˈbækdrɑp/",
+  "gloss_zh": "背景、大环境。常说 against the backdrop of",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Against the [[backdrop]] of slowing demand, the date got much harder."
+  ],
+  "examples_stage_b": [
+   "The review happened against a [[backdrop]] of two missed Thursdays.",
+   "Do not judge the pilot without the [[backdrop]] of an uncovered night shift.",
+   "The client note landed against a [[backdrop]] of already thin trust.",
+   "Against that [[backdrop]], a quieter launch is the honest move.",
+   "The hiring freeze is the [[backdrop]], not a side detail."
+  ],
+  "contrast": [
+   {
+    "vs": "background",
+    "note_zh": "background 是背景信息；backdrop 更常强调讨论发生时所处的大局面"
+   },
+   {
+    "vs": "context",
+    "note_zh": "context 是上下文；backdrop 是更大的环境衬在后面"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w544",
+  "term": "at odds with",
+  "pos": "phr.",
+  "ipa": "/æt ɑdz wɪð/",
+  "gloss_zh": "与……不一致、有冲突",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The June date is [[at odds with]] the training plan."
+  ],
+  "examples_stage_b": [
+   "The client note is [[at odds with]] what support told us on Monday.",
+   "A public promise is [[at odds with]] the pause we agreed in this room.",
+   "Her account is [[at odds with]] the logs from Thursday.",
+   "The deck is [[at odds with]] the night shift's actual coverage.",
+   "If the recommendation is [[at odds with]] the interviews, say so."
+  ],
+  "contrast": [
+   {
+    "vs": "inconsistent with",
+    "note_zh": "inconsistent with 是不一致；at odds with 是有冲突、顶着来"
+   },
+   {
+    "vs": "antithetical",
+    "note_zh": "antithetical 是原则上根本对立；at odds with 是眼下对不上、有冲突"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w545",
+  "term": "diverge",
+  "pos": "v.",
+  "ipa": "/daɪˈvɜrdʒ/",
+  "gloss_zh": "（观点、路径）分岔、走向不同",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The two offices began to [[diverge]] after the first miss."
+  ],
+  "examples_stage_b": [
+   "Support and sales [[diverged]] on whether June was real.",
+   "If the checklists [[diverge]], operators will invent a third way.",
+   "The stories [[diverged]] as soon as we asked about the night shift.",
+   "Do not let the client note [[diverge]] from what we said in the review.",
+   "Their paths [[diverge]] here: one office is trained, the other is not."
+  ],
+  "contrast": [
+   {
+    "vs": "differ",
+    "note_zh": "differ 是不同；diverge 是从同一点走开，路径或观点分岔"
+   },
+   {
+    "vs": "split",
+    "note_zh": "split 是裂开；diverge 是逐渐走向不同方向"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w546",
+  "term": "fly in the face of",
+  "pos": "phr.",
+  "ipa": "/flaɪ ɪn ðə feɪs əv/",
+  "gloss_zh": "与（事实、常识）明显相悖",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "A June promise would [[fly in the face of]] the logs."
+  ],
+  "examples_stage_b": [
+   "Calling the night shift covered would [[fly in the face of]] Thursday.",
+   "The client note [[flies in the face of]] what legal actually signed.",
+   "That recommendation [[flies in the face of]] both interviews.",
+   "Skipping training and still expanding would [[fly in the face of]] common sense.",
+   "The deck [[flew in the face of]] the operators' account of the handoff."
+  ],
+  "contrast": [
+   {
+    "vs": "contradict",
+    "note_zh": "contradict 是矛盾；fly in the face of 是公然和事实或常识对着干"
+   },
+   {
+    "vs": "at odds with",
+    "note_zh": "at odds with 是不一致；fly in the face of 语气更重，明显相悖"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w547",
+  "term": "talk past each other",
+  "pos": "phr.",
+  "ipa": "/tɔk pæst itʃ ˈʌðər/",
+  "gloss_zh": "各说各话，没有真正对上",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "We spent an hour and still [[talked past each other]]."
+  ],
+  "examples_stage_b": [
+   "Support and sales are [[talking past each other]] on the June date.",
+   "If we [[talk past each other]], the minutes will hide the real split.",
+   "The review failed because the two offices [[talked past each other]].",
+   "Let's stop and check terms. We may be [[talking past each other]].",
+   "They [[talk past each other]] whenever ownership comes up."
+  ],
+  "contrast": [
+   {
+    "vs": "disagree",
+    "note_zh": "disagree 是意见不同；talk past each other 是各说各话，根本没对上同一件事"
+   },
+   {
+    "vs": "on the same page",
+    "note_zh": "on the same page 是对齐了；talk past each other 是反面，话没接到一起"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w548",
+  "term": "bridge the gap",
+  "pos": "phr.",
+  "ipa": "/brɪdʒ ðə ɡæp/",
+  "gloss_zh": "弥合差距",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "We need a named owner to [[bridge the gap]] between the offices."
+  ],
+  "examples_stage_b": [
+   "Training is how we [[bridge the gap]] before the second site opens.",
+   "A shared checklist can [[bridge the gap]] between the deck and Thursday.",
+   "Do not expect a slogan to [[bridge the gap]] with support.",
+   "The review should [[bridge the gap]] between what sales promised and what nights can cover.",
+   "If we cannot [[bridge the gap]] this month, do not announce June."
+  ],
+  "contrast": [
+   {
+    "vs": "gulf",
+    "note_zh": "gulf 是鸿沟本身；bridge the gap 是去把差距接上"
+   },
+   {
+    "vs": "close the gap",
+    "note_zh": "close the gap 是把差距收掉；bridge the gap 是先搭一座桥，让两边接上"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w549",
+  "term": "fired up",
+  "pos": "adj. phr.",
+  "ipa": "/faɪərd ʌp/",
+  "gloss_zh": "情绪被点燃、很有干劲",
+  "important_suggest": true,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "The team is really [[fired up]] about the launch."
+  ],
+  "examples_stage_b": [
+   "Operators were [[fired up]] after the first office actually went live.",
+   "Do not confuse [[fired up]] with ready. Training still has to finish.",
+   "She came out of the review [[fired up]] and asked for the night-shift slot.",
+   "The room was [[fired up]] until someone asked who owned Thursday.",
+   "If people are [[fired up]], give them a real next step, not another slogan."
+  ],
+  "contrast": [
+   {
+    "vs": "excited",
+    "note_zh": "excited 是兴奋；fired up 是情绪被点燃，准备大干一场"
+   },
+   {
+    "vs": "angry",
+    "note_zh": "少数场合 fired up 可以是被激怒；交流里更常见是起劲了"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w550",
+  "term": "stalwart",
+  "pos": "n./adj.",
+  "ipa": "/ˈstɔlwərt/",
+  "gloss_zh": "坚定的支持者；忠实可靠的",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "She is a [[stalwart]] supporter of the quieter launch."
+  ],
+  "examples_stage_b": [
+   "He has been a [[stalwart]] of the night shift through every date slip.",
+   "A [[stalwart]] operator kept the old checklist alive when the new screen failed.",
+   "We need a [[stalwart]] owner, not a volunteer for one demo.",
+   "The [[stalwart]] few who stayed through the outage should be in Friday's review.",
+   "Do not take a [[stalwart]] yes for granted. Ask what would change it."
+  ],
+  "contrast": [
+   {
+    "vs": "loyal",
+    "note_zh": "loyal 是忠诚；stalwart 更强调长期站在这边、不怎么动摇"
+   },
+   {
+    "vs": "reliable",
+    "note_zh": "reliable 是靠得住；stalwart 是坚定的支持者，立场稳"
+   }
+  ],
+  "usage": "rw",
+  "sayInstead": [
+   "loyal supporter"
+  ]
+ },
+ {
+  "id": "w551",
+  "term": "politicize",
+  "pos": "v.",
+  "ipa": "/pəˈlɪtəsaɪz/",
+  "gloss_zh": "把事情政治化、拉进站队",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Let's not [[politicize]] this decision."
+  ],
+  "examples_stage_b": [
+   "A staffing gap is a delivery problem. Do not [[politicize]] it.",
+   "The review got [[politicized]] as soon as people started picking offices.",
+   "If we [[politicize]] the night shift, nobody will name the real miss.",
+   "Keep the exception technical. Do not [[politicize]] who raised it.",
+   "Once the date fight was [[politicized]], the logs stopped mattering."
+  ],
+  "contrast": [
+   {
+    "vs": "debate",
+    "note_zh": "debate 是争论对错；politicize 是把业务或技术问题拉进立场和站队"
+   },
+   {
+    "vs": "personalize",
+    "note_zh": "personalize 是扯到个人；politicize 是扯到阵营"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w552",
+  "term": "double down",
+  "pos": "phr. v.",
+  "ipa": "/ˈdʌbəl daʊn/",
+  "gloss_zh": "加倍坚持、加码原来的做法",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "I would not [[double down]] on a June date support has not accepted."
+  ],
+  "examples_stage_b": [
+   "They [[doubled down]] on the old screen after operators asked for the previous one.",
+   "If the logs disagree, do not [[double down]] on the deck.",
+   "The team [[doubled down]] on training instead of adding another office.",
+   "[[Double down]] on the handoff fix, not on a louder announcement.",
+   "He [[doubled down]] on Thursday even after the night shift said no."
+  ],
+  "contrast": [
+   {
+    "vs": "lean in",
+    "note_zh": "lean in 是往前倾、更投入；double down 是在原立场或原做法上加码"
+   },
+   {
+    "vs": "insist",
+    "note_zh": "insist 是坚持说；double down 是加码原来的做法，不只是嘴上不改口"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w553",
+  "term": "dig in",
+  "pos": "phr. v.",
+  "ipa": "/dɪɡ ɪn/",
+  "gloss_zh": "坚持不让步、顶住",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "Support [[dug in]] and refused to accept June."
+  ],
+  "examples_stage_b": [
+   "If legal [[digs in]] on the exception, we should not send the note.",
+   "The operators [[dug in]] until someone restored the old screen.",
+   "Do not [[dig in]] on a date the logs already contradict.",
+   "She [[dug in]] on naming an owner before any announcement.",
+   "Once both offices [[dig in]], the review will stall unless someone moves."
+  ],
+  "contrast": [
+   {
+    "vs": "dig into",
+    "note_zh": "dig into 是往下挖细节；dig in 是坚持不让步、顶住位置"
+   },
+   {
+    "vs": "stand firm",
+    "note_zh": "stand firm 是站稳；dig in 是顶住不退，常带双方僵着"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w554",
+  "term": "hedge",
+  "pos": "v.",
+  "ipa": "/hedʒ/",
+  "gloss_zh": "说话留余地、不把话说死",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Do not [[hedge]] if support has already said no to June."
+  ],
+  "examples_stage_b": [
+   "He [[hedged]] on the date and left the room with two versions.",
+   "A little [[hedging]] is fair while the logs are incomplete.",
+   "If you [[hedge]] every sentence, the client will not know the recommendation.",
+   "She refused to [[hedge]] on who owned the night shift.",
+   "The memo [[hedges]] so much that the decision disappears."
+  ],
+  "contrast": [
+   {
+    "vs": "qualify",
+    "note_zh": "qualify 是给说法加限定，让它更准；hedge 是留余地、不把话说死，有时是在躲"
+   },
+   {
+    "vs": "equivocate",
+    "note_zh": "equivocate 是故意含糊其辞；hedge 可以是谨慎留余地，不一定是在耍滑"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w555",
+  "term": "equivocate",
+  "pos": "v.",
+  "ipa": "/ɪˈkwɪvəkeɪt/",
+  "gloss_zh": "含糊其辞、故意不说清",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Do not [[equivocate]] on whether Thursday is covered."
+  ],
+  "examples_stage_b": [
+   "The owner [[equivocated]] until someone put the logs on the table.",
+   "If we [[equivocate]] in the client note, they will hear a yes.",
+   "Stop [[equivocating]] and say whether June is still real.",
+   "She did not [[equivocate]]. She said the night shift was uncovered.",
+   "A review that [[equivocates]] on ownership will miss again next week."
+  ],
+  "contrast": [
+   {
+    "vs": "hedge",
+    "note_zh": "hedge 是留余地；equivocate 是故意含糊，不把立场说清，偏负面"
+   },
+   {
+    "vs": "noncommittal",
+    "note_zh": "noncommittal 是不表态；equivocate 是用含糊的话绕开"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w556",
+  "term": "sidestep",
+  "pos": "v.",
+  "ipa": "/ˈsaɪdstep/",
+  "gloss_zh": "回避（问题）",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Do not [[sidestep]] the night-shift question."
+  ],
+  "examples_stage_b": [
+   "The deck [[sidestepped]] Thursday and jumped to the roadmap.",
+   "If we [[sidestep]] ownership, the same miss will return.",
+   "She refused to [[sidestep]] the exception in front of the client.",
+   "A joke [[sidestepped]] the date and wasted ten minutes.",
+   "The review [[sidestepped]] support and then wondered why June slipped."
+  ],
+  "contrast": [
+   {
+    "vs": "gloss over",
+    "note_zh": "gloss over 是轻轻带过、掩饰过去；sidestep 是绕开这个问题不接"
+   },
+   {
+    "vs": "avoid",
+    "note_zh": "avoid 是避开；sidestep 是问题已经到眼前，你侧身让过去"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w557",
+  "term": "categorical",
+  "pos": "adj.",
+  "ipa": "/ˌkætəˈɡɔrɪkəl/",
+  "gloss_zh": "斩钉截铁的、没有例外的（否认、拒绝）",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Support gave a [[categorical]] no to June."
+  ],
+  "examples_stage_b": [
+   "I want a [[categorical]] answer on who owns the night shift.",
+   "A [[categorical]] denial does not match the logs.",
+   "Do not turn a tentative pause into a [[categorical]] cancellation.",
+   "Her [[categorical]] refusal to skip training saved Thursday.",
+   "The client asked for a [[categorical]] date. We should not invent one."
+  ],
+  "contrast": [
+   {
+    "vs": "emphatic",
+    "note_zh": "emphatic 是语气重、强调；categorical 是没有例外、斩钉截铁，常用于否认或拒绝"
+   },
+   {
+    "vs": "clear",
+    "note_zh": "clear 是清楚；categorical 是不留余地的明确"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w558",
+  "term": "forthright",
+  "pos": "adj.",
+  "ipa": "/ˈfɔrθraɪt/",
+  "gloss_zh": "直截了当、坦率的",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Be [[forthright]] about the uncovered night shift."
+  ],
+  "examples_stage_b": [
+   "A [[forthright]] note would have saved the client a surprise.",
+   "She was [[forthright]] without turning the review into a fight.",
+   "I would rather a [[forthright]] no than a polite maybe.",
+   "The [[forthright]] account of Thursday is what the recommendation needed.",
+   "If we are not [[forthright]] now, June will become a public correction."
+  ],
+  "contrast": [
+   {
+    "vs": "blunt",
+    "note_zh": "blunt 是直、可能冲；forthright 是坦率直接，不一定伤人"
+   },
+   {
+    "vs": "candid",
+    "note_zh": "candid 是坦诚；forthright 更强调把话说直、不绕"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w559",
+  "term": "tacit",
+  "pos": "adj.",
+  "ipa": "/ˈtæsɪt/",
+  "gloss_zh": "默许的、没有明说但大家都懂的",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "There was [[tacit]] agreement to pause June."
+  ],
+  "examples_stage_b": [
+   "The night shift had [[tacit]] permission to skip the new checklist.",
+   "Do not treat silence as [[tacit]] approval of the date.",
+   "A [[tacit]] split between the offices showed up in who attended.",
+   "We had a [[tacit]] rule: no announcement without support.",
+   "The [[tacit]] owner was the person everyone already asked."
+  ],
+  "contrast": [
+   {
+    "vs": "implicit",
+    "note_zh": "implicit 是没明说但含在里面；tacit 更偏默许，大家都懂却没说破"
+   },
+   {
+    "vs": "unspoken",
+    "note_zh": "unspoken 是没说出口；tacit 常指没写下来却被默认的同意或规则"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w560",
+  "term": "stave off",
+  "pos": "phr. v.",
+  "ipa": "/steɪv ɔf/",
+  "gloss_zh": "暂时挡住、避免（坏事）发生",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "A quieter launch could [[stave off]] a public miss."
+  ],
+  "examples_stage_b": [
+   "Extra night coverage [[staved off]] a second Thursday failure.",
+   "Do not expect a slogan to [[stave off]] operator distrust.",
+   "We [[staved off]] the client escalation by naming an owner the same day.",
+   "Training can [[stave off]] the errors, but only if it actually happens.",
+   "A short pause may [[stave off]] a worse correction in June."
+  ],
+  "contrast": [
+   {
+    "vs": "preempt",
+    "note_zh": "preempt 是抢先动手，让对方来不及；stave off 是先挡住坏事，不一定已经解决"
+   },
+   {
+    "vs": "prevent",
+    "note_zh": "prevent 是防止发生；stave off 是暂时挡开，后面还可能再来"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w561",
+  "term": "shore up",
+  "pos": "phr. v.",
+  "ipa": "/ʃɔr ʌp/",
+  "gloss_zh": "加固、撑住（信心、论据、地位）",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "We need the logs to [[shore up]] the recommendation."
+  ],
+  "examples_stage_b": [
+   "A second office would [[shore up]] the claim that the handoff works.",
+   "Name an owner to [[shore up]] operator trust before June.",
+   "The extra review [[shored up]] a plan that was starting to wobble.",
+   "Do not [[shore up]] a weak date with a louder announcement.",
+   "Support joining the room [[shored up]] the pause."
+  ],
+  "contrast": [
+   {
+    "vs": "bolster",
+    "note_zh": "bolster 偏读写，是加强支撑；shore up 更口语，是把快撑不住的撑住"
+   },
+   {
+    "vs": "support",
+    "note_zh": "support 是支持；shore up 是已经有裂缝，再加固"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w562",
+  "term": "ride out",
+  "pos": "phr. v.",
+  "ipa": "/raɪd aʊt/",
+  "gloss_zh": "熬过、挺过（困难时期）",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "We can [[ride out]] this week if the night shift stays covered."
+  ],
+  "examples_stage_b": [
+   "The first office [[rode out]] the outage because the old screen came back.",
+   "Do not ask operators to [[ride out]] another uncovered Thursday.",
+   "A pause is how we [[ride out]] the training gap without a public miss.",
+   "Support cannot [[ride out]] two launches on the same day.",
+   "If we [[ride out]] the noise and keep the checklist, trust can return."
+  ],
+  "contrast": [
+   {
+    "vs": "survive",
+    "note_zh": "survive 是活下来；ride out 是把这段困难时期熬过去"
+   },
+   {
+    "vs": "wait out",
+    "note_zh": "wait out 是等它过去；ride out 是人还在局里，硬挺过这一段"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w563",
+  "term": "iron out",
+  "pos": "phr. v.",
+  "ipa": "/ˈaɪərn aʊt/",
+  "gloss_zh": "把（分歧、细节问题）逐个解决掉",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "Let's [[iron out]] the night-shift coverage before Friday."
+  ],
+  "examples_stage_b": [
+   "We still need to [[iron out]] who signs the exception.",
+   "The two offices [[ironed out]] the checklist after Thursday's miss.",
+   "Do not announce June while these handoff details are not [[ironed out]].",
+   "A short working session can [[iron out]] the training dates.",
+   "If we [[iron out]] ownership now, the review will be shorter."
+  ],
+  "contrast": [
+   {
+    "vs": "fix",
+    "note_zh": "fix 是修好；iron out 是把皱着的分歧或细节一个个抚平"
+   },
+   {
+    "vs": "hammer out",
+    "note_zh": "hammer out 是反复谈后敲定方案；iron out 是把剩下的问题逐个解决"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w564",
+  "term": "hammer out",
+  "pos": "phr. v.",
+  "ipa": "/ˈhæmər aʊt/",
+  "gloss_zh": "反复讨论后敲定（方案、协议）",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "We need a working session to [[hammer out]] the June plan."
+  ],
+  "examples_stage_b": [
+   "Support and legal [[hammered out]] the exception overnight.",
+   "Do not [[hammer out]] a date in the client meeting. Do it before.",
+   "The two offices [[hammered out]] a shared night-shift rule.",
+   "If we cannot [[hammer out]] ownership today, pause the announcement.",
+   "They [[hammered out]] a quieter launch after three hard reviews."
+  ],
+  "contrast": [
+   {
+    "vs": "iron out",
+    "note_zh": "iron out 是把细节问题逐个解决；hammer out 是反复讨论后把方案敲定"
+   },
+   {
+    "vs": "agree",
+    "note_zh": "agree 是同意；hammer out 是谈出来的，过程比较硬"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w565",
+  "term": "flesh out",
+  "pos": "phr. v.",
+  "ipa": "/fleʃ aʊt/",
+  "gloss_zh": "把框架补充完整",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "The outline is fine. Now [[flesh out]] the night-shift plan."
+  ],
+  "examples_stage_b": [
+   "We should [[flesh out]] who covers Thursday before the client note.",
+   "The pause is agreed. Next we [[flesh out]] the training dates.",
+   "Do not [[flesh out]] a June story while the owner is still unnamed.",
+   "She [[fleshed out]] the exception with the actual logs.",
+   "If we [[flesh out]] the handoff now, Friday's review can stay short."
+  ],
+  "contrast": [
+   {
+    "vs": "expand",
+    "note_zh": "expand 是扩大；flesh out 是把已有框架补完整，不是另起一套"
+   },
+   {
+    "vs": "detail",
+    "note_zh": "detail 是讲细节；flesh out 是给骨架加上能落地的内容"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w566",
+  "term": "zero in on",
+  "pos": "phr. v.",
+  "ipa": "/ˈzɪroʊ ɪn ɑn/",
+  "gloss_zh": "聚焦到、锁定（关键点）",
+  "important_suggest": false,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "Let's [[zero in on]] the night-shift gap."
+  ],
+  "examples_stage_b": [
+   "The review finally [[zeroed in on]] the unnamed owner.",
+   "If we [[zero in on]] Thursday, the rest of the deck can wait.",
+   "Do not [[zero in on]] the screen and miss the handoff.",
+   "The interviews [[zeroed in on]] training, not on the tool.",
+   "[[Zero in on]] the one exception legal still has not read."
+  ],
+  "contrast": [
+   {
+    "vs": "pin down",
+    "note_zh": "pin down 是把含糊的钉死、问清楚；zero in on 是把注意力收到那一点上"
+   },
+   {
+    "vs": "focus on",
+    "note_zh": "focus on 是关注；zero in on 是收窄并锁定那个关键点"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w567",
+  "term": "grapple with",
+  "pos": "phr. v.",
+  "ipa": "/ˈɡræpəl wɪð/",
+  "gloss_zh": "努力应对、苦苦琢磨（难题）",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "We are still [[grappling with]] who owns the night shift."
+  ],
+  "examples_stage_b": [
+   "The team has been [[grappling with]] the same handoff for three weeks.",
+   "Do not pretend we have solved it. We are still [[grappling with]] coverage.",
+   "Support is [[grappling with]] two launches and one uncovered Thursday.",
+   "If we keep [[grappling with]] the date in public, trust will slip.",
+   "The review should show what we are [[grappling with]], not a fake close."
+  ],
+  "contrast": [
+   {
+    "vs": "deal with",
+    "note_zh": "deal with 是处理；grapple with 是难题还在手里，正在费力应对"
+   },
+   {
+    "vs": "struggle with",
+    "note_zh": "struggle with 是吃力；grapple with 是抓住问题在较劲、在琢磨"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w568",
+  "term": "contend with",
+  "pos": "phr. v.",
+  "ipa": "/kənˈtend wɪð/",
+  "gloss_zh": "不得不应付（困难、对手）",
+  "important_suggest": false,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "Support has to [[contend with]] an uncovered night shift."
+  ],
+  "examples_stage_b": [
+   "The second office must [[contend with]] the same training gap.",
+   "We are [[contending with]] a client who already heard June.",
+   "Do not ignore what operators [[contend with]] after the screen changes.",
+   "The night lead is [[contending with]] tickets and a missing checklist.",
+   "If we expand now, both sites will [[contend with]] the same thin coverage."
+  ],
+  "contrast": [
+   {
+    "vs": "grapple with",
+    "note_zh": "grapple with 是费力琢磨、较劲；contend with 是不得不应付眼前的困难或对手"
+   },
+   {
+    "vs": "face",
+    "note_zh": "face 是面对；contend with 是得动手应付，不是只看见"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w569",
+  "term": "plugged in",
+  "pos": "adj. phr.",
+  "ipa": "/plʌɡd ɪn/",
+  "gloss_zh": "消息灵通、在圈子里。当时听到的是 very plugged in",
+  "important_suggest": true,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "She's very [[plugged in]] to the local operator community."
+  ],
+  "examples_stage_b": [
+   "Ask someone [[plugged in]] before we guess what the night shift thinks.",
+   "He is [[plugged in]] enough to know which date support will actually accept.",
+   "If you are not [[plugged in]] to that office, do not speak for them.",
+   "A [[plugged in]] reviewer caught the exception the deck skipped.",
+   "Stay [[plugged in]] to the operators, not only to the steering group."
+  ],
+  "contrast": [
+   {
+    "vs": "informed",
+    "note_zh": "informed 是知情；plugged in 是在圈子里，知道现在真正在发生什么"
+   },
+   {
+    "vs": "connected",
+    "note_zh": "connected 是有人脉；plugged in 是消息灵、跟得上现场"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w570",
+  "term": "comprehend",
+  "pos": "v.",
+  "ipa": "/ˌkɑmprɪˈhend/",
+  "gloss_zh": "理解、真正领会",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "I don't think they fully [[comprehend]] the risk."
+  ],
+  "examples_stage_b": [
+   "The client does not [[comprehend]] how thin Thursday's coverage is.",
+   "If sales cannot [[comprehend]] the training load, they will keep promising June.",
+   "She [[comprehended]] the exception faster than the rest of the room.",
+   "Do not assume a nod means they [[comprehend]] the night-shift constraint.",
+   "We need operators to [[comprehend]] the new checklist, not just receive it."
+  ],
+  "contrast": [
+   {
+    "vs": "understand",
+    "note_zh": "understand 是日常的理解；comprehend 稍正式，强调真正领会"
+   },
+   {
+    "vs": "grasp",
+    "note_zh": "grasp 是抓住要点；comprehend 是把事情真正吃透"
+   }
+  ],
+  "usage": "rw",
+  "sayInstead": [
+   "understand",
+   "grasp"
+  ]
+ },
+ {
+  "id": "w571",
+  "term": "surface area",
+  "pos": "n.",
+  "ipa": "/ˈsɜrfɪs ˈeriə/",
+  "gloss_zh": "接触面、覆盖范围（比喻）。当时听到的是 breadth of the surface area；不是几何面积",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "We need to understand the breadth of the [[surface area]] we're covering."
+  ],
+  "examples_stage_b": [
+   "The night shift is a large [[surface area]] the demo never touched.",
+   "Opening a second office doubles the [[surface area]] support has to watch.",
+   "Keep the pilot's [[surface area]] small until the handoff is real.",
+   "The exception increased our [[surface area]] with legal and with the client.",
+   "If the [[surface area]] is this wide, one owner cannot cover it."
+  ],
+  "contrast": [
+   {
+    "vs": "surface",
+    "note_zh": "surface 在词库里是动词，把问题提出来；surface area 是比喻接触面、覆盖范围"
+   },
+   {
+    "vs": "scope",
+    "note_zh": "scope 是范围；surface area 是你实际碰到、要盯住的那一面有多宽"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w572",
+  "term": "quest",
+  "pos": "n.",
+  "ipa": "/kwest/",
+  "gloss_zh": "探寻、长期追求",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "This is a [[quest]] for a handoff operators will actually use."
+  ],
+  "examples_stage_b": [
+   "The [[quest]] for a June date skipped the night-shift question.",
+   "Their [[quest]] to rebuild trust started with a quieter launch.",
+   "Do not turn a staffing fix into a [[quest]] for a perfect process.",
+   "The team's [[quest]] for one owner is what Friday's review is about.",
+   "A [[quest]] for cleaner slides will not cover Thursday."
+  ],
+  "contrast": [
+   {
+    "vs": "search",
+    "note_zh": "search 是寻找；quest 是带着目标的长期探寻，过程更长"
+   },
+   {
+    "vs": "goal",
+    "note_zh": "goal 是目标本身；quest 是奔着那个目标去找、去追的过程"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w573",
+  "term": "be slated to",
+  "pos": "phr.",
+  "ipa": "/bi ˈsleɪtɪd tə/",
+  "gloss_zh": "原定、计划于",
+  "important_suggest": true,
+  "domain": "business",
+  "track": "business",
+  "examples_stage_a": [
+   "The product [[is slated to]] launch in March."
+  ],
+  "examples_stage_b": [
+   "He [[is slated to]] take over the night shift next month.",
+   "The second office [[is slated to]] open after training, not before.",
+   "If legal [[is slated to]] read the exception Friday, do not send the note Thursday.",
+   "The review [[was slated to]] close the date. It did not.",
+   "Support [[is slated to]] join, so do not lock June without them."
+  ],
+  "contrast": [
+   {
+    "vs": "scheduled to",
+    "note_zh": "scheduled to 是已排期；be slated to 是原定、被安排去做，语气接近"
+   },
+   {
+    "vs": "plan to",
+    "note_zh": "plan to 是打算；be slated to 是已经排上，像日程里有这一笔"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w574",
+  "term": "rhetoric",
+  "pos": "n.",
+  "ipa": "/ˈretərɪk/",
+  "gloss_zh": "说辞、公开表述（常暗示和实际有差距）",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The [[rhetoric]] has gotten ahead of the reality."
+  ],
+  "examples_stage_b": [
+   "Despite all the [[rhetoric]] about readiness, the night shift is still uncovered.",
+   "Listen to the [[rhetoric]] in the client note, then check Thursday.",
+   "The launch [[rhetoric]] sounded certain. The logs did not.",
+   "I care less about the [[rhetoric]] and more about who owns the handoff.",
+   "Public [[rhetoric]] about a quieter rollout still has to match the calendar."
+  ],
+  "contrast": [
+   {
+    "vs": "language",
+    "note_zh": "language 是用语；rhetoric 是公开说辞，有时听着满、落地不一定跟上"
+   },
+   {
+    "vs": "talk",
+    "note_zh": "talk 是说话；rhetoric 是成套的公开表述，会上常拿来对照实际"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w575",
+  "term": "societal cohesion",
+  "pos": "n.",
+  "ipa": "/səˈsaɪətəl koʊˈhiʒən/",
+  "gloss_zh": "社会凝聚力",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The policy could weaken [[societal cohesion]]."
+  ],
+  "examples_stage_b": [
+   "A sudden rule change can strain [[societal cohesion]] even if the math looks clean.",
+   "The discussion turned to [[societal cohesion]], not only to delivery dates.",
+   "If trust splits by office, that is a small version of lost [[societal cohesion]].",
+   "Leaders asked whether the rollout would help or hurt [[societal cohesion]].",
+   "[[Societal cohesion]] is about whether people still feel bound together."
+  ],
+  "contrast": [
+   {
+    "vs": "unity",
+    "note_zh": "unity 是团结；societal cohesion 是一个社会里人们还能绑在一起、有互信"
+   },
+   {
+    "vs": "morale",
+    "note_zh": "morale 是士气；societal cohesion 是更大范围的共同感和互信"
+   }
+  ],
+  "usage": "speak"
+ },
+ {
+  "id": "w576",
+  "term": "manufacturing powerhouse",
+  "pos": "n.",
+  "ipa": "/ˌmænjəˈfæktʃərɪŋ ˈpaʊərhaʊs/",
+  "gloss_zh": "制造业强国、制造业重镇",
+  "important_suggest": true,
+  "domain": "both",
+  "track": "advanced",
+  "examples_stage_a": [
+   "The region remains a [[manufacturing powerhouse]]."
+  ],
+  "examples_stage_b": [
+   "The city has become a [[manufacturing powerhouse]] in electric vehicles.",
+   "Do not treat a [[manufacturing powerhouse]] as if it only assembled parts.",
+   "Their pitch leaned on being a [[manufacturing powerhouse]], not a software shop.",
+   "A [[manufacturing powerhouse]] still needs a reliable night shift.",
+   "The visit made sense because the site is a [[manufacturing powerhouse]] for that component."
+  ],
+  "contrast": [
+   {
+    "vs": "factory town",
+    "note_zh": "factory town 是工厂城镇；manufacturing powerhouse 是制造能力特别突出的国家、地区或公司"
+   },
+   {
+    "vs": "industrial hub",
+    "note_zh": "industrial hub 是工业枢纽；manufacturing powerhouse 更强调制造实力本身很强"
+   }
+  ],
+  "usage": "speak"
  }
 ]

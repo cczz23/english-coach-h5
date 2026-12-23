@@ -229,3 +229,25 @@ Spoken lines (7): let's not get ahead of ourselves, that doesn't necessarily fol
 Apostrophes in the new terms are the straight apostrophe already used in this file (`let's`, `doesn't`, `wouldn't`), not a curly quote.
 
 Lexicon after this batch: 340 words. Tracks: business 117, advanced 211, life 12. Usage: speak 291, rw 49. No hosting deploy with this batch.
+
+## 2026-12-24 — Lexicon batch: pace, evidence, spoken transitions, encounter-log words
+
+Chris approved this exact list on 2026-12-24 (Beijing time) with “按这批上线.” Add 100 new entries, ids `w477`–`w576`, in that order. The 2026-11-22 force-and-pace set is already batch 6 in these docs (`w427`–`w476`), so this one is recorded as the next batch. Do not re-add any existing term. Checked the previous 340 terms, including hyphen and space variants. None of these 100 were already in the file, so none were skipped. Do not change the approved list. `degrossing` stays out: it is the investing sense of cutting gross exposure, and it was deliberately left off this batch.
+
+No slang. No new life entries. No SRS. `EX_MAX` stays 5. No slider, state-machine, sync, or UI change. Old ids, sentences, and usage tags stay as they were. Business entries use `domain: business`. Advanced entries use `domain: both`. Example scenes are reviews, timelines, recommendations, and pushback he can say in a meeting. English only in the examples. No finance or SaaS jargon of the kind he already passes on sight. Each new entry has one Stage A line, five distinct Stage B scenes, and `contrast`.
+
+Heard forms from the encounter log keep the approved headword. The gloss or a contrast note records the form he wrote down: dissipate (dissipated), emanate (emanates), boil down to (boiling down to), plugged in (very plugged in), still around (is still around), snap back (snap back violently; one or two examples may use violently), on reflection (so on reflection of that; reflecting on that is also natural; contrasted with in hindsight), surface area (breadth of the surface area; metaphorical contact area or coverage, not geometric area; contrasted with the verb surface).
+
+Sense limits: `hold up` is a claim, plan, or argument standing up, not a delay, and is contrasted with `hold off`. `dig in` is refusing to give way, not starting to eat, and not `dig into`. `hedge` is qualifying what you say, not a finance hedge. `stack up` is how something compares, or whether a claim holds. `dictate` is the situation or rules determining what must be done. `plateau` is leveling off after growth or progress. `rhetoric` often implies a gap between what is said and what is done, but that gap is not forced into every example.
+
+| track / usage | count | why these |
+| --- | --- | --- |
+| business / speak | 32 | Meeting transitions, outcomes and momentum, boiling down, holding up, stance moves, and getting work unstuck, plus plugged in and be slated to. |
+| advanced / speak | 61 | Change over time, pressure and tipping points, cause and spillover, evidence and judgment, gaps and opposition, stance, and coping verbs, plus encounter-log situation words. |
+| advanced / rw | 7 | Recognize, and say something simpler: emanate (come from), concatenation (a chain of / a series of), predicated on (based on / hinges on), be suggestive of (points to / suggests), disjunction (disconnect / mismatch), stalwart (loyal supporter), comprehend (understand / grasp). |
+
+`important_suggest` is true only on the 33 items from Chris's encounter log: for everyone's benefit, on reflection, as we've been saying all along, dissipate, pan out, kick in, pile up, on the brink of, snap back, retrenchment, still around, emanate, boil down to, dictate, confounding factor, concatenation, be suggestive of, stark, gulf, disjunction, antithetical, backdrop, fired up, stalwart, politicize, plugged in, comprehend, surface area, quest, be slated to, rhetoric, societal cohesion, manufacturing powerhouse. The other 67 are false.
+
+Apostrophes in the new terms are the straight apostrophe already used in this file (`everyone's`, `we've`, `that's`), not a curly quote.
+
+Lexicon after this batch: 440 words. Tracks: business 149, advanced 279, life 12. Usage: speak 384, rw 56. No hosting deploy with this batch.
