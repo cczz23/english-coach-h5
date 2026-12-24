@@ -251,3 +251,9 @@ Sense limits: `hold up` is a claim, plan, or argument standing up, not a delay, 
 Apostrophes in the new terms are the straight apostrophe already used in this file (`everyone's`, `we've`, `that's`), not a curly quote.
 
 Lexicon after this batch: 440 words. Tracks: business 149, advanced 279, life 12. Usage: speak 384, rw 56. No hosting deploy with this batch.
+
+## 2026-12-24 — Encounter originals in Stage B; later expansions keep this richer style
+
+Chris approved putting the real sentence from the original conversation into one named Stage B example on each encounter card where that sentence was found. Each of those cards still has one Stage A line and five Stage B lines. Stage A stays as written. Only the named Stage B slot changes. `w494` still around stays as written because the original sentence was not found. `degrossing` stays out. Do not add the editorial marker `[…]`. For `boil down to`, write **boiling**, not the transcript’s “boring”. Keep spoken repetitions. Wrap the target in `[[highlight]]`. Straight apostrophes only. Lexicon stays at 440 cards. No hosting deploy with this change.
+
+Chris also said both approaches are fine, and asked to record this for later: when the lexicon is expanded again, expand words in this richer way.
