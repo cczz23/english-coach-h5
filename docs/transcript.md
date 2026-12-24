@@ -252,8 +252,8 @@ Apostrophes in the new terms are the straight apostrophe already used in this fi
 
 Lexicon after this batch: 440 words. Tracks: business 149, advanced 279, life 12. Usage: speak 384, rw 56. No hosting deploy with this batch.
 
-## 2026-12-24 — Encounter originals in Stage B; later expansions keep this richer style
+## 2026-12-24 — Encounter originals in Stage B; later expansions use richer example scenes
 
 Chris approved putting the real sentence from the original conversation into one named Stage B example on each encounter card where that sentence was found. Each of those cards still has one Stage A line and five Stage B lines. Stage A stays as written. Only the named Stage B slot changes. `w494` still around stays as written because the original sentence was not found. `degrossing` stays out. Do not add the editorial marker `[…]`. For `boil down to`, write **boiling**, not the transcript’s “boring”. Keep spoken repetitions. Wrap the target in `[[highlight]]`. Straight apostrophes only. Lexicon stays at 440 cards. No hosting deploy with this change.
 
-Chris also said both approaches are fine, and asked to record this for later: when the lexicon is expanded again, expand words in this richer way.
+Chris also said both plans are fine, and asked to record the scene-expansion requirement for later. Later new lexicon batches must rotate example scenes and must not keep repeating one operations story: a new office or site, night shift, handoff, Thursday review, the June launch, support, training, and checklists. Rotate among investment discussion, interviews and expert conversations, product and technical reviews, hiring and organization, negotiation, client renewal, and a small amount of daily life. Within one batch, do not reuse the same scene over and over. Do not rewrite existing cards just for scene variety. The encounter-word original sentences are separate and already applied. He did not ask to rewrite existing examples now, except those encounter-word original sentences.
