@@ -181,7 +181,7 @@ Chris 2026-12-30 说已有例句仍在重复那套窄场景，尤其是较新的
 
 不机械替换 office、support、training、Thursday、June、site、client。自然的一次性场景留下，例如医生诊所回电、顺路去办公室、招聘小组周四投票、周四 IC。32 条生词本原句保持原样，包括口头重复，以及 **boiling down to**、**manufacturing power house**。`w494` still around 找不到原句，只改它里面属于那套运营故事的例句。不改 id、顺序、term、pos、ipa、gloss、domain、track、usage、contrast、sayInstead 或其他非例句字段。不加 apex、talk down、sit with、be drawn in by、sweet nectar、due humility。不加 `degrossing`。每张卡仍是 Stage A 一句、Stage B 五句。目标词仍放在 `[[highlight]]` 里。直撇号。例句只用英文。词库仍是 440 条。
 
-改写后的场景在投资讨论、访谈和专家对话、产品和技术评审、招聘和组织、谈判、客户续约，以及少量日常生活之间轮换。不新造一套反复故事。前后对照写在 `docs/scene-rewrite-review.md`。这次不合并，也不部署。
+改写后的场景在投资讨论、访谈和专家对话、产品和技术评审、招聘和组织、谈判、客户续约，以及少量日常生活之间轮换。不新造一套反复故事。第一稿去掉了旧运营故事，但又反复落到 term sheet、renewal、permission、second expert、account team、approval path。修订时把不属于旧运营故事的句子恢复原样，包括 `w489` Stage A「The extra coverage should kick in next week.」，并把仍属旧故事的句子改成互不相同的具体场景。前后对照写在 `docs/scene-rewrite-review.md`，每一对旧句和新句都与 `words.json` 一致。这次不合并，也不部署。
 
 ## 学习流 Stage A → B
 

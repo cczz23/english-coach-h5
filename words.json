@@ -6105,7 +6105,7 @@
    "The extra review was [[warranted]]; the draft hid the exception.",
    "A public apology is not [[warranted]] for a typo in an internal note.",
    "Her skepticism was [[warranted]] after the date slipped twice.",
-   "Pausing the follow-on is [[warranted]] until the founder answers the customer calls.",
+   "Pausing the follow-on is [[warranted]] until we see last quarter's cash conversion.",
    "That sharp email was not [[warranted]] by a scheduling miss."
   ],
   "contrast": [
@@ -6135,7 +6135,7 @@
   "examples_stage_b": [
    "Blame in the postmortem felt [[unwarranted]]; the vendor missed the window.",
    "An [[unwarranted]] guess about motive turned a scheduling note into a fight.",
-   "Calling the trial a failure is [[unwarranted]] when two reference customers have not replied.",
+   "Calling the reference a failure is [[unwarranted]] when two customers have not replied.",
    "I cut the [[unwarranted]] adjective before the note went to the chair.",
    "His confidence was [[unwarranted]] given how thin the interviews were."
   ],
@@ -6166,7 +6166,7 @@
   "examples_stage_b": [
    "We [[overstated]] interest because three friendly users sounded like a crowd.",
    "The headline [[overstated]] the outage; only the export failed.",
-   "A polished demo can [[overstate]] how much of the workflow a nurse still does by hand.",
+   "A polished demo can [[overstate]] how little a warehouse picker still does by hand.",
    "Her note [[overstated]] agreement. Two people were still unconvinced.",
    "The risk section is fair. The opening [[overstates]] how sure we are."
   ],
@@ -6226,11 +6226,11 @@
    "A yes today would be [[premature]]."
   ],
   "examples_stage_b": [
-   "Naming a close date is [[premature]] until the lead investor confirms.",
+   "Naming a markup is [[premature]] until the lead partner has read the memo.",
    "I marked the recommendation [[premature]] and asked for the missing interviews.",
    "Judging the new editor after one draft is [[premature]].",
    "The celebration note felt [[premature]]. Legal had not signed off.",
-   "It is [[premature]] to throw out the winter coats after one warm afternoon."
+   "It is [[premature]] to pack the winter coats after one warm afternoon."
   ],
   "contrast": [
    {
@@ -6445,7 +6445,7 @@
   "examples_stage_b": [
    "Blaming the outage on the new hire is [[far-fetched]].",
    "One angry email is a [[far-fetched]] account of why the launch slipped.",
-   "I cut the [[far-fetched]] picture of every hospital adopting this by year-end.",
+   "I cut the [[far-fetched]] picture of every clinic adopting this by year-end.",
    "It is not impossible. It is [[far-fetched]] without a second source.",
    "The motive he offered is the [[far-fetched]] part. The sequence is not."
   ],
@@ -6506,7 +6506,7 @@
   ],
   "examples_stage_b": [
    "A [[muted]] response to a miss like that should worry us.",
-   "Keep the praise [[muted]] until she has actually tried the new route to school.",
+   "Keep the praise [[muted]] until she has tried the new route to school.",
    "The write-up sounds [[muted]] because the disagreement was edited out.",
    "Interest looks [[muted]], not gone. People are waiting on the policy note.",
    "His [[muted]] delivery did not match the deadline sitting under the calm."
@@ -6940,7 +6940,7 @@
   ],
   "examples_stage_b": [
    "Clarity [[outweighs]] speed on this note.",
-   "One unhappy clinic does not [[outweigh]] the same pattern at six hospitals.",
+   "One late invoice does not [[outweigh]] six months of on-time payment.",
    "The cost of waiting [[outweighs]] the comfort of another draft.",
    "Her objection [[outweighs]] the cosmetic edits.",
    "Say in the memo which factor [[outweighs]] the others."
@@ -7036,7 +7036,7 @@
    "[[Surface]] the exception in the opening, not the appendix.",
    "She [[surfaced]] the staffing gap without making it personal.",
    "If we do not [[surface]] it now, it shows up as a surprise in review.",
-   "The questions [[surfaced]] a split between the two founders."
+   "The questions [[surfaced]] a split between the two hiring managers."
   ],
   "contrast": [
    {
@@ -7218,7 +7218,7 @@
    "There is [[friction]] between drafting and approval."
   ],
   "examples_stage_b": [
-   "Most of the [[friction]] sits in the approval step, not in the work itself.",
+   "Most of the [[friction]] sits in the data mapping, not in the screen itself.",
    "A shared template cut the [[friction]] without adding a meeting.",
    "Name the [[friction]] before it hardens into a story about personalities.",
    "The client feels the [[friction]] when we ask for the same file twice.",
@@ -7377,7 +7377,7 @@
    "Call it an [[impasse]] when another hour will not produce a decision.",
    "A smaller question broke the [[impasse]]: what can go out without the new policy.",
    "Don't cover an [[impasse]] with a vague action item.",
-   "The two founders hit an [[impasse]] and stopped answering."
+   "The two vendors hit an [[impasse]] and stopped answering the pricing questions."
   ],
   "contrast": [
    {
@@ -7436,7 +7436,7 @@
   ],
   "examples_stage_b": [
    "Ask someone outside the project. We share the same [[blind spot]].",
-   "The [[blind spot]] was after-sales service, which never came up in the expert calls.",
+   "The [[blind spot]] was weekend demand, which never came up in the interviews.",
    "A useful reviewer catches your [[blind spot]] instead of rewriting the prose.",
    "Confidence can hide a [[blind spot]] about how the work actually gets done.",
    "The review named one [[blind spot]]: nobody covered the weekend on-call."
@@ -7469,7 +7469,7 @@
    "Blame is a [[red herring]]. The process never named a person.",
    "One vivid anecdote became a [[red herring]] and took over the agenda.",
    "Don't follow that [[red herring]] into the footnote.",
-   "Which vendor we pick is a [[red herring]] if nobody owns the renewal.",
+   "Which logo we print is a [[red herring]] if the export still drops rows.",
    "She called it a [[red herring]] and brought the room back to the decision."
   ],
   "contrast": [
@@ -7571,7 +7571,7 @@
    "Don't give the security pages a [[cursory]] glance because the rest looks familiar.",
    "A [[cursory]] recap dropped the condition we had actually agreed.",
    "He offered a [[cursory]] answer and moved on, so I asked again.",
-   "[[Cursory]] notes from the visit are not enough to judge the security review."
+   "[[Cursory]] notes from the call are not enough to judge the margin claim."
   ],
   "contrast": [
    {
@@ -7637,7 +7637,7 @@
    "A [[corollary]] of writing the decision down is fewer hallway reversals."
   ],
   "examples_stage_b": [
-   "The [[corollary]] is uncomfortable: the old approval path has to go.",
+   "The [[corollary]] is uncomfortable: the manual workaround has to go.",
    "If the date is real, the [[corollary]] is that something else slips.",
    "One [[corollary]] of the new rule is that hallway decisions no longer count.",
    "She stated the [[corollary]] so nobody could claim surprise.",
@@ -7671,7 +7671,7 @@
    "[[This brings us to]] the client timeline."
   ],
   "examples_stage_b": [
-   "[[This brings us to]] the price we still have not settled.",
+   "[[This brings us to]] how the nurse actually records a discharge.",
    "[[This brings us to]] the hiring plan you asked to see.",
    "[[This brings us to]] the changes you wanted after the site visit.",
    "That closes the demo. [[This brings us to]] your questions.",
@@ -7732,8 +7732,8 @@
    "[[The short answer is]] the date on the slide still holds.",
    "[[The short answer is]] we're keeping the current supplier.",
    "[[The short answer is]] your staff will see the new screens next week.",
-   "[[The short answer is]] I'd wait until the reference customer renews.",
-   "[[The short answer is]] no. The dentist needs two weeks, and I can walk through why."
+   "[[The short answer is]] I'd wait until the reference customer has used it for a month.",
+   "[[The short answer is]] no. The migration takes two weeks, and I can walk through why."
   ],
   "contrast": [
    {
@@ -7838,7 +7838,7 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "[[What I'm trying to get at is]] we should wait for the second reference call."
+   "[[What I'm trying to get at is]] we should wait until the permit officer replies."
   ],
   "examples_stage_b": [
    "[[What I'm trying to get at is]] every office should share one inbox.",
@@ -7868,9 +7868,9 @@
    "[[To put it simply]], the old process is too slow."
   ],
   "examples_stage_b": [
-   "[[To put it simply]], three teams are chasing the same approval.",
-   "[[To put it simply]], we're not ready to name a close date.",
-   "[[To put it simply]], your team keeps the current workflow, and we run the setup.",
+   "[[To put it simply]], three teams are editing the same pricing sheet.",
+   "[[To put it simply]], we're not ready to name a wire date.",
+   "[[To put it simply]], your analysts keep the model, and we check the sources.",
    "[[To put it simply]], the chart means fewer late replies, not fewer people.",
    "[[To put it simply]], I'd rather show the rough cut than wait for a polished deck."
   ],
@@ -7900,9 +7900,9 @@
   ],
   "examples_stage_b": [
    "[[The upshot is]] the launch can stay on the date we already showed you.",
-   "[[The upshot is]] I would not sign until the first two accounts are steady.",
+   "[[The upshot is]] I would not hire until the Berlin role is actually funded.",
    "[[The upshot is]] your team spends less time chasing status.",
-   "[[The upshot is]] we fix the permission model first and leave the naming alone.",
+   "[[The upshot is]] we fix the search ranking first and leave the naming alone.",
    "[[The upshot is]] a yes today still needs a written owner by Friday."
   ],
   "contrast": [
@@ -7930,7 +7930,7 @@
    "The plan is solid. [[That said]], the date is tight."
   ],
   "examples_stage_b": [
-   "The demo landed well. [[That said]], I wouldn't promise the extra clinics yet.",
+   "The demo landed well. [[That said]], I wouldn't promise the extra seats yet.",
    "The hiring story is clear. [[That said]], we still need someone to own the client call.",
    "We can meet Thursday. [[That said]], the workshop should stay at your office.",
    "You're right about the delay. [[That said]], the cause is the supplier.",
@@ -7962,9 +7962,9 @@
   ],
   "examples_stage_b": [
    "[[Unless I'm missing something]], those three cities are the whole pilot.",
-   "[[Unless I'm missing something]], nobody has signed off on the close date.",
-   "[[Unless I'm missing something]], your analysts never got the new login.",
-   "[[Unless I'm missing something]], that chart leaves out the after-sales cost.",
+   "[[Unless I'm missing something]], nobody has signed off on the liability cap.",
+   "[[Unless I'm missing something]], the new designers never got the staging login.",
+   "[[Unless I'm missing something]], that chart leaves out weekend orders.",
    "[[Unless I'm missing something]], we can decide without another meeting."
   ],
   "contrast": [
@@ -8021,9 +8021,9 @@
   "examples_stage_b": [
    "[[Let me rephrase that]]. The slide is about who decides, not who sits in.",
    "[[Let me rephrase that]] so the note is clear: we're pausing the supplier switch.",
-   "[[Let me rephrase that]]. You keep the current process. We run the first month.",
+   "[[Let me rephrase that]]. You keep the model. We check the source files.",
    "Sorry, that was muddy. [[Let me rephrase that]] as a yes with one condition.",
-   "[[Let me rephrase that]] without the extra words: the approval path is still breaking."
+   "[[Let me rephrase that]] without the extra words: the export is still dropping rows."
   ],
   "contrast": [
    {
@@ -8085,7 +8085,7 @@
    "A [[relentless]] round of reviews left no quiet day to build.",
    "Hiring asks have been [[relentless]] since the team lead resigned.",
    "One hard meeting is not [[relentless]]. It has to keep arriving.",
-   "Questions came in a [[relentless]] stream after the founder skipped the customer call."
+   "Tickets came in a [[relentless]] stream while the scanner bug was still open."
   ],
   "contrast": [
    {
@@ -8147,7 +8147,7 @@
    "[[Dogged]] work got the vendor on a call. Charm had already failed.",
    "The [[dogged]] chase of one supplier delayed a wider search.",
    "I respect how [[dogged]] she was. We still need a stop date.",
-   "He stayed [[dogged]] about the missing expert note until someone produced it."
+   "He stayed [[dogged]] about the missing invoice until finance found it."
   ],
   "contrast": [
    {
@@ -8176,9 +8176,9 @@
   "examples_stage_b": [
    "A [[tenacious]] rival is already sitting with the same buyer.",
    "She was [[tenacious]] in holding the original scope.",
-   "[[Tenacious]] buyers will not drop a vendor after one bad week.",
+   "[[Tenacious]] recruiters will not drop a candidate after one slow week.",
    "Be [[tenacious]] on the facts, and flexible about sequence.",
-   "His [[tenacious]] hold on the old spreadsheet is why the trial stalls."
+   "His [[tenacious]] hold on the old pricing sheet is why the quote stalls."
   ],
   "contrast": [
    {
@@ -8207,9 +8207,9 @@
   "examples_stage_b": [
    "[[Sustained]] coaching beat a single workshop everyone forgot.",
    "Interest only counts if it is [[sustained]] past the demo.",
-   "[[Sustained]] pressure on price is wearing the founders down.",
+   "[[Sustained]] pressure on the hearing date is wearing the clerks down.",
    "One calm month is not [[sustained]] improvement.",
-   "Follow-through has to be [[sustained]], or the new hiring bar fades."
+   "Follow-through has to be [[sustained]], or the new standup fades."
   ],
   "contrast": [
    {
@@ -8233,11 +8233,11 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "Let's put a weekly [[cadence]] on these founder calls."
+   "Let's put a weekly [[cadence]] on this rollout."
   ],
   "examples_stage_b": [
    "The steering group needs a [[cadence]], not another one-off call.",
-   "A monthly [[cadence]] is too slow while the security review is live.",
+   "A monthly [[cadence]] is too slow while the pilot is live.",
    "Set the [[cadence]] before we leave, or updates will arrive at random.",
    "Without a [[cadence]], we hear about trouble only after something breaks.",
    "I would rather a short [[cadence]] than a long meeting nobody repeats."
@@ -8264,14 +8264,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "A [[breakneck]] pace is how the expert calls get missed."
+   "A [[breakneck]] pace is how the allergy note gets missed."
   ],
   "examples_stage_b": [
-   "[[Breakneck]] packing filled the car and skipped the grocery list.",
-   "The review ran at a [[breakneck]] pace, and counsel read the notes live.",
+   "[[Breakneck]] hiring filled desks and skipped the manager 1:1s.",
+   "The diligence ran at a [[breakneck]] pace, and the partner read the notes live.",
    "I will not defend a [[breakneck]] date nobody can staff.",
    "Slow those [[breakneck]] edits. Reviewers are chasing a moving draft.",
-   "[[Breakneck]] is not praise when the renewal conversation is already late."
+   "[[Breakneck]] is not praise when the prototype is already late."
   ],
   "contrast": [
    {
@@ -8295,12 +8295,12 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "There is [[mounting]] worry about the valuation."
+   "There is [[mounting]] worry about the ownership gap."
   ],
   "examples_stage_b": [
-   "[[Mounting]] complaints from the reference customers need a named owner.",
-   "The evidence is [[mounting]] that the pricing, not the product, is failing.",
-   "[[Mounting]] fatigue is why the partner meeting keeps running long.",
+   "[[Mounting]] complaints from the clinic chain need a clear owner.",
+   "The evidence is [[mounting]] that the ranking, not the copy, is failing.",
+   "[[Mounting]] fatigue is why the hiring huddle keeps running long.",
    "I can feel [[mounting]] doubt, even though nobody has said no.",
    "Do not wait until [[mounting]] issues turn into an outage."
   ],
@@ -8326,12 +8326,12 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "A [[piecemeal]] rollout of the new process will confuse the hiring managers."
+   "A [[piecemeal]] migration will confuse the warehouse team."
   ],
   "examples_stage_b": [
    "Fixing the same bug [[piecemeal]] is why it keeps returning.",
    "The note reads [[piecemeal]]. Nobody can see the whole plan.",
-   "[[Piecemeal]] onboarding left two teams on the old approval path.",
+   "[[Piecemeal]] interviews left two panels using different scorecards.",
    "I would rather pause than send [[piecemeal]] instructions.",
    "We approved a program and received a [[piecemeal]] pile of patches."
   ],
@@ -8360,8 +8360,8 @@
    "Let's [[front-load]] the visits before we write the recommendation."
   ],
   "examples_stage_b": [
-   "[[Front-load]] the hard conversations so the partner meeting stays quiet.",
-   "We [[front-loaded]] the reference calls, and the close still moved.",
+   "[[Front-load]] the hard conversations so launch week stays quiet.",
+   "We [[front-loaded]] the hard questions, and the reference call still ran long.",
    "Do not [[front-load]] every risk onto the opening slide.",
    "I would [[front-load]] the interviews, then argue for a date.",
    "A [[front-loaded]] March looks crowded and leaves May empty."
@@ -8388,7 +8388,7 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "Requests may [[outpace]] what this team can answer this week."
+   "Orders may [[outpace]] what the packing line can handle."
   ],
   "examples_stage_b": [
    "Hiring has not [[outpaced]] the open accounts.",
@@ -8419,10 +8419,10 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "The term-sheet date has [[slipped]] by two weeks."
+   "The launch date has [[slipped]] by two weeks."
   ],
   "examples_stage_b": [
-   "The IC meeting [[slipped]] because the expert calls are not done.",
+   "The board date [[slipped]] because the audit pack is not ready.",
    "If the review [[slips]] again, tell the client today.",
    "The milestone [[slipped]]. Scope stayed the same.",
    "Do not [[slip]] the schedule just because this week is quiet.",
@@ -8450,14 +8450,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "[[Stagger]] the customer visits so the same two people are not in two cities at once."
+   "[[Stagger]] the interviews so the same panel is not in two rooms at once."
   ],
   "examples_stage_b": [
-   "We should [[stagger]] the offer letters by a week.",
-   "A [[staggered]] interview plan kept every panel covered.",
+   "We should [[stagger]] the price increases by two weeks.",
+   "A [[staggered]] rollout of the new menu kept the kitchen covered.",
    "[[Stagger]] the announcements. Customers should not all be asked on Monday.",
    "The interviews are [[staggered]] across the month so managers can sit in.",
-   "One start date looks tidy, but a thin team means we [[stagger]] onboarding."
+   "One start date looks tidy, but a thin bench means we [[stagger]] the new hires."
   ],
   "contrast": [
    {
@@ -8488,7 +8488,7 @@
    "An [[overshoot]] on hiring left two people without real work.",
    "Do not [[overshoot]] the ask. We need a pause, not a teardown.",
    "The plan [[overshot]] by promising a city we cannot staff.",
-   "That [[overshoot]] came from treating a trial like a signed renewal."
+   "That [[overshoot]] came from treating a pilot like a full launch."
   ],
   "contrast": [
    {
@@ -8512,14 +8512,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "Questions should [[taper off]] once the first expert call is done."
+   "Questions should [[taper off]] once the first cohort is stable."
   ],
   "examples_stage_b": [
-   "Complaints [[tapered off]] after the renewal had a name on it.",
+   "Complaints [[tapered off]] after the billing error had a name on it.",
    "Those extra reviews will not [[taper off]] unless we close the list.",
    "Interest will [[taper off]] if we go silent for a month.",
    "The daily scramble [[tapered off]] into a weekly check.",
-   "If the evening walks [[taper off]], ask whether the route failed or the weather did."
+   "If usage [[tapers off]], ask whether the feature failed or the champion left."
   ],
   "contrast": [
    {
@@ -8574,13 +8574,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "Demand from the first hospital remained [[unabated]]."
+   "Demand for the pilot remained [[unabated]]."
   ],
   "examples_stage_b": [
    "Criticism continued [[unabated]] after the revised note.",
    "Interest stayed [[unabated]] through a messy first month.",
    "The backlog grew [[unabated]] while we debated who decides.",
-   "Questions arrived [[unabated]] from both founders.",
+   "Questions arrived [[unabated]] from both research teams.",
    "[[Unabated]] doubt is a reason to pause, not to add slides."
   ],
   "contrast": [
@@ -8609,13 +8609,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "Promising a term sheet this month is [[untenable]] without the missing expert call."
+   "Promising a wire this week is [[untenable]] without the signed side letter."
   ],
   "examples_stage_b": [
    "That position is [[untenable]] once the client has the log.",
    "An [[untenable]] timeline should be revised in this meeting, not next month.",
    "Leaving the exception unnamed is [[untenable]] in a written decision.",
-   "The draft defense is [[untenable]]. It ignores the security review.",
+   "The draft defense is [[untenable]]. It ignores the returns spike.",
    "I will not ask the team to hold an [[untenable]] date."
   ],
   "contrast": [
@@ -8643,7 +8643,7 @@
    "The recommendation is [[defensible]] if we name the risk."
   ],
   "examples_stage_b": [
-   "A [[defensible]] date is one legal can actually review.",
+   "A [[defensible]] date is one the depot can actually hit.",
    "Is the pause [[defensible]] to the client, or only inside this room?",
    "Make the choice [[defensible]] in a single paragraph.",
    "Cutting scope is [[defensible]] only with the interviews attached.",
@@ -8709,7 +8709,7 @@
    "A [[disproportionate]] apology made the miss sound worse.",
    "Replacing the owner is [[disproportionate]]. The process never named one.",
    "Do not answer a small exception with a [[disproportionate]] rewrite.",
-   "The worry is not [[disproportionate]]. Three customers reported the same gap."
+   "The worry is not [[disproportionate]]. Three regions reported the same gap."
   ],
   "contrast": [
    {
@@ -8740,7 +8740,7 @@
    "A [[reductive]] summary dropped the condition we had agreed.",
    "Do not be [[reductive]] about the client. They are not simply resistant.",
    "The label \"communication issue\" is [[reductive]], and it is not useful here.",
-   "I cut the [[reductive]] opening and started with the missing reference."
+   "I cut the [[reductive]] opening and started with the cash bridge."
   ],
   "contrast": [
    {
@@ -8771,7 +8771,7 @@
    "Keep the naming debate [[orthogonal]]. It does not move the date.",
    "An [[orthogonal]] issue can still be urgent. It is a different issue.",
    "Do not treat an [[orthogonal]] comment as a no on the recommendation.",
-   "The hiring plan and the contract language are [[orthogonal]]. Settle them apart."
+   "The lease terms and the hiring plan are [[orthogonal]]. Settle them apart."
   ],
   "contrast": [
    {
@@ -8795,12 +8795,12 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "Be [[even-handed]] when you describe both founders."
+   "Be [[even-handed]] when you describe both candidates."
   ],
   "examples_stage_b": [
    "An [[even-handed]] note includes the vendor's constraint, not only ours.",
    "The recap was not [[even-handed]]. Our miss got a clause. Theirs got a page.",
-   "Stay [[even-handed]] about credit. Two teams fixed the renewal.",
+   "Stay [[even-handed]] about credit. Two teams fixed the outage.",
    "An [[even-handed]] chair let both sides finish before calling the decision.",
    "I want an [[even-handed]] account, not a softer one."
   ],
@@ -8831,7 +8831,7 @@
   "examples_stage_b": [
    "[[Misplaced]] worry about the logo is eating the agenda.",
    "The blame feels [[misplaced]]. The brief never named an owner.",
-   "A [[misplaced]] priority put the rename ahead of the customer calls.",
+   "A [[misplaced]] priority put the logo ahead of the data cleanup.",
    "Do not call the concern [[misplaced]] until you have read the log.",
    "Her trust was not foolish. It was [[misplaced]] in a draft status."
   ],
@@ -8892,9 +8892,9 @@
   ],
   "examples_stage_b": [
    "We [[conflated]] a vendor delay with a product failure.",
-   "[[Conflating]] interest and a commitment is how the term sheet got promised.",
+   "[[Conflating]] interest and a commitment is how the exclusivity got promised.",
    "The slide [[conflates]] two questions: who decides, and who does the work.",
-   "If we [[conflate]] the two accounts, the renewal story becomes useless.",
+   "If we [[conflate]] the two cohorts, the hiring story becomes useless.",
    "She [[conflated]] silence in the room with agreement, and the minutes were wrong."
   ],
   "contrast": [
@@ -8919,14 +8919,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The delay [[stems from]] the security review, not the product."
+   "The delay [[stems from]] the missing customs form, not the slide deck."
   ],
   "examples_stage_b": [
    "Most complaints [[stem from]] a missing owner.",
    "The tension [[stems from]] two real goals, not from personalities.",
    "If the risk [[stems from]] staffing, put that in the first line.",
-   "Do not claim it [[stems from]] culture when the approval path is the cause.",
-   "The objection [[stems from]] the plant we still have not visited."
+   "Do not claim it [[stems from]] culture when the timezone bug is the cause.",
+   "The objection [[stems from]] the supplier we still have not visited."
   ],
   "contrast": [
    {
@@ -8953,7 +8953,7 @@
    "Status updates [[crowd out]] the decision we came to make."
   ],
   "examples_stage_b": [
-   "A logo debate will [[crowd out]] the reference-call plan.",
+   "A logo debate will [[crowd out]] the pricing discussion.",
    "Urgent mail [[crowded out]] the customer visits this week.",
    "One loud account should not [[crowd out]] the other four.",
    "Slide polish [[crowded out]] the risk section.",
@@ -8984,8 +8984,8 @@
    "A vague note will [[amplify]] the worry."
   ],
   "examples_stage_b": [
-   "The outage [[amplified]] a renewal risk we already knew about.",
-   "Do not [[amplify]] one complaint into a story about the whole trial.",
+   "The outage [[amplified]] a billing problem we already knew about.",
+   "Do not [[amplify]] one complaint into a story about the whole pilot.",
    "Silence [[amplified]] the rumor faster than the memo did.",
    "A sharp adjective [[amplifies]] a small miss.",
    "[[Amplify]] the part that is working, and still name the gap."
@@ -9015,8 +9015,8 @@
    "I do not want to [[dampen]] the room, but that date is not real."
   ],
   "examples_stage_b": [
-   "Early noise [[dampened]] interest before the trial had a fair chance.",
-   "[[Dampen]] the term-sheet expectation in this meeting.",
+   "Early noise [[dampened]] interest before the pilot had a fair chance.",
+   "[[Dampen]] the year-end expectation in this meeting.",
    "A cautious paragraph [[dampened]] people who were ready to decide.",
    "Do not [[dampen]] the ask so far that the room cannot tell what you want.",
    "The second delay [[dampened]] trust more than the first one did."
@@ -9046,10 +9046,10 @@
    "Later interviews [[bore out]] the concern."
   ],
   "examples_stage_b": [
-   "The notes [[bear out]] what the plant manager described.",
-   "If the customer visits [[bear out]] the memo, we should pause.",
+   "The logs [[bear out]] what the warehouse lead described.",
+   "If the site visits [[bear out]] the memo, we should pause.",
    "A quiet month does not [[bear out]] the claim that this is solved.",
-   "The second reference call [[bore out]] the same pricing gap.",
+   "The second supplier visit [[bore out]] the same late-shipment gap.",
    "I will wait to see whether Friday's numbers [[bear out]] the story."
   ],
   "contrast": [
@@ -9078,8 +9078,8 @@
   ],
   "examples_stage_b": [
    "The summary [[downplays]] a six-week move.",
-   "He [[downplayed]] the role, and nobody noticed who saved the renewal.",
-   "[[Downplaying]] the risk will not make the term sheet safer.",
+   "He [[downplayed]] the role, and nobody noticed who fixed the ranking.",
+   "[[Downplaying]] the risk will not make the wire safer.",
    "I [[downplayed]] the exception once. I will not repeat that in the minutes.",
    "She [[downplayed]] the disagreement until it reached the chair."
   ],
@@ -9109,8 +9109,8 @@
   ],
   "examples_stage_b": [
    "The recap [[glossed over]] who owns the client call.",
-   "We [[glossed over]] the security gap because the demo went well.",
-   "[[Glossing over]] the missing expert call is how the date stayed fictional.",
+   "We [[glossed over]] the reference gap because the demo went well.",
+   "[[Glossing over]] the option pool is how the ownership math stayed fictional.",
    "A smooth answer [[glossed over]] the question that was actually asked.",
    "If we [[gloss over]] the staffing hole, the recommendation is not honest."
   ],
@@ -9204,7 +9204,7 @@
    "After the miss, we [[overcorrected]] and added three approvals.",
    "[[Overcorrecting]] on tone made the note vague.",
    "The team [[overcorrected]] by refusing every date, including a fair one.",
-   "If we [[overcorrect]], buyers will route around the new rule.",
+   "If we [[overcorrect]], analysts will route around the new rule.",
    "We [[overcorrected]] a wording fix into a full rewrite."
   ],
   "contrast": [
@@ -9235,8 +9235,8 @@
    "[[Calibrate]] the ask to what this room can actually decide.",
    "[[Calibrate]] expectations before anyone repeats a date outside.",
    "She [[calibrated]] the praise so the gap stayed visible.",
-   "A trial is where we [[calibrate]], not where we promise every hospital.",
-   "I [[calibrated]] the recommendation after the second expert disagreed."
+   "A paid pilot is where we [[calibrate]], not where we promise every region.",
+   "I [[calibrated]] the recommendation after the second reference disagreed."
   ],
   "contrast": [
    {
@@ -9263,8 +9263,8 @@
    "The interviews are still [[inconclusive]]."
   ],
   "examples_stage_b": [
-   "An [[inconclusive]] expert call is not a no, and it is not a yes.",
-   "The numbers stay [[inconclusive]] until the mechanic actually looks at the car.",
+   "An [[inconclusive]] pilot is not a no, and it is not a yes.",
+   "The numbers stay [[inconclusive]] until the clerk repeats the hearing.",
    "Do not treat an [[inconclusive]] review as permission to proceed.",
    "Two visits left the cause [[inconclusive]].",
    "Keep an [[inconclusive]] answer out of the decision line."
@@ -9291,13 +9291,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The [[fallout]] was a week of confused hiring managers."
+   "The [[fallout]] was a week of confused pharmacy staff."
   ],
   "examples_stage_b": [
-   "Plan for the [[fallout]] if the date moves, not only for the announcement.",
-   "The [[fallout]] landed on the account team, not on the people who promised the close.",
+   "Plan for the [[fallout]] if the date moves, not only for the launch.",
+   "The [[fallout]] landed on billing, not on the people who promised the discount.",
    "Expect [[fallout]] from a note that blames a team in public.",
-   "The real [[fallout]] was trust, more than a missed IC meeting.",
+   "The real [[fallout]] was trust, more than a missed dinner reservation.",
    "Talk through the [[fallout]] with the client before rewriting the deck."
   ],
   "contrast": [
@@ -9322,12 +9322,12 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "A surprise change will draw [[backlash]] from the buyers."
+   "A surprise change will draw [[backlash]] from the night bakers."
   ],
   "examples_stage_b": [
    "The [[backlash]] came from people who were not in the decision.",
    "Expect [[backlash]] if we rename the process and skip the reason.",
-   "Customer [[backlash]] started when the old report vanished overnight.",
+   "Customer [[backlash]] started when the old invoice format vanished overnight.",
    "Do not confuse [[backlash]] with one person asking a hard question.",
    "The [[backlash]] eased once people could still finish the old task."
   ],
@@ -9356,7 +9356,7 @@
    "Saying we were aligned sounded [[disingenuous]]."
   ],
   "examples_stage_b": [
-   "A [[disingenuous]] recap praised the trial and hid the price move.",
+   "A [[disingenuous]] recap praised the pilot and hid the move.",
    "Calling it a shared decision is [[disingenuous]] when one person chose.",
    "The apology felt [[disingenuous]] because nothing in the process changed.",
    "Do not be [[disingenuous]] about who knew the date was soft.",
@@ -9392,10 +9392,10 @@
   ],
   "examples_stage_b": [
    "An [[intractable]] negotiation needs a smaller question, not another hour.",
-   "The approval path looks [[intractable]] only because nobody owns the step.",
+   "The pricing gap looks [[intractable]] only because nobody owns the number.",
    "Do not label a two-week move [[intractable]].",
    "Scope and the date are tied in an [[intractable]] knot.",
-   "What felt [[intractable]] in March moved once we split the hiring plan."
+   "What felt [[intractable]] in March moved once we split the rollout."
   ],
   "contrast": [
    {
@@ -9423,13 +9423,13 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "[[Let's not get ahead of ourselves]]. The second expert has not replied."
+   "[[Let's not get ahead of ourselves]]. The freight broker has not reported."
   ],
   "examples_stage_b": [
-   "[[Let's not get ahead of ourselves]] on a company-wide hire.",
+   "[[Let's not get ahead of ourselves]] on a company-wide launch.",
    "[[Let's not get ahead of ourselves]]. We have interest, not a signed yes.",
    "[[Let's not get ahead of ourselves]] before legal has seen the draft.",
-   "[[Let's not get ahead of ourselves]]. One strong renewal is not a pattern.",
+   "[[Let's not get ahead of ourselves]]. One strong quarter is not a pattern.",
    "[[Let's not get ahead of ourselves]] and staff up for five cities."
   ],
   "contrast": [
@@ -9457,10 +9457,10 @@
    "They liked the demo. [[That doesn't necessarily follow]]. They have not agreed to switch."
   ],
   "examples_stage_b": [
-   "The demo went well. [[That doesn't necessarily follow]]. It is not a reason to promise a term sheet.",
+   "The demo went well. [[That doesn't necessarily follow]]. It is not a reason to promise exclusivity.",
    "People nodded. [[That doesn't necessarily follow]]. A decision has not been made.",
-   "We can cover two interviews. [[That doesn't necessarily follow]]. The later panels are a different story.",
-   "One hospital stayed. [[That doesn't necessarily follow]]. The next account might not.",
+   "The bakery can fill two ovens. [[That doesn't necessarily follow]]. The other bakeries are a different story.",
+   "One region succeeded. [[That doesn't necessarily follow]]. The next region might not.",
    "The vendor lost a week. [[That doesn't necessarily follow]]. The product itself did not fail."
   ],
   "contrast": [
@@ -9485,14 +9485,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The concern is fair. [[I wouldn't go that far]] and call the trial a failure."
+   "The concern is fair. [[I wouldn't go that far]] and call the pilot a failure."
   ],
   "examples_stage_b": [
    "The draft is rough. [[I wouldn't go that far]] and scrap it.",
-   "There is a real gap. [[I wouldn't go that far]] and blame the buyers.",
-   "Interest looks solid. [[I wouldn't go that far]] and hire ahead of a second expert call.",
+   "There is a real gap. [[I wouldn't go that far]] and blame the warehouse leads.",
+   "Interest looks solid. [[I wouldn't go that far]] and hire ahead of a signed offer.",
    "The note was late. [[I wouldn't go that far]] and treat it as a pattern.",
-   "I share the worry. [[I wouldn't go that far]] on pausing every account."
+   "I share the worry. [[I wouldn't go that far]] on pausing every region."
   ],
   "contrast": [
    {
@@ -9519,7 +9519,7 @@
    "[[That cuts both ways]]. Faster reviews also mean thinner notes."
   ],
   "examples_stage_b": [
-   "[[That cuts both ways]]. A tight date forces focus and also skips the expert calls.",
+   "[[That cuts both ways]]. A tight date forces focus and also skips the reference calls.",
    "[[That cuts both ways]]. Naming one owner clarifies the call and puts the load on them.",
    "[[That cuts both ways]]. Fewer meetings save hours and hide real disagreements.",
    "[[That cuts both ways]]. A public update builds trust and spreads the miss.",
@@ -9547,13 +9547,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "[[What would change my mind is]] a second hospital with the same result."
+   "[[What would change my mind is]] a cohort that still retains after month six."
   ],
   "examples_stage_b": [
-   "[[What would change my mind is]] a named owner and a date counsel will accept.",
-   "[[What would change my mind is]] notes showing the permission gap is actually fixed.",
+   "[[What would change my mind is]] a written price the vendor will actually honor.",
+   "[[What would change my mind is]] logs showing the ranking bug is actually fixed.",
    "[[What would change my mind is]] the client asking to expand, not merely to continue.",
-   "[[What would change my mind is]] proof the new manager finished the first month.",
+   "[[What would change my mind is]] proof the new manager finished the relocation packet.",
    "[[What would change my mind is]] a week with no repeat of this exception."
   ],
   "contrast": [
@@ -9581,10 +9581,10 @@
    "[[In hindsight]], we promised the date too early."
   ],
   "examples_stage_b": [
-   "[[In hindsight]], the trial needed an owner before any announcement.",
+   "[[In hindsight]], the pilot needed an owner before any launch announcement.",
    "[[In hindsight]], I would have put the exception on the first page.",
-   "The call looked reasonable then. [[In hindsight]], we ignored the renewal risk.",
-   "[[In hindsight]], splitting the interviews would have saved the IC meeting.",
+   "The call looked reasonable then. [[In hindsight]], we ignored the returns spike.",
+   "[[In hindsight]], splitting the interviews would have saved the morning slot.",
    "[[In hindsight]], the polite yes was interest, not a commitment."
   ],
   "contrast": [
@@ -9609,13 +9609,13 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "[[Hold off]] on the announcement until the second expert call is done."
+   "[[Hold off]] on the announcement until the audit pack is ready."
   ],
   "examples_stage_b": [
-   "[[Hold off]] on hiring until we know which account is real.",
+   "[[Hold off]] on hiring until we know which role is actually funded.",
    "I would [[hold off]] on a company-wide note this week.",
-   "[[Hold off]] on the interview invite. The role is still changing.",
-   "Let's [[hold off]] on promising a term sheet while we are still in this room.",
+   "[[Hold off]] on the dinner invite. The guest list is still changing.",
+   "Let's [[hold off]] on promising a discount while we are still in this room.",
    "[[Hold off]] until legal has read the exception, then send the note."
   ],
   "contrast": [
@@ -9643,9 +9643,9 @@
    "[[For everyone's benefit]], let me recap where the date stands."
   ],
   "examples_stage_b": [
-   "[[For everyone's benefit]], the term sheet is still waiting on legal.",
+   "[[For everyone's benefit]], the pilot is still waiting on legal.",
    "I'll repeat the owner, [[for everyone's benefit]], because two people joined late.",
-   "[[For everyone's benefit]], we are not naming a term-sheet date in this room.",
+   "[[For everyone's benefit]], we are not announcing a liability cap in this room.",
    "Let me restate the exception [[for everyone's benefit]] before we vote.",
    "Sure. I think maybe [[for everyone's benefit]], we can quickly do a, let me do an introduction on our side."
   ],
@@ -9671,12 +9671,12 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "[[On reflection]], we should have waited for the second expert call."
+   "[[On reflection]], we should have waited for the dentist's second opinion."
   ],
   "examples_stage_b": [
    "[[On reflection]], the polite yes was not a commitment.",
    "[[Reflecting on that]], I think the issue is timing, not the tool.",
-   "The date looked safe on Monday. [[On reflection]], we ignored the permission model.",
+   "The date looked safe on Monday. [[On reflection]], we ignored the parts backlog.",
    "continuing the discussion around that. [[So on reflection of that]], we are eager to get a little bit inside since you've had a chance to.",
    "I was ready to send the note. [[On reflection]], legal still needs to read it."
   ],
@@ -9705,10 +9705,10 @@
    "[[As we've been saying all along]], the bottleneck is not demand."
   ],
   "examples_stage_b": [
-   "[[As we've been saying all along]], this team cannot cover two IC meetings in one week.",
-   "The delay is a permissions problem. [[As we've been saying all along]], the product idea was never the issue.",
-   "[[As we've been saying all along]], we need a named owner before the IC meeting.",
-   "They asked for a new plan. [[As we've been saying all along]], the old one still holds if the expert calls are real.",
+   "[[As we've been saying all along]], the kitchen cannot cover two seatings in one night.",
+   "The delay is a ranking problem. [[As we've been saying all along]], the copy was never the issue.",
+   "[[As we've been saying all along]], we need a named owner before Friday.",
+   "They asked for a new plan. [[As we've been saying all along]], the old one still holds if staffing is real.",
    "which really is to give you a bit of insight in terms of what we were thinking around the partnership agreement. But [[as we've been saying all along]]."
   ],
   "contrast": [
@@ -9733,14 +9733,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "[[To your point]], the second expert has not replied."
+   "[[To your point]], the Berlin designer has not finished the portfolio review."
   ],
   "examples_stage_b": [
    "[[To your point]], legal still has not read the exception.",
-   "[[To your point]], I would not promise a term sheet in this room.",
-   "The date is the worry. [[To your point]], the permission model is the actual gap.",
-   "[[To your point]] about hiring, we still have no named owner.",
-   "[[To your point]], a smaller first order would keep the account team from drowning."
+   "[[To your point]], I would not promise a discount in this room.",
+   "The date is the worry. [[To your point]], the missing insurance form is the actual gap.",
+   "[[To your point]] about staffing, we still have no named owner.",
+   "[[To your point]], a longer payment window would keep collections from drowning."
   ],
   "contrast": [
    {
@@ -9767,11 +9767,11 @@
    "[[Building on that]], we should name an owner before Friday."
   ],
   "examples_stage_b": [
-   "[[Building on that]], the second hospital needs the same security answers.",
-   "The missing expert call is the gap. [[Building on that]], I would pause the announcement.",
-   "[[Building on that]] concern, let's ask counsel what the signing week actually looks like.",
-   "[[Building on that]], onboarding has to finish before we add another hire.",
-   "She flagged the after-sales cost. [[Building on that]], I want a service plan, not a slogan."
+   "[[Building on that]], the freight broker needs the same dock sheet.",
+   "The import bug is the gap. [[Building on that]], I would pause the announcement.",
+   "[[Building on that]] concern, let's ask the recruiter what the morning actually looks like.",
+   "[[Building on that]], the background check has to finish before we add another role.",
+   "She flagged the returns rate. [[Building on that]], I want a margin plan, not a slogan."
   ],
   "contrast": [
    {
@@ -9795,13 +9795,13 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "[[Stepping back]], the real issue is who owns the permission model."
+   "[[Stepping back]], the real issue is who owns the pricing sheet."
   ],
   "examples_stage_b": [
-   "[[Stepping back]], we are arguing about a slide while the term sheet is slipping.",
-   "[[Stepping back]], two IC meetings in one week is more than this team can cover.",
+   "[[Stepping back]], we are arguing about a logo while the wire is slipping.",
+   "[[Stepping back]], two LP letters in one week is more than the analysts can cover.",
    "The comments are useful. [[Stepping back]], we still have not decided the owner.",
-   "[[Stepping back]] from the demo, the buyer still cannot finish the old task.",
+   "[[Stepping back]] from the demo, the client still cannot finish the old task.",
    "[[Stepping back]], this review is about readiness, not about polishing slides."
   ],
   "contrast": [
@@ -9826,14 +9826,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "[[Just to level-set]], the second expert call is not done yet."
+   "[[Just to level-set]], the port scheduler has not confirmed the slot."
   ],
   "examples_stage_b": [
    "[[Just to level-set]], we are reviewing readiness, not rewriting the product.",
    "[[Just to level-set]], legal has not signed the exception.",
    "Before the numbers, [[just to level-set]], two people in this room missed Monday's review.",
-   "[[Just to level-set]], a signing this month is a hope, not a date counsel has accepted.",
-   "[[Just to level-set]], the trial covers one hospital, not the whole chain."
+   "[[Just to level-set]], April is a hope, not a date the insurer has accepted.",
+   "[[Just to level-set]], the paid seat expansion covers one region, not the whole company."
   ],
   "contrast": [
    {
@@ -9857,12 +9857,12 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "Let me recap [[where we landed]] on the term sheet."
+   "Let me recap [[where we landed]] on the ownership range."
   ],
   "examples_stage_b": [
    "[[Where we landed]] is a pause, not a cancellation.",
    "I want [[where we landed]] in the minutes before anyone leaves.",
-   "The debate was long. [[Where we landed]] is that the account team owns the renewal.",
+   "The debate was long. [[Where we landed]] is that the insurer owns the claim calendar.",
    "Send the client [[where we landed]], not the whole argument.",
    "If [[where we landed]] is still fuzzy, we should not announce anything."
   ],
@@ -9888,14 +9888,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "[[Point taken]]. I will not promise a term sheet in this room."
+   "[[Point taken]]. I will not promise a markup in this room."
   ],
   "examples_stage_b": [
-   "[[Point taken]] on the permission model. I had undercounted the load.",
+   "[[Point taken]] on the returns rate. I had undercounted the load.",
    "[[Point taken]]. We should wait for legal before sending the note.",
-   "You are right about the school pickup. [[Point taken]].",
-   "[[Point taken]] on the second expert. I will stop treating that call as done.",
-   "[[Point taken]], and I still want a named owner before the IC meeting."
+   "You are right about the relocation packet. [[Point taken]].",
+   "[[Point taken]] on the freight broker. I will stop treating that call as done.",
+   "[[Point taken]], and I still want a named owner before Friday."
   ],
   "contrast": [
    {
@@ -9919,14 +9919,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "[[Walk me through]] how the renewal conversation actually happens."
+   "[[Walk me through]] how the warranty claim actually gets resolved."
   ],
   "examples_stage_b": [
-   "[[Walk me through]] the permission model, step by step.",
+   "[[Walk me through]] the discharge note, hour by hour.",
    "Before we vote, [[walk me through]] who signs off at each step.",
-   "[[Walk me through]] what the nurse sees after the screen changes.",
+   "[[Walk me through]] what the nurse sees after the chart change.",
    "I do not need the deck. [[Walk me through]] the exception in plain order.",
-   "[[Walk me through]] why a signing this month is still realistic after the expert-call slip."
+   "[[Walk me through]] why April is still realistic after the parts slip."
   ],
   "contrast": [
    {
@@ -9986,9 +9986,9 @@
   "examples_stage_b": [
    "It didn't [[pan out]] the way we hoped.",
    "so how, what, how do you think this whole thing will [[pan out]]?",
-   "I would not staff the next hire until this trial [[pans out]].",
-   "If the renewal does not [[pan out]], we should say so before the IC meeting.",
-   "Let's wait a week and see whether the smaller first order [[pans out]]."
+   "I would not staff the next hire until this pilot [[pans out]].",
+   "If the broker call does not [[pan out]], we should say so before the wire.",
+   "Let's wait a week and see whether the longer payment window [[pans out]]."
   ],
   "contrast": [
    {
@@ -10012,12 +10012,12 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "The extra reviewer should [[kick in]] next week."
+   "The extra coverage should [[kick in]] next week."
   ],
   "examples_stage_b": [
    "That's when the real pressure [[kicks in]].",
    "And by the time the Fed starts responding, the fear is that's when the deflationary aspect of the technology actually starts to [[kick in]]",
-   "The account load [[kicked in]] the day after the announcement.",
+   "The load on the pharmacy desk [[kicked in]] the day after the outage.",
    "I want the pause to [[kick in]] before anyone sends a client note.",
    "The second reviewer [[kicks in]] only after legal has read the exception."
   ],
@@ -10048,9 +10048,9 @@
   "examples_stage_b": [
    "Evidence has [[piled up]] against that story.",
    "Yeah, I think it's getting into what is converged and you see that it's then it's on now, [[pile up]], right?",
-   "Do not let small exceptions [[pile up]] until the IC meeting.",
-   "The questions [[piled up]] after we skipped the permissions slide.",
-   "If we wait, the onboarding gaps will [[pile up]] across both new hires."
+   "Do not let small exceptions [[pile up]] until the Tuesday debrief.",
+   "The questions [[piled up]] after we skipped the timeout slide.",
+   "If we wait, the offer-letter gaps will [[pile up]] across both roles."
   ],
   "contrast": [
    {
@@ -10080,7 +10080,7 @@
    "The company was [[on the brink of]] collapse after two missed dates.",
    "Eventually, we're [[on the brink of]].",
    "We are [[on the brink of]] announcing a date nobody can keep.",
-   "The trial is [[on the brink of]] losing the buyer's trust.",
+   "The seat expansion is [[on the brink of]] losing the clinic's trust.",
    "Do not wait until the client is [[on the brink of]] walking away."
   ],
   "contrast": [
@@ -10108,11 +10108,11 @@
    "Demand can [[snap back]] once the delay is cleared."
   ],
   "examples_stage_b": [
-   "Interest [[snapped back]] as soon as the second expert replied.",
-   "Do not assume usage will [[snap back violently]] if we restore the old report.",
+   "Interest [[snapped back]] as soon as the broker call went well.",
+   "Do not assume usage will [[snap back violently]] if we restore the old login screen.",
    "After the outage, tickets [[snapped back]] the next morning.",
    "Right. There is a chance that some of these names just [[snap back violently]]. To the upside.",
-   "Once inventory cleared, orders [[snapped back violently]] and the account team was underwater."
+   "Once inventory cleared, orders [[snapped back violently]] and the publisher desk was underwater."
   ],
   "contrast": [
    {
@@ -10139,11 +10139,11 @@
    "This is a period of [[retrenchment]], not a quiet week."
   ],
   "examples_stage_b": [
-   "[[Retrenchment]] in spending does not have to mean dropping the hospital trial.",
+   "[[Retrenchment]] in spending does not have to mean dropping the pilot.",
    "The board asked for [[retrenchment]] after two missed dates.",
    "It's just, very risk sensitive whenever we have this kind of growth and unlock rates and other political stuff obviously has been the catalyst for this recent [[retrenchment]].",
-   "Call it [[retrenchment]] if we are pulling the hiring plan back, not a delay.",
-   "During [[retrenchment]], keep the one account that is actually staying."
+   "Call it [[retrenchment]] if we are pulling the rollout back, not a delay.",
+   "During [[retrenchment]], keep the one region that is actually live."
   ],
   "contrast": [
    {
@@ -10170,11 +10170,11 @@
    "That concern is [[still around]]."
   ],
   "examples_stage_b": [
-   "Is the old kettle [[still around]], or did we replace it?",
-   "The hiring gap is [[still around]] after three reviews.",
-   "If the exception is [[still around]] on Friday, do not send the term sheet.",
+   "Is the old interview guide [[still around]], or did we replace it?",
+   "The staffing gap is [[still around]] after three reviews.",
+   "If the exception is [[still around]] next week, do not announce the warranty change.",
    "The rumor is [[still around]] because nobody named an owner.",
-   "Ask whether the renewal risk is [[still around]] before we expand the account."
+   "Ask whether the late-shipment problem is [[still around]] before we add a supplier."
   ],
   "contrast": [
    {
@@ -10198,14 +10198,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "Let's see how the trial [[plays out]] this week."
+   "Let's see how the pilot [[plays out]] this week."
   ],
   "examples_stage_b": [
-   "I want to watch how the renewal [[plays out]] before we add a clinic.",
-   "The review will [[play out]] differently if legal is in the room.",
-   "Nobody knows how the customer conversation will [[play out]] after the IC meeting.",
-   "Give the new approval path a week to [[play out]] before rewriting it.",
-   "How this [[plays out]] depends on whether onboarding actually finishes."
+   "I want to watch how the broker call [[plays out]] before we add a supplier.",
+   "The review will [[play out]] differently if the insurer is in the room.",
+   "Nobody knows how the client conversation will [[play out]] after the invoice dispute.",
+   "Give the new interview guide a week to [[play out]] before rewriting it.",
+   "How this [[plays out]] depends on whether the customs filing actually finishes."
   ],
   "contrast": [
    {
@@ -10234,8 +10234,8 @@
   "examples_stage_b": [
    "The outage [[unfolded]] over two days, not in one meeting.",
    "I do not want the client story to [[unfold]] without an owner.",
-   "As the week [[unfolded]], the permission model became the real constraint.",
-   "Let the second expert call [[unfold]] on its own timeline.",
+   "As the week [[unfolded]], the returns rate became the real constraint.",
+   "Let the supplier visit [[unfold]] on its own timeline.",
    "We should narrate how the exception [[unfolded]], not only the ending."
   ],
   "contrast": [
@@ -10265,8 +10265,8 @@
   "examples_stage_b": [
    "Interest [[petered out]] once the date moved a third time.",
    "Do not assume the complaints will [[peter out]] if we stay quiet.",
-   "The trial traffic [[petered out]] when the old report disappeared.",
-   "If the reminders [[peter out]], the new manager will skip the first-month check-ins.",
+   "The search traffic [[petered out]] when the old booking flow disappeared.",
+   "If the reminders [[peter out]], the kitchen will skip the allergy check.",
    "The debate [[petered out]] without anyone naming an owner."
   ],
   "contrast": [
@@ -10295,9 +10295,9 @@
   ],
   "examples_stage_b": [
    "The outage has not [[run its course]]. Tickets are still arriving.",
-   "I would not send the term sheet until this pause [[runs its course]].",
+   "I would not announce the reserve until this pause [[runs its course]].",
    "Some client worry will [[run its course]] if we keep showing up.",
-   "Do not cut the holiday short. Let it [[run its course]].",
+   "Do not cut the portfolio review short. Let it [[run its course]].",
    "The argument [[ran its course]] once the logs were on the table."
   ],
   "contrast": [
@@ -10322,14 +10322,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "Usage has [[plateaued]] since the second expert call slipped."
+   "Usage has [[plateaued]] since the champion left."
   ],
   "examples_stage_b": [
-   "The trial [[plateaued]] after the first enthusiastic week.",
-   "If hiring [[plateaus]], we cannot cover two IC meetings.",
+   "The pilot [[plateaued]] after the first enthusiastic week.",
+   "If hiring [[plateaus]], we cannot cover two open roles.",
    "Do not call a quiet Tuesday a [[plateau]]. Look at the month.",
-   "Interview scores [[plateaued]] until someone sat with the hiring managers.",
-   "We hit a [[plateau]] because the renewal, not demand, is stuck."
+   "Interview scores [[plateaued]] until someone sat with the hiring manager.",
+   "We hit a [[plateau]] because the gradebook, not demand, is stuck."
   ],
   "contrast": [
    {
@@ -10353,13 +10353,13 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "The renewal conversation is starting to [[lose steam]]."
+   "The rollout is starting to [[lose steam]]."
   ],
   "examples_stage_b": [
    "The review [[lost steam]] once the owner left the room.",
-   "If we skip the IC meeting, the trial will [[lose steam]] with the buyers.",
+   "If we skip the broker call, the seat expansion will [[lose steam]] with the school.",
    "Client interest [[lost steam]] after the third date change.",
-   "Do not let the first-month check-ins [[lose steam]] in week two.",
+   "Do not let the search rewrite [[lose steam]] in week two.",
    "The argument [[lost steam]] when the logs contradicted the deck."
   ],
   "contrast": [
@@ -10384,14 +10384,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "The second expert call is starting to [[pick up steam]]."
+   "The school software interview is starting to [[pick up steam]]."
   ],
   "examples_stage_b": [
-   "Onboarding [[picked up steam]] once a named owner sat in.",
+   "The offer letter [[picked up steam]] once a hiring manager sat in.",
    "The review [[picked up steam]] after the logs appeared.",
-   "If legal joins, the close plan can [[pick up steam]] this week.",
-   "Interest [[picked up steam]] when we stopped promising a term sheet.",
-   "Do not assume the trial will [[pick up steam]] without a named account owner."
+   "If the insurer joins, the claim plan can [[pick up steam]] this week.",
+   "Interest [[picked up steam]] when we stopped promising exclusivity.",
+   "Do not assume the paid pilot will [[pick up steam]] without a champion on their side."
   ],
   "contrast": [
    {
@@ -10415,14 +10415,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The smaller first-order plan is starting to [[gain ground]]."
+   "The volume-discount plan is starting to [[gain ground]]."
   ],
   "examples_stage_b": [
-   "Counsel's view [[gained ground]] after the IC miss.",
-   "The second hospital has not [[gained ground]] with the buyers yet.",
-   "If we keep showing the notes, the security story will [[gain ground]].",
-   "A pause is [[gaining ground]] over a public term-sheet promise.",
-   "The new approval path [[gained ground]] once the hiring managers tried it."
+   "The insurer's view [[gained ground]] after the claim miss.",
+   "The new supplier has not [[gained ground]] with procurement yet.",
+   "If we keep showing the logs, the timeout story will [[gain ground]].",
+   "A pause is [[gaining ground]] over a public exclusivity promise.",
+   "The new interview guide [[gained ground]] once the hiring managers tried it."
   ],
   "contrast": [
    {
@@ -10446,13 +10446,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The term-sheet date is starting to [[lose ground]] in this room."
+   "The option-pool debate is starting to [[lose ground]] in this room."
   ],
   "examples_stage_b": [
-   "The old process [[lost ground]] after the buyers tried the new one.",
-   "If we skip another review, the trial will [[lose ground]] with the client.",
+   "The old booking flow [[lost ground]] after the nurses tried the new one.",
+   "If we skip another review, the pilot will [[lose ground]] with the client.",
    "A public promise [[loses ground]] every time the date moves.",
-   "The first hire [[lost ground]] when onboarding stalled.",
+   "The first offer letter [[lost ground]] when the debrief stalled.",
    "Do not let the exception [[lose ground]] just because the deck looks clean."
   ],
   "contrast": [
@@ -10477,14 +10477,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The term-sheet date is still [[in flux]]."
+   "The launch date is still [[in flux]]."
   ],
   "examples_stage_b": [
-   "Hiring is [[in flux]], so I would not send the term sheet.",
-   "The approval path is [[in flux]] while the hiring managers are still testing it.",
+   "Staffing is [[in flux]], so I would not announce the reserve.",
+   "The interview guide is [[in flux]] while the hiring managers are still testing it.",
    "Ownership is [[in flux]] after the team lead resigned.",
    "Keep the client note short while the plan is [[in flux]].",
-   "The second expert call is [[in flux]]. Treat it as unfinished."
+   "The supplier visit is [[in flux]]. Treat it as unfinished."
   ],
   "contrast": [
    {
@@ -10508,14 +10508,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "There is a [[looming]] deadline on the second expert call."
+   "There is a [[looming]] deadline on the landlord's repair list."
   ],
   "examples_stage_b": [
    "The [[looming]] review is why nobody wants a new exception this week.",
-   "A [[looming]] hiring gap will hit as soon as the first account expands.",
+   "A [[looming]] bench gap will hit as soon as the first cohort expands.",
    "Do not ignore the [[looming]] client visit just because today's demo went fine.",
-   "The [[looming]] permissions hole is already shaping the IC meeting.",
-   "I can feel a [[looming]] argument if we send the term sheet without counsel."
+   "The [[looming]] parts hole is already shaping the service calendar.",
+   "I can feel a [[looming]] argument if we announce a deposit schedule without legal."
   ],
   "contrast": [
    {
@@ -10539,14 +10539,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "There is trouble [[brewing]] over who does the school run."
+   "There is trouble [[brewing]] over the seating chart."
   ],
   "examples_stage_b": [
-   "A [[brewing]] dispute between the two founders needs an owner now.",
-   "I can hear a [[brewing]] complaint in how buyers talk about the new screen.",
-   "The [[brewing]] delay will be obvious once onboarding slips again.",
+   "A [[brewing]] dispute between the two suppliers needs an owner now.",
+   "I can hear a [[brewing]] complaint in how teachers talk about the new gradebook.",
+   "The [[brewing]] delay will be obvious once the parts order slips again.",
    "Do not wait for the [[brewing]] client issue to become a public miss.",
-   "Something is [[brewing]] with counsel. Ask before the IC meeting."
+   "Something is [[brewing]] in collections. Ask before the quarterly review."
   ],
   "contrast": [
    {
@@ -10570,13 +10570,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "There is [[simmering]] tension over the renewal terms."
+   "There is [[simmering]] tension between the two vendors."
   ],
   "examples_stage_b": [
-   "The [[simmering]] complaint about the renewal finally reached the review.",
-   "A [[simmering]] disagreement over ownership is slowing every approval.",
+   "The [[simmering]] complaint about the login finally reached the review.",
+   "A [[simmering]] disagreement over ownership is slowing every quote.",
    "Do not treat [[simmering]] frustration as silence.",
-   "The [[simmering]] issue with the old report came up again in the architecture review.",
+   "The [[simmering]] issue with the old booking flow came up again on Monday.",
    "I would rather name the [[simmering]] split now than wait for it to blow up."
   ],
   "contrast": [
@@ -10601,13 +10601,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "There is [[creeping]] delay in every approval."
+   "There is [[creeping]] delay in every quote."
   ],
   "examples_stage_b": [
-   "[[Creeping]] scope is why the term-sheet date keeps moving.",
+   "[[Creeping]] scope is why the wire date keeps moving.",
    "Watch for [[creeping]] exceptions. Each one looks small.",
-   "The [[creeping]] load on the account team did not show up in the first demo.",
-   "A [[creeping]] habit of skipping the first-month check-ins will undo the hiring plan.",
+   "The [[creeping]] load on the airline desk did not show up in the first demo.",
+   "A [[creeping]] habit of skipping the interview guide will undo the hiring work.",
    "[[Creeping]] doubt is worse than one loud objection."
   ],
   "contrast": [
@@ -10632,13 +10632,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The hiring fight will [[come to a head]] at the IC meeting."
+   "The title dispute will [[come to a head]] after the org-chart meeting."
   ],
   "examples_stage_b": [
-   "The renewal issue [[came to a head]] when two accounts sat unanswered.",
+   "The login issue [[came to a head]] when two accounts sat locked.",
    "If we keep postponing, the client complaint will [[come to a head]] in the review.",
-   "Ownership has to [[come to a head]] before anyone sends the term sheet.",
-   "The split between the founders [[came to a head]] after the second miss.",
+   "Ownership has to [[come to a head]] before anyone announces a warranty change.",
+   "The split between the suppliers [[came to a head]] after the second miss.",
    "I would rather the argument [[come to a head]] now than in front of the client."
   ],
   "contrast": [
@@ -10663,14 +10663,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "We are close to a [[tipping point]] on buyer trust."
+   "We are close to a [[tipping point]] on nurse trust."
   ],
   "examples_stage_b": [
    "A third missed date could be the [[tipping point]] for the client.",
-   "The [[tipping point]] is when the hiring managers stop using the new path.",
+   "The [[tipping point]] is when the bakery stops using the allergen list.",
    "Do not wait for the [[tipping point]]. Name an owner this week.",
-   "The account team hit a [[tipping point]] after the second renewal landed on the same day.",
-   "If onboarding slips again, that is the [[tipping point]] for pausing the term sheet."
+   "The museum desk hit a [[tipping point]] after the second outage landed on the same day.",
+   "If the parts order slips again, that is the [[tipping point]] for pausing the service visit."
   ],
   "contrast": [
    {
@@ -10694,14 +10694,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The second expert call coming back was an [[inflection point]]."
+   "The first paid seat expansion was an [[inflection point]]."
   ],
   "examples_stage_b": [
-   "I think we are at an [[inflection point]] in how the account team covers renewals.",
-   "The review marked an [[inflection point]]: after that, a term sheet was no longer assumed.",
+   "I think we are at an [[inflection point]] in how the grocer books deliveries.",
+   "The review marked an [[inflection point]]: after that, a reserve was no longer assumed.",
    "Do not call every noisy week an [[inflection point]].",
-   "Hiring the account lead was the [[inflection point]] for the trial.",
-   "If the client renews, that is an [[inflection point]], not just a good meeting."
+   "Hiring the studio lead was the [[inflection point]] for the edit work.",
+   "If the clinic adds seats, that is an [[inflection point]], not just a good Friday."
   ],
   "contrast": [
    {
@@ -10728,10 +10728,10 @@
    "Do not [[escalate]] a scheduling miss into a public fight."
   ],
   "examples_stage_b": [
-   "The ticket [[escalated]] after nobody owned the renewal.",
+   "The ticket [[escalated]] after nobody owned the scanner bug.",
    "If the client note [[escalates]], we should get legal in the room.",
-   "A small exception [[escalated]] into a week of confused hiring managers.",
-   "I would rather [[escalate]] the hiring gap now than hide it until the term sheet.",
+   "A small exception [[escalated]] into a week of confused teachers.",
+   "I would rather [[escalate]] the bench gap now than hide it until the offer goes out.",
    "The argument [[escalated]] once the date moved without a reason."
   ],
   "contrast": [
@@ -10761,9 +10761,9 @@
   "examples_stage_b": [
    "Client worry did not [[subside]] after the polite apology.",
    "Wait until the noise [[subsides]] before rewriting the whole plan.",
-   "The ticket volume [[subsided]] when the old report came back.",
-   "I will not send the term sheet while the argument is still refusing to [[subside]].",
-   "Pressure on the weekend [[subsided]] only after a second person joined the cooking."
+   "The ticket volume [[subsided]] when the old gradebook came back.",
+   "I will not announce a liability cap while the argument is still refusing to [[subside]].",
+   "Pressure on the kitchen [[subsided]] only after a second cook joined."
   ],
   "contrast": [
    {
@@ -10791,9 +10791,9 @@
   ],
   "examples_stage_b": [
    "the increasing pace of change that [[emanates]] from places like and like Beijing and San Francisco",
-   "Most of the delay [[emanates]] from the permission model, not from the product idea.",
+   "Most of the delay [[emanates]] from the import bug, not from the copy.",
    "The mixed signals [[emanate]] from two owners saying different dates.",
-   "If the worry [[emanates]] from one hospital, start the interviews there.",
+   "If the worry [[emanates]] from one hotel, start the interviews there.",
    "The confidence in the deck does not [[emanate]] from the logs."
   ],
   "contrast": [
@@ -10826,8 +10826,8 @@
   "examples_stage_b": [
    "It's [[boiling down to]] a staffing problem.",
    "entrepreneurs, they would think, it's all now [[boiling down to]] solving the individual, very dedicated manipulation.",
-   "After an hour, the argument [[boiled down to]] who owns the renewal.",
-   "The client worry [[boils down to]] one missed IC meeting.",
+   "After an hour, the argument [[boiled down to]] who owns the pricing sheet.",
+   "The client worry [[boils down to]] one missed receipt.",
    "Strip the noise away and the miss [[boils down to]] an unnamed owner."
   ],
   "contrast": [
@@ -10852,14 +10852,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The permission-model load will [[dictate]] the timing."
+   "The insurance window will [[dictate]] the timing."
   ],
   "examples_stage_b": [
    "We shouldn't let short-term noise [[dictate]] the plan.",
    "The client's calendar, not our deck, should [[dictate]] the visit.",
    "This is just the era where scale [[dictates]] influence, power and pace.",
-   "Do not let one loud complaint [[dictate]] the whole hiring plan.",
-   "The notes should [[dictate]] the recommendation, not the hope for a term sheet."
+   "Do not let one loud complaint [[dictate]] the whole rollout.",
+   "The logs should [[dictate]] the recommendation, not the hope for a reserve."
   ],
   "contrast": [
    {
@@ -10886,11 +10886,11 @@
    "Seasonality is a [[confounding factor]] in that growth number."
   ],
   "examples_stage_b": [
-   "The new approval path is a [[confounding factor]] if we also changed hiring.",
-   "Do not credit the tool until we remove the [[confounding factor]] of extra onboarding.",
+   "The new interview guide is a [[confounding factor]] if we also changed the panel.",
+   "Do not credit the tool until we remove the [[confounding factor]] of extra visit tests.",
    "A holiday week is a [[confounding factor]] in the ticket drop.",
    "Right, which is kind of a new [[confounding factor]].",
-   "If we ignore that [[confounding factor]], we will misread the trial."
+   "If we ignore that [[confounding factor]], we will misread the pilot."
   ],
   "contrast": [
    {
@@ -10914,7 +10914,7 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The miss was a [[concatenation]] of small approval errors."
+   "The miss was a [[concatenation]] of small timeout errors."
   ],
   "examples_stage_b": [
    "The outcome was the [[concatenation]] of several quiet decisions.",
@@ -10949,13 +10949,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "Skipped onboarding will [[feed into]] the partner meeting miss."
+   "Skipped manager 1:1s will [[feed into]] next week's resignations."
   ],
   "examples_stage_b": [
-   "The renewal gap [[feeds into]] every client complaint.",
-   "Do not let side comments [[feed into]] a story the expert notes do not support.",
+   "The parts gap [[feeds into]] every client complaint.",
+   "Do not let side comments [[feed into]] a story the logs do not support.",
    "Late reviews [[fed into]] the date slip more than the tool did.",
-   "Each small exception [[feeds into]] buyer distrust.",
+   "Each small exception [[feeds into]] nurse distrust.",
    "I want the interviews to [[feed into]] the recommendation, not sit in an appendix."
   ],
   "contrast": [
@@ -10980,13 +10980,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "A term sheet this month [[hinges on]] whether the second expert replies."
+   "The follow-on [[hinges on]] whether the reserve is still free."
   ],
   "examples_stage_b": [
-   "The recommendation [[hinges on]] a second hospital with the same result.",
-   "Client trust [[hinges on]] us keeping the review date, not on a nicer deck.",
+   "The recommendation [[hinges on]] a cohort that still retains after month six.",
+   "Client trust [[hinges on]] us keeping the delivery date, not on a nicer deck.",
    "The pause [[hinges on]] legal reading the exception this week.",
-   "Whether we expand [[hinges on]] the account team, not on the demo.",
+   "Whether we expand [[hinges on]] the depot, not on the demo.",
    "If the plan [[hinges on]] one person, it is not ready."
   ],
   "contrast": [
@@ -11011,11 +11011,11 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The term-sheet plan is [[predicated on]] a finished permission review."
+   "The markup is [[predicated on]] a clean data room."
   ],
   "examples_stage_b": [
    "The recommendation is [[predicated on]] logs we have not seen.",
-   "A second hire is [[predicated on]] the first account actually renewing.",
+   "A supplier visit is [[predicated on]] the route team actually showing the dock.",
    "Do not treat a plan [[predicated on]] hope as a date.",
    "The client promise was [[predicated on]] legal signing this week.",
    "If the premise moves, everything [[predicated on]] it has to move too."
@@ -11046,14 +11046,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The train delay had a [[knock-on effect]] on dinner."
+   "The flight slip had a [[knock-on effect]] on the hotel booking."
   ],
   "examples_stage_b": [
-   "Watch the [[knock-on effect]] if we pull the account lead onto the demo.",
+   "Watch the [[knock-on effect]] if we pull the editor onto the demo.",
    "A late legal read has a [[knock-on effect]] on the client note.",
-   "The [[knock-on effect]] of skipping the IC meeting is a messier Friday review.",
-   "Do not count only the direct delay. Count the [[knock-on effect]] on the account team.",
-   "The hiring freeze had a [[knock-on effect]] on who could cover the renewals."
+   "The [[knock-on effect]] of skipping the debrief is a messier Monday review.",
+   "Do not count only the direct delay. Count the [[knock-on effect]] on the pharmacy desk.",
+   "The hiring freeze had a [[knock-on effect]] on who could cover the open roles."
   ],
   "contrast": [
    {
@@ -11077,14 +11077,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The renewal fight will [[spill over]] into the IC meeting."
+   "The warranty fight will [[spill over]] into the quarterly review."
   ],
   "examples_stage_b": [
-   "Do not let an internal argument [[spill over]] into the buyer channel.",
-   "The delay [[spilled over]] from the first hospital into the second.",
-   "If onboarding slips, the load will [[spill over]] onto the account team.",
+   "Do not let an internal argument [[spill over]] into the teacher channel.",
+   "The delay [[spilled over]] from the first school into the second.",
+   "If the parts order slips, the load will [[spill over]] onto the service team.",
    "Keep the exception local. Do not let it [[spill over]] into a company note.",
-   "Frustration [[spilled over]] once the IC meeting was missed a second time."
+   "Frustration [[spilled over]] once the dinner was missed a second time."
   ],
   "contrast": [
    {
@@ -11111,10 +11111,10 @@
    "The extra review was a [[byproduct]] of the date slip."
   ],
   "examples_stage_b": [
-   "Buyer distrust is a [[byproduct]] of promises we could not keep.",
-   "Do not treat the cleaner approval path as a [[byproduct]]. It was the point.",
-   "A smaller first order is a useful [[byproduct]] of waiting for legal.",
-   "The account load is a [[byproduct]] of opening two hospitals at once.",
+   "Nurse distrust is a [[byproduct]] of promises we could not keep.",
+   "Do not treat the cleaner interview guide as a [[byproduct]]. It was the point.",
+   "A longer payment window is a useful [[byproduct]] of waiting for legal.",
+   "The edit load is a [[byproduct]] of opening two studios at once.",
    "Confusion was a [[byproduct]] of two owners naming different dates."
   ],
   "contrast": [
@@ -11139,12 +11139,12 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "A vague owner will [[give rise to]] another missed IC meeting."
+   "A vague owner will [[give rise to]] another missed reference check."
   ],
   "examples_stage_b": [
-   "The skipped approval [[gave rise to]] a week of tickets.",
+   "The skipped allergy check [[gave rise to]] a week of complaints.",
    "Two dates in one note will [[give rise to]] client confusion.",
-   "The onboarding gap [[gave rise to]] the new-hire errors.",
+   "The start-date gap [[gave rise to]] the interview-guide errors.",
    "Do not let a side comment [[give rise to]] a new workstream.",
    "An unsigned exception can [[give rise to]] a public correction later."
   ],
@@ -11175,9 +11175,9 @@
   "examples_stage_b": [
    "That pattern [[is suggestive of]] a process issue.",
    "the trajectory of improvement in things like science and. Math [[suggestive of]] so much value ahead of us, right?",
-   "Nobody should call a quiet Tuesday [[suggestive of]] a solved renewal.",
+   "Nobody should call a quiet Monday [[suggestive of]] a solved timeout bug.",
    "If the interviews [[are suggestive of]] two owners, stop writing as if there is one.",
-   "Say it plainly when the notes [[are suggestive of]] a skipped approval."
+   "Say it plainly when the logs [[are suggestive of]] a skipped allergy check."
   ],
   "contrast": [
    {
@@ -11205,11 +11205,11 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The term-sheet date does not [[bear scrutiny]]."
+   "The burn forecast does not [[bear scrutiny]]."
   ],
   "examples_stage_b": [
    "The recommendation will not [[bear scrutiny]] without the logs.",
-   "Ask whether the hiring plan can [[bear scrutiny]] from the account team.",
+   "Ask whether the bench plan can [[bear scrutiny]] from the hiring managers.",
    "A clean deck does not mean the story will [[bear scrutiny]].",
    "The exception can [[bear scrutiny]] if legal has actually read it.",
    "If the claim cannot [[bear scrutiny]], keep it out of the client note."
@@ -11239,10 +11239,10 @@
    "That explanation does not [[hold up]]."
   ],
   "examples_stage_b": [
-   "The term-sheet plan will not [[hold up]] if the permission review is unfinished.",
-   "Ask whether the renewal story still [[holds up]] after the partner meeting.",
+   "The valuation plan will not [[hold up]] if the data room is unfinished.",
+   "Ask whether the timeout story still [[holds up]] after the teacher week.",
    "A polite yes does not [[hold up]] as a commitment.",
-   "The recommendation [[held up]] once the second expert showed the same gap.",
+   "The recommendation [[held up]] once the second publisher showed the same gap.",
    "If the claim cannot [[hold up]] in this room, do not put it in the client note."
   ],
   "contrast": [
@@ -11270,7 +11270,7 @@
    "That note will [[come across as]] a dodge."
   ],
   "examples_stage_b": [
-   "A sudden term-sheet promise will [[come across as]] careless.",
+   "A sudden exclusivity promise will [[come across as]] careless.",
    "She did not [[come across as]] defensive. She named the gap.",
    "If we skip the exception, the deck will [[come across as]] too clean.",
    "The apology [[came across as]] late, even though the facts were right.",
@@ -11298,14 +11298,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The renewal story does not [[ring true]]."
+   "The outage story does not [[ring true]]."
   ],
   "examples_stage_b": [
-   "Her account of the IC meeting [[rang true]] once the notes appeared.",
+   "Her account of the receipt [[rang true]] once the logs appeared.",
    "A perfect week does not [[ring true]] after two missed dates.",
-   "Ask which explanation [[rings true]] to the buyers.",
-   "The apology [[rang true]] because it named the security gap.",
-   "If the term-sheet date does not [[ring true]] to counsel, do not send it."
+   "Ask which explanation [[rings true]] to the drivers.",
+   "The apology [[rang true]] because it named the late shipment.",
+   "If the warranty does not [[ring true]] to procurement, do not announce it."
   ],
   "contrast": [
    {
@@ -11329,11 +11329,11 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "How does the second expert call [[stack up]] against the first?"
+   "How does this quarter's retention [[stack up]] against last year's?"
   ],
   "examples_stage_b": [
-   "The term-sheet plan does not [[stack up]] once counsel is in the room.",
-   "Let's see how the new grocery list [[stacks up]] after a real week.",
+   "The follow-on plan does not [[stack up]] once the lead investor is in the room.",
+   "Let's see how the new interview guide [[stacks up]] after a real debrief.",
    "Her account [[stacked up]] better than the deck.",
    "If the numbers do not [[stack up]], we should not expand.",
    "Ask how this pause [[stacks up]] against announcing a date we cannot keep."
@@ -11360,14 +11360,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The notes [[corroborate]] what the plant manager described."
+   "The logs [[corroborate]] what the dispatcher described."
   ],
   "examples_stage_b": [
-   "A second expert call would [[corroborate]] the pricing gap.",
-   "We need someone outside the demo team to [[corroborate]] the permission review.",
-   "The client email [[corroborated]] the missed renewal.",
+   "A supplier visit would [[corroborate]] the late-shipment gap.",
+   "We need someone outside the demo team to [[corroborate]] the delivery date.",
+   "The client email [[corroborated]] the missed parts order.",
    "Do not treat one interview as enough to [[corroborate]] the story.",
-   "If counsel cannot [[corroborate]] the date, keep the term sheet off the note."
+   "If the lead investor cannot [[corroborate]] the date, keep the reserve off the note."
   ],
   "contrast": [
    {
@@ -11391,14 +11391,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "A public term-sheet promise would be [[far-reaching]]."
+   "A public markup promise would be [[far-reaching]]."
   ],
   "examples_stage_b": [
-   "The renewal change is more [[far-reaching]] than a slide tweak.",
+   "The routing change is more [[far-reaching]] than a slide tweak.",
    "Do not treat this as a local fix. The effects are [[far-reaching]].",
    "A [[far-reaching]] pause needs a named owner, not a quiet delay.",
-   "The exception looks small and is still [[far-reaching]] for the account team.",
-   "If we skip onboarding, the miss will be [[far-reaching]] across both new hires."
+   "The exception looks small and is still [[far-reaching]] for the airline desk.",
+   "If we skip the start-date packet, the miss will be [[far-reaching]] across both roles."
   ],
   "contrast": [
    {
@@ -11422,13 +11422,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "That is a [[sweeping]] claim about both founders."
+   "That is a [[sweeping]] claim about both sales regions."
   ],
   "examples_stage_b": [
-   "A [[sweeping]] rewrite will hide the one approval that failed.",
-   "Do not make a [[sweeping]] promise about a term sheet from one good demo.",
+   "A [[sweeping]] rewrite will hide the one import bug that failed.",
+   "Do not make a [[sweeping]] promise about the deposit from one good demo.",
    "The note was too [[sweeping]]. It blamed the whole team.",
-   "I would rather fix the renewal than announce a [[sweeping]] process change.",
+   "I would rather fix the late shipment than announce a [[sweeping]] process change.",
    "[[Sweeping]] language made a local exception sound like a company rule."
   ],
   "contrast": [
@@ -11453,14 +11453,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "This is a [[broad-brush]] plan, not an IC memo."
+   "This is a [[broad-brush]] plan, not an offer letter."
   ],
   "examples_stage_b": [
    "A [[broad-brush]] update is fine for the opening, not for the vote.",
-   "The review stayed [[broad-brush]] and never named the permission gap.",
+   "The review stayed [[broad-brush]] and never named the returns rate.",
    "Do not give the client a [[broad-brush]] date with no owner.",
    "I want a [[broad-brush]] picture first, then the exception.",
-   "[[Broad-brush]] hiring numbers hid the uncovered interviews."
+   "[[Broad-brush]] staffing numbers hid the uncovered weekend visits."
   ],
   "contrast": [
    {
@@ -11484,14 +11484,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "A useful [[rule of thumb]] is no term sheet without a named owner."
+   "A useful [[rule of thumb]] is no launch without a named owner."
   ],
   "examples_stage_b": [
-   "My [[rule of thumb]] is to wait for the second expert call before announcing.",
-   "As a [[rule of thumb]], do not promise a date counsel has not accepted.",
-   "The [[rule of thumb]] broke when two renewals landed on the same day.",
+   "My [[rule of thumb]] is to wait for the supplier visit before announcing.",
+   "As a [[rule of thumb]], do not promise a date the clerk has not accepted.",
+   "The [[rule of thumb]] broke when two LP letters landed on the same Monday.",
    "Use that [[rule of thumb]] for staffing, then check the exception.",
-   "A [[rule of thumb]] is not a law. The permission review still needs a real look."
+   "A [[rule of thumb]] is not a law. The kitchen still needs a real look."
   ],
   "contrast": [
    {
@@ -11518,11 +11518,11 @@
    "[[On balance]], I would pause the announcement."
   ],
   "examples_stage_b": [
-   "[[On balance]], the smaller first order is safer than a public term-sheet date.",
-   "The demo went well. [[On balance]], the account team still cannot cover the renewals.",
+   "[[On balance]], the longer payment window is safer than a public exclusivity cut.",
+   "The demo went well. [[On balance]], the studio still cannot finish the edit test.",
    "[[On balance]], naming an owner matters more than polishing the deck.",
    "There are real costs to waiting. [[On balance]], I still would not expand.",
-   "[[On balance]], the second expert call is not done, even with a good first week."
+   "[[On balance]], the new depot is not ready, even with a good first week."
   ],
   "contrast": [
    {
@@ -11546,14 +11546,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "[[That's a stretch]]. One good demo does not make a term sheet real."
+   "[[That's a stretch]]. One good demo does not make the integration real."
   ],
   "examples_stage_b": [
-   "One quiet Sunday does not prove the leak is fixed. [[That's a stretch]].",
-   "If we call this a signing while counsel has not signed, [[that's a stretch]].",
-   "Jumping from one hospital to the whole chain? [[That's a stretch]].",
-   "I would not call the account team ready after the missed renewal. [[That's a stretch]].",
-   "Unless the second expert has replied, [[that's a stretch]]."
+   "One quiet night does not prove the booking flow is fixed. [[That's a stretch]].",
+   "If we call this a launch while legal has not signed, [[that's a stretch]].",
+   "Jumping from one region to the whole company? [[That's a stretch]].",
+   "I would not call the bench ready after the uncovered weekend. [[That's a stretch]].",
+   "Unless the supplier has finished the dock check, [[that's a stretch]]."
   ],
   "contrast": [
    {
@@ -11577,12 +11577,12 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The contrast between the two founders is [[stark]]."
+   "The contrast between the two candidates is [[stark]]."
   ],
   "examples_stage_b": [
    "it's like such a [[stark]] disjunction like that.",
    "We face a [[stark]] choice: pause, or announce a date we cannot keep.",
-   "The [[stark]] reality is that counsel has no time for the term sheet this week.",
+   "The [[stark]] reality is that the museum has no coverage on Monday.",
    "A [[stark]] gap showed up between the deck and the logs.",
    "The review made the staffing hole look [[stark]], not theoretical."
   ],
@@ -11614,8 +11614,8 @@
    "A [[gulf]] in expectations showed up after the demo.",
    "And the, I think the other just challenging thing is this [[gulf]] between public and private evaluation.",
    "Do not paper over the [[gulf]] with a shared slogan.",
-   "There is a [[gulf]] between what we promised and what the IC meeting looked like.",
-   "The [[gulf]] will not close until legal is in the planning room."
+   "There is a [[gulf]] between what we promised and what the receipt showed.",
+   "The [[gulf]] will not close until the editor is in the planning room."
   ],
   "contrast": [
    {
@@ -11643,10 +11643,10 @@
   ],
   "examples_stage_b": [
    "talking about this and [[disjunction]] between people who are close to the technology, Silicon Valley, or Bay Area people and. And others, New York financiers or other people, it's like such a stark [[disjunction]] like that.",
-   "A [[disjunction]] in ownership is why the IC meeting had no name on it.",
+   "A [[disjunction]] in ownership is why the quote had no name on it.",
    "Do not ignore the [[disjunction]] between legal's note and the client email.",
-   "The review exposed a [[disjunction]] between onboarding plans and actual coverage.",
-   "If that [[disjunction]] stays, a term sheet is only a slide."
+   "The review exposed a [[disjunction]] between hiring plans and actual coverage.",
+   "If that [[disjunction]] stays, the reserve is only a slide."
   ],
   "contrast": [
    {
@@ -11678,7 +11678,7 @@
   ],
   "examples_stage_b": [
    "This is [[antithetical]] to long-term thinking.",
-   "A surprise date change is [[antithetical]] to the trust we asked buyers for.",
+   "A surprise date change is [[antithetical]] to the trust we asked the drivers for.",
    "Hiding the exception is [[antithetical]] to an honest review.",
    "The public promise is [[antithetical]] to the pause we agreed on Monday.",
    "And we used to be in this world where it's like our scale is [[antithetical]] to pace of change."
@@ -11708,10 +11708,10 @@
    "Against the [[backdrop]] of slowing demand, the date got much harder."
   ],
   "examples_stage_b": [
-   "The review happened against a [[backdrop]] of two missed IC meetings.",
+   "The review happened against a [[backdrop]] of two missed receipts.",
    "a lot of the fundamental macro models or [[backdrop]] that you would apply to this situation is like really hard to apply.",
    "The client note landed against a [[backdrop]] of already thin trust.",
-   "Against that [[backdrop]], a smaller first order is the honest move.",
+   "Against that [[backdrop]], a longer payment window is the honest move.",
    "The hiring freeze is the [[backdrop]], not a side detail."
   ],
   "contrast": [
@@ -11736,13 +11736,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The term-sheet date is [[at odds with]] the permission-review plan."
+   "The promised start date is [[at odds with]] the relocation plan."
   ],
   "examples_stage_b": [
-   "The client note is [[at odds with]] what the account team told us on Monday.",
+   "The client note is [[at odds with]] what collections told us on Monday.",
    "A public promise is [[at odds with]] the pause we agreed in this room.",
-   "Her account is [[at odds with]] the notes from the IC meeting.",
-   "The deck is [[at odds with]] the permission review's actual status.",
+   "Her account is [[at odds with]] the logs from the teacher week.",
+   "The deck is [[at odds with]] the insurer's actual claim calendar.",
    "If the recommendation is [[at odds with]] the interviews, say so."
   ],
   "contrast": [
@@ -11767,14 +11767,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The two founders began to [[diverge]] after the first miss."
+   "The two suppliers began to [[diverge]] after the first late shipment."
   ],
   "examples_stage_b": [
-   "Legal and sales [[diverged]] on whether a close was real.",
-   "If the approval paths [[diverge]], hiring managers will invent a third way.",
-   "The stories [[diverged]] as soon as we asked about the renewal.",
+   "The insurer and sales [[diverged]] on whether April was real.",
+   "If the interview guides [[diverge]], hiring managers will invent a third way.",
+   "The stories [[diverged]] as soon as we asked about the late shipment.",
    "Do not let the client note [[diverge]] from what we said in the review.",
-   "Their paths [[diverge]] here: one hire is onboarded, the other is not."
+   "Their paths [[diverge]] here: one region is live, the other is not."
   ],
   "contrast": [
    {
@@ -11798,14 +11798,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "A term-sheet promise would [[fly in the face of]] the notes."
+   "A same-day delivery promise would [[fly in the face of]] the route logs."
   ],
   "examples_stage_b": [
-   "Calling the permission review finished would [[fly in the face of]] the IC meeting.",
+   "Calling the parts order finished would [[fly in the face of]] the service notes.",
    "The client note [[flies in the face of]] what legal actually signed.",
    "That recommendation [[flies in the face of]] both interviews.",
-   "Skipping onboarding and still hiring would [[fly in the face of]] common sense.",
-   "The deck [[flew in the face of]] the buyers' account of the renewal."
+   "Skipping the start-date packet and still adding roles would [[fly in the face of]] common sense.",
+   "The deck [[flew in the face of]] the nurses' account of the booking flow."
   ],
   "contrast": [
    {
@@ -11832,9 +11832,9 @@
    "We spent an hour and still [[talked past each other]]."
   ],
   "examples_stage_b": [
-   "Counsel and sales are [[talking past each other]] on the term-sheet date.",
+   "The insurer and sales are [[talking past each other]] on the April date.",
    "If we [[talk past each other]], the minutes will hide the real split.",
-   "The review failed because the two founders [[talked past each other]].",
+   "The review failed because the two vendors [[talked past each other]].",
    "Let's stop and check terms. We may be [[talking past each other]].",
    "They [[talk past each other]] whenever ownership comes up."
   ],
@@ -11860,14 +11860,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "We need a named owner to [[bridge the gap]] between the founders."
+   "We need a clear owner to [[bridge the gap]] between sales and delivery."
   ],
   "examples_stage_b": [
-   "Onboarding is how we [[bridge the gap]] before the second hire starts.",
-   "A shared approval path can [[bridge the gap]] between the deck and the IC meeting.",
-   "Do not expect a slogan to [[bridge the gap]] with the account team.",
-   "The review should [[bridge the gap]] between what sales promised and what the account team can cover.",
-   "If we cannot [[bridge the gap]] this month, do not send the term sheet."
+   "The offer debrief is how we [[bridge the gap]] before the second role opens.",
+   "A shared interview guide can [[bridge the gap]] between the deck and the debrief.",
+   "Do not expect a slogan to [[bridge the gap]] with the grocer.",
+   "The review should [[bridge the gap]] between what sales promised and what the pharmacy desk can cover.",
+   "If we cannot [[bridge the gap]] this month, do not announce the warranty."
   ],
   "contrast": [
    {
@@ -11891,13 +11891,13 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "The team is really [[fired up]] about the renewal."
+   "The team is really [[fired up]] about the launch."
   ],
   "examples_stage_b": [
-   "Buyers were [[fired up]] after the first hospital actually renewed.",
-   "Do not confuse [[fired up]] with ready. The bags still have to be packed.",
+   "Drivers were [[fired up]] after the first depot actually went live.",
+   "Do not confuse [[fired up]] with ready. The background check still has to finish.",
    "Right. He is all [[fired up]], totally fired. He was a stalwart early investor and fan.",
-   "The room was [[fired up]] until someone asked who owned the IC meeting.",
+   "The room was [[fired up]] until someone asked who owned the delivery.",
    "If people are [[fired up]], give them a real next step, not another slogan."
   ],
   "contrast": [
@@ -11922,13 +11922,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "She is a [[stalwart]] supporter of the smaller first order."
+   "She is a [[stalwart]] supporter of the longer payment terms."
   ],
   "examples_stage_b": [
    "He was a [[stalwart]] early investor and fan.",
-   "A [[stalwart]] buyer kept the old spreadsheet alive when the new screen failed.",
+   "A [[stalwart]] nurse kept the old chart alive when the new tablet failed.",
    "We need a [[stalwart]] owner, not a volunteer for one demo.",
-   "The [[stalwart]] few who stayed through the outage should be in the IC meeting.",
+   "The [[stalwart]] few who stayed through the outage should be in the Tuesday debrief.",
    "Do not take a [[stalwart]] yes for granted. Ask what would change it."
   ],
   "contrast": [
@@ -11959,8 +11959,8 @@
    "Let's not [[politicize]] this decision."
   ],
   "examples_stage_b": [
-   "A hiring gap is a delivery problem. Do not [[politicize]] it.",
-   "The review got [[politicized]] as soon as people started picking founders.",
+   "A staffing gap is a delivery problem. Do not [[politicize]] it.",
+   "The review got [[politicized]] as soon as people started picking schools.",
    "But, Chinese view, we tend to [[politicize]] everything, right?",
    "Keep the exception technical. Do not [[politicize]] who raised it.",
    "Once the date fight was [[politicized]], the logs stopped mattering."
@@ -11987,14 +11987,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "I would not [[double down]] on a term-sheet date counsel has not accepted."
+   "I would not [[double down]] on a markup the lead investor has not accepted."
   ],
   "examples_stage_b": [
-   "They [[doubled down]] on the old report after buyers asked for the previous one.",
+   "They [[doubled down]] on the old gradebook after teachers asked for the previous one.",
    "If the logs disagree, do not [[double down]] on the deck.",
-   "The team [[doubled down]] on onboarding instead of adding another hire.",
-   "[[Double down]] on the renewal fix, not on a louder announcement.",
-   "He [[doubled down]] on the term sheet even after the second expert said no."
+   "The team [[doubled down]] on the start-date packet instead of adding another role.",
+   "[[Double down]] on the import fix, not on a louder announcement.",
+   "He [[doubled down]] on Monday even after the bakery said no."
   ],
   "contrast": [
    {
@@ -12018,14 +12018,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "The hiring manager [[dug in]] and refused to reopen the offer this month."
+   "The city clerk [[dug in]] and refused to move the hearing."
   ],
   "examples_stage_b": [
    "If legal [[digs in]] on the exception, we should not send the note.",
-   "The buyers [[dug in]] until someone restored the old report.",
+   "The teachers [[dug in]] until someone restored the old gradebook.",
    "Do not [[dig in]] on a date the logs already contradict.",
    "She [[dug in]] on naming an owner before any announcement.",
-   "Once both founders [[dig in]], the review will stall unless someone moves."
+   "Once both suppliers [[dig in]], the review will stall unless someone moves."
   ],
   "contrast": [
    {
@@ -12049,13 +12049,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "Do not [[hedge]] if counsel has already said no to a term sheet this month."
+   "Do not [[hedge]] if legal has already said no to the exclusivity."
   ],
   "examples_stage_b": [
    "He [[hedged]] on the date and left the room with two versions.",
    "A little [[hedging]] is fair while the logs are incomplete.",
    "If you [[hedge]] every sentence, the client will not know the recommendation.",
-   "She refused to [[hedge]] on who owned the renewal.",
+   "She refused to [[hedge]] on who owned the late shipment.",
    "The memo [[hedges]] so much that the decision disappears."
   ],
   "contrast": [
@@ -12080,13 +12080,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "Do not [[equivocate]] on whether the permission review is finished."
+   "Do not [[equivocate]] on whether the rollback is finished."
   ],
   "examples_stage_b": [
    "The owner [[equivocated]] until someone put the logs on the table.",
    "If we [[equivocate]] in the client note, they will hear a yes.",
-   "Stop [[equivocating]] and say whether a term sheet is still real.",
-   "She did not [[equivocate]]. She said the renewal was at risk.",
+   "Stop [[equivocating]] and say whether the follow-on is still real.",
+   "She did not [[equivocate]]. She said the weekend bench was uncovered.",
    "A review that [[equivocates]] on ownership will miss again next week."
   ],
   "contrast": [
@@ -12111,14 +12111,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "Do not [[sidestep]] the renewal question."
+   "Do not [[sidestep]] the overtime question."
   ],
   "examples_stage_b": [
-   "The deck [[sidestepped]] the IC meeting and jumped to the roadmap.",
+   "The deck [[sidestepped]] the delivery miss and jumped to the roadmap.",
    "If we [[sidestep]] ownership, the same miss will return.",
    "She refused to [[sidestep]] the exception in front of the client.",
    "A joke [[sidestepped]] the date and wasted ten minutes.",
-   "The review [[sidestepped]] counsel and then wondered why the term sheet slipped."
+   "The review [[sidestepped]] the insurer and then wondered why April slipped."
   ],
   "contrast": [
    {
@@ -12142,13 +12142,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "Counsel gave a [[categorical]] no to a term sheet this month."
+   "The landlord gave a [[categorical]] no to the early exit."
   ],
   "examples_stage_b": [
-   "I want a [[categorical]] answer on who owns the renewal.",
+   "I want a [[categorical]] answer on who owns the late shipment.",
    "A [[categorical]] denial does not match the logs.",
    "Do not turn a tentative pause into a [[categorical]] cancellation.",
-   "Her [[categorical]] refusal to skip the expert calls saved the IC meeting.",
+   "Her [[categorical]] refusal to skip the background check saved the morning.",
    "The client asked for a [[categorical]] date. We should not invent one."
   ],
   "contrast": [
@@ -12173,14 +12173,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "Be [[forthright]] about why we cannot host this weekend."
+   "Be [[forthright]] about the missing relocation budget."
   ],
   "examples_stage_b": [
    "A [[forthright]] note would have saved the client a surprise.",
    "She was [[forthright]] without turning the review into a fight.",
    "I would rather a [[forthright]] no than a polite maybe.",
-   "The [[forthright]] account of the IC meeting is what the recommendation needed.",
-   "If we are not [[forthright]] now, a term sheet will become a public correction."
+   "The [[forthright]] account of the delivery miss is what the recommendation needed.",
+   "If we are not [[forthright]] now, the liability cap will become a public correction."
   ],
   "contrast": [
    {
@@ -12204,13 +12204,13 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "There was [[tacit]] agreement to pause the term sheet."
+   "There was [[tacit]] agreement to pause the price increase."
   ],
   "examples_stage_b": [
-   "The new hire had [[tacit]] permission to skip the onboarding steps.",
+   "The bakery had [[tacit]] leave to skip the new allergen list.",
    "Do not treat silence as [[tacit]] approval of the date.",
-   "A [[tacit]] split between the founders showed up in who attended.",
-   "We had a [[tacit]] rule: no announcement without legal.",
+   "A [[tacit]] split between the studios showed up in who attended.",
+   "We had a [[tacit]] rule: no announcement without the lead investor.",
    "The [[tacit]] owner was the person everyone already asked."
   ],
   "contrast": [
@@ -12235,14 +12235,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "A smaller first order could [[stave off]] a public miss."
+   "A shorter exclusivity window could [[stave off]] a public walkaway."
   ],
   "examples_stage_b": [
-   "An extra reviewer [[staved off]] a second IC failure.",
-   "Do not expect a slogan to [[stave off]] buyer distrust.",
+   "Extra weekend coverage [[staved off]] a second missed seating.",
+   "Do not expect a slogan to [[stave off]] nurse distrust.",
    "We [[staved off]] the client escalation by naming an owner the same day.",
-   "Onboarding can [[stave off]] the errors, but only if it actually happens.",
-   "A short pause may [[stave off]] a worse correction at the close."
+   "The start-date packet can [[stave off]] the errors, but only if it actually happens.",
+   "A short pause may [[stave off]] a worse correction on the deposit."
   ],
   "contrast": [
    {
@@ -12269,11 +12269,11 @@
    "We need the logs to [[shore up]] the recommendation."
   ],
   "examples_stage_b": [
-   "A second expert call would [[shore up]] the claim that the pricing works.",
-   "Name an owner to [[shore up]] buyer trust before the close.",
+   "A supplier visit would [[shore up]] the claim that the dock holds.",
+   "Name an owner to [[shore up]] nurse trust before the go-ahead.",
    "The extra review [[shored up]] a plan that was starting to wobble.",
    "Do not [[shore up]] a weak date with a louder announcement.",
-   "Legal joining the room [[shored up]] the pause."
+   "The lead investor joining the room [[shored up]] the pause."
   ],
   "contrast": [
    {
@@ -12297,14 +12297,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "We can [[ride out]] this week if the car stays reliable."
+   "We can [[ride out]] this week if the kitchen stays covered."
   ],
   "examples_stage_b": [
-   "The first hospital [[rode out]] the outage because the old report came back.",
-   "Do not ask buyers to [[ride out]] another missed IC meeting.",
-   "A pause is how we [[ride out]] the onboarding gap without a public miss.",
-   "The account team cannot [[ride out]] two renewals on the same day.",
-   "If we [[ride out]] the noise and keep the approval path, trust can return."
+   "The first publisher [[rode out]] the outage because the old booking flow came back.",
+   "Do not ask teachers to [[ride out]] another uncovered weekend.",
+   "A pause is how we [[ride out]] the start-date gap without a public miss.",
+   "The studio cannot [[ride out]] two edit tests on the same day.",
+   "If we [[ride out]] the noise and keep the allergen list, trust can return."
   ],
   "contrast": [
    {
@@ -12328,13 +12328,13 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "Let's [[iron out]] the renewal plan before Friday."
+   "Let's [[iron out]] the seating plan before the guests arrive."
   ],
   "examples_stage_b": [
    "We still need to [[iron out]] who signs the exception.",
-   "The two founders [[ironed out]] the approval path after the IC miss.",
-   "Do not send the term sheet while these permission details are not [[ironed out]].",
-   "A short working session can [[iron out]] the onboarding dates.",
+   "The two suppliers [[ironed out]] the quote after the second miss.",
+   "Do not announce the valuation while these data-room details are not [[ironed out]].",
+   "A short working session can [[iron out]] the start dates.",
    "If we [[iron out]] ownership now, the review will be shorter."
   ],
   "contrast": [
@@ -12359,14 +12359,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "We need a working session to [[hammer out]] the term sheet."
+   "We need a working session to [[hammer out]] the deposit schedule."
   ],
   "examples_stage_b": [
-   "Legal and the account team [[hammered out]] the exception overnight.",
+   "Legal and collections [[hammered out]] the exception overnight.",
    "Do not [[hammer out]] a date in the client meeting. Do it before.",
-   "The two founders [[hammered out]] a shared approval rule.",
+   "The two studios [[hammered out]] a shared edit rule.",
    "If we cannot [[hammer out]] ownership today, pause the announcement.",
-   "They [[hammered out]] a smaller first order after three hard reviews."
+   "They [[hammered out]] a longer payment window after three hard reviews."
   ],
   "contrast": [
    {
@@ -12390,14 +12390,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "The outline is fine. Now [[flesh out]] the renewal plan."
+   "The outline is fine. Now [[flesh out]] the rollback steps."
   ],
   "examples_stage_b": [
-   "We should [[flesh out]] who covers the IC meeting before the client note.",
-   "The pause is agreed. Next we [[flesh out]] the onboarding dates.",
-   "Do not [[flesh out]] a term-sheet story while the owner is still unnamed.",
+   "We should [[flesh out]] who covers the delivery before the client note.",
+   "The pause is agreed. Next we [[flesh out]] the relocation dates.",
+   "Do not [[flesh out]] an exclusivity story while the owner is still unnamed.",
    "She [[fleshed out]] the exception with the actual logs.",
-   "If we [[flesh out]] the permission review now, Friday's meeting can stay short."
+   "If we [[flesh out]] the timeout fix now, Monday's review can stay short."
   ],
   "contrast": [
    {
@@ -12421,13 +12421,13 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "Let's [[zero in on]] the renewal gap."
+   "Let's [[zero in on]] the churn in month three."
   ],
   "examples_stage_b": [
    "The review finally [[zeroed in on]] the unnamed owner.",
-   "If we [[zero in on]] the IC meeting, the rest of the deck can wait.",
-   "Do not [[zero in on]] the screen and miss the permission review.",
-   "The interviews [[zeroed in on]] the nurse workflow, not on the tool.",
+   "If we [[zero in on]] the receipt, the rest of the deck can wait.",
+   "Do not [[zero in on]] the logo and miss the gradebook.",
+   "The interviews [[zeroed in on]] the portfolio, not on the tool.",
    "[[Zero in on]] the one exception legal still has not read."
   ],
   "contrast": [
@@ -12452,12 +12452,12 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "We are still [[grappling with]] who owns the permission review."
+   "We are still [[grappling with]] who owns the insurance filing."
   ],
   "examples_stage_b": [
-   "The team has been [[grappling with]] the same approval path for three weeks.",
-   "Do not pretend we have solved it. We are still [[grappling with]] the permission review.",
-   "The account team is [[grappling with]] two renewals and one uncovered partner meeting.",
+   "The team has been [[grappling with]] the same timeout bug for three weeks.",
+   "Do not pretend we have solved it. We are still [[grappling with]] the weekend bench.",
+   "The airline is [[grappling with]] two booking tests and one uncovered Monday.",
    "If we keep [[grappling with]] the date in public, trust will slip.",
    "The review should show what we are [[grappling with]], not a fake close."
   ],
@@ -12483,14 +12483,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "The account team has to [[contend with]] a renewal at risk."
+   "The dispatcher has to [[contend with]] a frozen routing table."
   ],
   "examples_stage_b": [
-   "The second hire must [[contend with]] the same first-month gap.",
-   "We are [[contending with]] a client who already heard a term-sheet date.",
-   "Do not ignore what the nurses [[contend with]] after the screen changes.",
-   "The account lead is [[contending with]] tickets and a missing approval path.",
-   "If we expand now, both hospitals will [[contend with]] the same thin account coverage."
+   "The second museum must [[contend with]] the same booking gap.",
+   "We are [[contending with]] a client who already heard a warranty change.",
+   "Do not ignore what nurses [[contend with]] after the tablet changes.",
+   "The kitchen lead is [[contending with]] orders and a missing allergen list.",
+   "If we expand now, both schools will [[contend with]] the same thin bench."
   ],
   "contrast": [
    {
@@ -12514,14 +12514,14 @@
   "domain": "business",
   "track": "business",
   "examples_stage_a": [
-   "She's very [[plugged in]] to the local buyer community."
+   "She's very [[plugged in]] to the local clinic directors."
   ],
   "examples_stage_b": [
    "And then Great George is very [[plugged in]] with the TMT and AI space, so we thought it'd be a good opportunity to come see you.",
-   "He is [[plugged in]] enough to know which date counsel will actually accept.",
+   "He is [[plugged in]] enough to know which date the clerk will actually accept.",
    "If you are not [[plugged in]] to that neighborhood, do not speak for the parents.",
    "A [[plugged-in]] reviewer caught the exception the deck skipped.",
-   "Stay [[plugged in]] to the buyers, not only to the steering group."
+   "Stay [[plugged in]] to the drivers, not only to the steering group."
   ],
   "contrast": [
    {
@@ -12548,11 +12548,11 @@
    "I don't think they fully [[comprehend]] the risk."
   ],
   "examples_stage_b": [
-   "The client does not [[comprehend]] how thin the IC prep is.",
-   "If sales cannot [[comprehend]] the permission-review load, they will keep promising a term sheet.",
+   "The client does not [[comprehend]] how thin the grocer's Monday coverage is.",
+   "If sales cannot [[comprehend]] the relocation load, they will keep promising April.",
    "She [[comprehended]] the exception faster than the rest of the room.",
    "I mean, it's almost hard for humans to [[comprehend]] the pace of change and then the breadth of the surface area.",
-   "We need buyers to [[comprehend]] the new approval path, not just receive it."
+   "We need nurses to [[comprehend]] the new chart, not just receive it."
   ],
   "contrast": [
    {
@@ -12584,8 +12584,8 @@
   ],
   "examples_stage_b": [
    "I mean, it's almost hard for humans to comprehend the pace of change and then the breadth of the [[surface area]].",
-   "Opening a second hospital doubles the [[surface area]] the account team has to watch.",
-   "Keep the trial's [[surface area]] small until the permission review is real.",
+   "Opening a second studio doubles the [[surface area]] the edit team has to watch.",
+   "Keep the seat expansion's [[surface area]] small until the delivery process is real.",
    "The exception increased our [[surface area]] with legal and with the client.",
    "If the [[surface area]] is this wide, one owner cannot cover it."
   ],
@@ -12611,14 +12611,14 @@
   "domain": "both",
   "track": "advanced",
   "examples_stage_a": [
-   "This is a [[quest]] for a renewal path buyers will actually use."
+   "This is a [[quest]] for a search flow nurses will actually use."
   ],
   "examples_stage_b": [
    "And it's gonna be this [[quest]] to put hard dollar ROI against all this spend is really a hard.",
-   "Their [[quest]] to rebuild trust started with a smaller first order.",
+   "Their [[quest]] to rebuild trust started with a longer payment window.",
    "Do not turn a staffing fix into a [[quest]] for a perfect process.",
-   "The team's [[quest]] for one owner is what the IC meeting is about.",
-   "A [[quest]] for cleaner slides will not cover the IC meeting."
+   "The team's [[quest]] for one owner is what the Monday debrief is about.",
+   "A [[quest]] for cleaner slides will not cover the parts order."
   ],
   "contrast": [
    {
@@ -12646,10 +12646,10 @@
   ],
   "examples_stage_b": [
    "I think almost everything that's [[slated to]] get built in 27 will get built.",
-   "The second hire [[is slated to]] start after onboarding, not before.",
+   "The second studio [[is slated to]] open after the edit test, not before.",
    "If legal [[is slated to]] read the exception Friday, do not send the note Thursday.",
    "The review [[was slated to]] close the date. It did not.",
-   "Counsel [[is slated to]] join, so do not lock a term sheet without them."
+   "The lead investor [[is slated to]] join, so do not lock the markup without them."
   ],
   "contrast": [
    {
@@ -12677,10 +12677,10 @@
   ],
   "examples_stage_b": [
    "Whether this is all [[rhetoric]] or not is a really good question coming from the labs.",
-   "Listen to the [[rhetoric]] in the client note, then check the IC meeting.",
-   "The term-sheet [[rhetoric]] sounded certain. The notes did not.",
-   "I care less about the [[rhetoric]] and more about who owns the renewal.",
-   "Public [[rhetoric]] about a smaller first order still has to match the calendar."
+   "Listen to the [[rhetoric]] in the client note, then check the delivery.",
+   "The launch [[rhetoric]] sounded certain. The logs did not.",
+   "I care less about the [[rhetoric]] and more about who owns the late shipment.",
+   "Public [[rhetoric]] about a longer payment window still has to match the calendar."
   ],
   "contrast": [
    {
@@ -12710,7 +12710,7 @@
    "A sudden rule change can strain [[societal cohesion]] even if the math looks clean.",
    "The discussion turned to [[societal cohesion]], not only to delivery dates.",
    "And you think about a technology that is pretty determinative for national destiny, how fast your economy can grow, how good your defenses can be, how good your [[societal cohesion]] can be.",
-   "Leaders asked whether the new hiring plan would help or hurt [[societal cohesion]].",
+   "Leaders asked whether the rollout would help or hurt [[societal cohesion]].",
    "[[Societal cohesion]] is about whether people still feel bound together."
   ],
   "contrast": [
